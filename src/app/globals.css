@@ -226,3 +226,6 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .btn-outline { border-color: var(--navy-700); color: var(--navy-700); }
 .btn-outline:hover { background: var(--navy-700); color: var(--white); }
 .brand-logo { display: block; width: 34px; height: 34px; }
+
+.photo-credit { font-size: 0.72rem; opacity: 0.7; margin: 16px 0 0; }
+.photo-credit a { color: inherit; }

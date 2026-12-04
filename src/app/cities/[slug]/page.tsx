@@ -8,6 +8,7 @@ import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
 import PreMatchList from "@/components/PreMatchList";
 import JsonLd from "@/components/JsonLd";
+import { heroStyle, PhotoCredit } from "@/components/HeroPhoto";
 import { site } from "@/lib/site";
 
 type Params = { slug: string };
@@ -47,7 +48,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
           includesAttraction: city.sights.map((s) => ({ "@type": "TouristAttraction", name: s.name, description: s.why })),
         }}
       />
-      <section className="hero compact">
+      <section className="hero compact" style={heroStyle(city.photo)}>
         <div className="container">
           <div className="breadcrumb">
             <Link href="/world-cup-2027/">World Cup 2027</Link> › {city.name}
@@ -59,6 +60,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
             <span className="pill">{city.timeZone}</span>
             <span className="pill">{city.timeFromSouthAfrica} vs South Africa</span>
           </div>
+          <PhotoCredit photo={city.photo} />
         </div>
       </section>
 

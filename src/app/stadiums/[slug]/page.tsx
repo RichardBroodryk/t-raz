@@ -8,6 +8,7 @@ import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
 import PreMatchList from "@/components/PreMatchList";
 import JsonLd from "@/components/JsonLd";
+import { heroStyle, PhotoCredit } from "@/components/HeroPhoto";
 import { site } from "@/lib/site";
 
 type Params = { slug: string };
@@ -46,7 +47,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
           address: { "@type": "PostalAddress", addressLocality: city.name, addressRegion: city.state, addressCountry: "AU" },
         }}
       />
-      <section className="hero compact">
+      <section className="hero compact" style={heroStyle(stadium.photo)}>
         <div className="container">
           <div className="breadcrumb">
             <Link href="/world-cup-2027/">World Cup 2027</Link> ›{" "}
@@ -58,6 +59,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
             <span className="pill">{city.name}</span>
             <span className="pill">{stadium.capacity.toLocaleString("en-ZA")} seats</span>
           </div>
+          <PhotoCredit photo={stadium.photo} />
         </div>
       </section>
 

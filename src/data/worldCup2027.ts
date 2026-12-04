@@ -59,6 +59,16 @@ export const tournament = {
   final: { date: "13 November 2027", stadiumSlug: "stadium-australia" },
 };
 
+// Optional hero photo. Only use images you are allowed to use
+// commercially (your own, Unsplash/Pexels licence, or CC BY / CC BY-SA
+// with the credit shown). Files go in /public/photos/.
+export type Photo = {
+  src: string; // e.g. "/photos/perth.jpg"
+  alt: string;
+  credit: string; // e.g. "Photo: Jane Smith / Unsplash"
+  sourceUrl?: string;
+};
+
 export type Venue = {
   name: string;
   kind: "Pub" | "Brewery" | "Sports bar" | "Bar" | "Food & drink precinct" | "Restaurant & bar";
@@ -77,6 +87,7 @@ export type Stadium = {
   gettingThere: string[];
   officialTransport: Source; // official planner for match-day transport
   preMatch: Venue[]; // checked to exist; always "check hours before you go"
+  photo?: Photo;
   verified: boolean; // transport details checked against official sources
 };
 
@@ -93,6 +104,7 @@ export type City = {
   sights: { name: string; why: string }[];
   dayTrips: { name: string; why: string }[];
   airport: string;
+  photo?: Photo;
   verified: boolean;
 };
 
