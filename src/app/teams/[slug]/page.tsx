@@ -5,6 +5,8 @@ import { teamRoutes, getTeamRoute } from "@/data/teams2027";
 import { getStadium, getCity } from "@/data/worldCup2027";
 import { flightsLink, hotelsLink } from "@/lib/booking";
 import RazBanner from "@/components/RazBanner";
+import JsonLd from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 type Params = { slug: string };
 
@@ -29,6 +31,36 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
 
   return (
     <>
+      {team.fixtures
+        .filter((f) => f.stage.startsWith("Pool"))
+        .map((f) => {
+          const st = getStadium(f.stadiumSlug)!;
+          const city = getCity(st.citySlug)!;
+          return (
+            <JsonLd
+              key={f.startIso}
+              data={{
+                "@context": "https://schema.org",
+                "@type": "SportsEvent",
+                name: `${team.name} v ${f.opponent} — World Cup 2027, ${f.stage}`,
+                startDate: f.startIso,
+                eventStatus: "https://schema.org/EventScheduled",
+                eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+                sport: "Rugby union",
+                location: {
+                  "@type": "StadiumOrArena",
+                  name: st.name,
+                  address: { "@type": "PostalAddress", addressLocality: city.name, addressRegion: city.state, addressCountry: "AU" },
+                },
+                competitor: [
+                  { "@type": "SportsTeam", name: team.name },
+                  { "@type": "SportsTeam", name: f.opponent },
+                ],
+                url: `${site.url}/teams/${team.slug}/`,
+              }}
+            />
+          );
+        })}
       <section className="hero compact">
         <div className="container">
           <div className="breadcrumb">

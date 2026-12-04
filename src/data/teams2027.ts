@@ -16,6 +16,7 @@ export type Fixture = {
   stadiumSlug: string;
   localKickOff: string;
   homeKickOff: string; // kick-off in the team's home time zone
+  startIso: string; // local kick-off with UTC offset, for Google
 };
 
 export type Leg = { from: string; to: string; note: string };
@@ -61,6 +62,7 @@ export const teamRoutes: TeamRoute[] = [
         stage: "Pool B",
         opponent: "Italy",
         date: "Sunday 3 October 2027",
+        startIso: "2027-10-03T14:15:00+10:30",
         stadiumSlug: "adelaide-oval",
         localKickOff: "14:15",
         homeKickOff: "05:45",
@@ -69,6 +71,7 @@ export const teamRoutes: TeamRoute[] = [
         stage: "Pool B",
         opponent: "Georgia",
         date: "Sunday 10 October 2027",
+        startIso: "2027-10-10T16:45:00+10:00",
         stadiumSlug: "brisbane-stadium",
         localKickOff: "16:45",
         homeKickOff: "08:45",
@@ -77,6 +80,7 @@ export const teamRoutes: TeamRoute[] = [
         stage: "Pool B",
         opponent: "Romania",
         date: "Sunday 17 October 2027",
+        startIso: "2027-10-17T19:15:00+08:00",
         stadiumSlug: "perth-stadium",
         localKickOff: "19:15",
         homeKickOff: "13:15",
@@ -85,6 +89,7 @@ export const teamRoutes: TeamRoute[] = [
         stage: "Round of 16 (if they win Pool B)",
         opponent: "Best third-placed team from Pool D, E or F",
         date: "Saturday 23 October 2027",
+        startIso: "2027-10-23T18:45:00+08:00",
         stadiumSlug: "perth-stadium",
         localKickOff: "18:45",
         homeKickOff: "12:45",

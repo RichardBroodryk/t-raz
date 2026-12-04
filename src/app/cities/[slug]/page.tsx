@@ -7,6 +7,8 @@ import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
 import PreMatchList from "@/components/PreMatchList";
+import JsonLd from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 type Params = { slug: string };
 
@@ -33,6 +35,18 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "TouristDestination",
+          name: city.name,
+          description: city.intro,
+          url: `${site.url}/cities/${city.slug}/`,
+          containedInPlace: { "@type": "State", name: city.state, containedInPlace: { "@type": "Country", name: "Australia" } },
+          touristType: "Rugby fans",
+          includesAttraction: city.sights.map((s) => ({ "@type": "TouristAttraction", name: s.name, description: s.why })),
+        }}
+      />
       <section className="hero compact">
         <div className="container">
           <div className="breadcrumb">

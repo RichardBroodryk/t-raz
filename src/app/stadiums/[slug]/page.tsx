@@ -7,6 +7,8 @@ import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
 import PreMatchList from "@/components/PreMatchList";
+import JsonLd from "@/components/JsonLd";
+import { site } from "@/lib/site";
 
 type Params = { slug: string };
 
@@ -33,6 +35,17 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "StadiumOrArena",
+          name: stadium.name,
+          ...(stadium.knownAs ? { alternateName: stadium.knownAs } : {}),
+          url: `${site.url}/stadiums/${stadium.slug}/`,
+          maximumAttendeeCapacity: stadium.capacity,
+          address: { "@type": "PostalAddress", addressLocality: city.name, addressRegion: city.state, addressCountry: "AU" },
+        }}
+      />
       <section className="hero compact">
         <div className="container">
           <div className="breadcrumb">

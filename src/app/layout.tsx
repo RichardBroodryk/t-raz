@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { site } from "@/lib/site";
+import JsonLd from "@/components/JsonLd";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -34,6 +35,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: `${site.name} — ${site.longName}`,
+            alternateName: site.name,
+            url: `${site.url}/`,
+            description: site.description,
+            inLanguage: "en",
+          }}
+        />
         <header className="site-header">
           <div className="container">
             <Link href="/" className="brand" aria-label="T-RAZ home">
