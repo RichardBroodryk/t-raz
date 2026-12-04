@@ -10,6 +10,10 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description: site.description,
+  verification: {
+    // Google Search Console ownership check (public by design)
+    google: "k-Z0Kwy_ZWlCz8LYXCGkL3K2f4rROpWhaXGPMcX7EHc",
+  },
   openGraph: {
     siteName: `${site.name} — ${site.longName}`,
     type: "website",
