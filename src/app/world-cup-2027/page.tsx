@@ -49,7 +49,7 @@ export default function WorldCupPage() {
             <div>
               <span className="eyebrow">New</span>
               <h3>Follow your team</h3>
-              <p>All six pools, plus a match-by-match travel route — starting with the Springboks.</p>
+              <p>All 24 teams: match-by-match travel routes, home kick-off times and knockout paths.</p>
             </div>
             <Link className="btn btn-gold" href="/world-cup-2027/teams/">Find your team</Link>
           </div>

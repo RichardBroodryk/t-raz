@@ -81,7 +81,7 @@ export default function HomePage() {
             <Link className="card" href="/world-cup-2027/teams/">
               <div className="meta">Live now</div>
               <h3>Follow-your-team planner</h3>
-              <p>Every match, city and travel leg in one plan — Springboks first.</p>
+              <p>All 24 teams: every match, city, kick-off time and travel leg in one plan.</p>
               <div className="more">Find your team →</div>
             </Link>
           </div>

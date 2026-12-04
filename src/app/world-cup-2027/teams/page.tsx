@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pools, teamRoutes, teamSlug, poolSource } from "@/data/teams2027";
+import { officialSchedulePdf } from "@/data/fixtures2027";
 import RazBanner from "@/components/RazBanner";
 
 export const metadata: Metadata = {
@@ -20,8 +21,8 @@ export default function TeamsPage() {
           </div>
           <h1>Follow your team</h1>
           <p className="lead">
-            Pick your nation to see every match, city and travel leg. Routes are
-            being added team by team — the Springboks are first.
+            Pick your nation to see every pool match, host city, kick-off time
+            in your home time zone, the travel legs and the knockout path.
           </p>
         </div>
       </section>
@@ -34,11 +35,9 @@ export default function TeamsPage() {
                 {teams.map((t) => (
                   <li key={t}>
                     {withRoute.has(t) ? (
-                      <Link href={`/teams/${teamSlug(t)}/`}>{t} — see route →</Link>
+                      <Link href={`/teams/${teamSlug(t)}/`}>{t} →</Link>
                     ) : (
-                      <span>
-                        {t} <small>route coming soon</small>
-                      </span>
+                      <span>{t}</span>
                     )}
                   </li>
                 ))}
@@ -48,8 +47,10 @@ export default function TeamsPage() {
         </div>
         <div className="container">
           <p className="fine">
-            Pools from the official draw, 3 December 2025.{" "}
-            <a href={poolSource.url} target="_blank" rel="noopener">Source</a>
+            Pools from the official draw (3 December 2025,{" "}
+            <a href={poolSource.url} target="_blank" rel="noopener">source</a>); fixtures checked against
+            World Rugby&apos;s{" "}
+            <a href={officialSchedulePdf} target="_blank" rel="noopener">official match schedule</a>.
           </p>
         </div>
       </section>
