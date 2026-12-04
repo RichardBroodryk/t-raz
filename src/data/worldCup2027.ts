@@ -5,10 +5,12 @@
 //  1. TOURNAMENT FACTS (dates, venues, capacities, match
 //     allocations): taken from World Rugby / Rugby Australia
 //     announcements — see `sources` below.
-//  2. TRAVEL GUIDANCE (areas, transport, sights): drafted
-//     from general knowledge. Every city carries
-//     `verified: false` until each line has been checked,
-//     and the site shows a "being verified" note until then.
+//  2. TRAVEL GUIDANCE (areas, transport, sights): stadium
+//     transport checked against the official transport and
+//     stadium sites (Dec 2026); city areas and sights checked
+//     for closures (e.g. Reef HQ is closed until ~2029).
+//     Set `verified: false` on anything newly added until
+//     it has been checked — the site then shows a draft note.
 //
 // Rule: never add a specific restaurant, bar or hotel here
 // unless it has been checked to exist and be open.
@@ -65,8 +67,9 @@ export type Stadium = {
   capacity: number;
   hosts: string; // match allocation, as announced
   highlights: string[];
-  gettingThere: string[]; // DRAFT until verified
-  verified: boolean;
+  gettingThere: string[];
+  officialTransport: Source; // official planner for match-day transport
+  verified: boolean; // transport details checked against official sources
 };
 
 export type City = {
@@ -99,10 +102,16 @@ export const stadiums: Stadium[] = [
       "In Sydney Olympic Park, west of the city centre",
     ],
     gettingThere: [
-      "Train to Olympic Park station, then a short walk to the stadium",
-      "Allow extra time after the match: queues for trains back to the city are long",
+      "Train to Olympic Park station, then a 5–10 minute walk along Olympic Boulevard",
+      "On big event days, express trains run from Central via Redfern and Strathfield",
+      "Many event tickets include train travel — check your ticket",
+      "There is usually no parking at the stadium on major event days",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Transport for NSW — events",
+      url: "https://transportnsw.info/events",
+    },
+    verified: true,
   },
   {
     slug: "sydney-football-stadium",
@@ -116,10 +125,15 @@ export const stadiums: Stadium[] = [
       "Next to the Sydney Cricket Ground and the Entertainment Quarter",
     ],
     gettingThere: [
-      "Light rail to Moore Park stop, or walk about 30 minutes from Central station",
+      "Light rail (L2 or L3) from Chalmers Street at Central to the Moore Park stop, right by the stadium",
+      "Or walk about 20–25 minutes (2.3 km) from Central's Devonshire Street exit",
       "Surry Hills and Paddington are walkable for pre-match food and drinks",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Transport for NSW — getting to Moore Park",
+      url: "https://transportnsw.info/travel-info/visiting-nsw/getting-to-moore-park",
+    },
+    verified: true,
   },
   {
     slug: "perth-stadium",
@@ -134,9 +148,14 @@ export const stadiums: Stadium[] = [
     ],
     gettingThere: [
       "Train to Perth Stadium station, right next to the ground",
-      "Walk from East Perth over the Matagarup Bridge across the river",
+      "Or train to East Perth and walk over the Matagarup Bridge across the Swan River",
+      "There is no parking at the stadium on major event days",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Transperth — Optus Stadium",
+      url: "https://www.transperth.wa.gov.au/Journey-Planner/Optus-Stadium",
+    },
+    verified: true,
   },
   {
     slug: "adelaide-oval",
@@ -149,10 +168,15 @@ export const stadiums: Stadium[] = [
       "A short walk from the city centre across the River Torrens",
     ],
     gettingThere: [
-      "Walk from the city centre over the Riverbank footbridge",
-      "Trams and buses run along North Terrace, close to the ground",
+      "Train to Adelaide Railway Station on North Terrace, then about 5 minutes on foot over the Riverbank footbridge",
+      "Tram to the Festival Plaza stop on King William Road, about 500 m away",
+      "For many events, match tickets include free Adelaide Metro travel — check your ticket",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Adelaide Metro — transport to Adelaide Oval",
+      url: "https://adelaidemetro.com.au/plan-a-trip/transport-to-adelaide-oval",
+    },
+    verified: true,
   },
   {
     slug: "docklands-stadium",
@@ -166,10 +190,15 @@ export const stadiums: Stadium[] = [
       "On the western edge of the city centre",
     ],
     gettingThere: [
-      "Walk from Southern Cross station, a few minutes away",
-      "Free city-centre trams run close to the stadium",
+      "Train to Southern Cross station, then about 4 minutes on foot over the Bourke Street pedestrian bridge",
+      "Trams stop beside the stadium on Bourke Street and Harbour Esplanade",
+      "The city's Free Tram Zone covers the city centre; touch on with myki if your trip starts or ends outside it",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Marvel Stadium — getting here",
+      url: "https://marvelstadium.com.au/getting-here/",
+    },
+    verified: true,
   },
   {
     slug: "brisbane-stadium",
@@ -183,10 +212,15 @@ export const stadiums: Stadium[] = [
       "Caxton Street nearby is a classic pre-match strip",
     ],
     gettingThere: [
-      "Train to Roma Street or Milton station, then walk",
-      "Walkable from the city centre in about 20 minutes",
+      "Train to Milton station, about 700 m from the stadium",
+      "Or walk 10–15 minutes from Roma Street station along Caxton Street",
+      "For many events, match tickets include free train and bus travel — check your ticket",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Suncorp Stadium — public transport",
+      url: "https://suncorpstadium.com.au/plan-your-visit/getting-here/public-transport",
+    },
+    verified: true,
   },
   {
     slug: "newcastle-stadium",
@@ -197,10 +231,15 @@ export const stadiums: Stadium[] = [
     hosts: "Four pool matches — Newcastle's first Rugby World Cup",
     highlights: ["World Cup debut venue", "In Broadmeadow, west of the city centre"],
     gettingThere: [
-      "Train to Broadmeadow station, then walk",
-      "Event buses usually run from the city on match days",
+      "Train to Broadmeadow station, then a 15–20 minute walk (about 1.5 km)",
+      "For big events, free shuttle buses have run from the city centre and suburbs",
+      "General parking at the stadium is often unavailable on big event days",
     ],
-    verified: false,
+    officialTransport: {
+      label: "Transport for NSW — events",
+      url: "https://transportnsw.info/events",
+    },
+    verified: true,
   },
   {
     slug: "north-queensland-stadium",
@@ -213,8 +252,16 @@ export const stadiums: Stadium[] = [
       "Opened in 2020; roof design inspired by the pandanus plant",
       "Right on the edge of the city centre, by Ross Creek",
     ],
-    gettingThere: ["Walk from the city centre and Flinders Street"],
-    verified: false,
+    gettingThere: [
+      "Walk about 1.1 km (around 13 minutes) from the city centre, over Lowths Bridge to Gate A",
+      "There is no public parking at the stadium — park in the city and walk",
+      "Shuttles have run from Lou Lister Park on event days",
+    ],
+    officialTransport: {
+      label: "Queensland Country Bank Stadium — getting here",
+      url: "https://queenslandcountrybankstadium.com.au/plan-your-visit/getting-here",
+    },
+    verified: true,
   },
 ];
 
@@ -244,8 +291,8 @@ export const cities: City[] = [
       { name: "Manly ferry", why: "The cheapest harbour cruise there is" },
     ],
     dayTrips: [{ name: "Blue Mountains", why: "About two hours west by train" }],
-    airport: "Sydney Airport (SYD), about 20 minutes by train to the city",
-    verified: false,
+    airport: "Sydney Airport (SYD), about 15 minutes by train to Central",
+    verified: true,
   },
   {
     slug: "perth",
@@ -275,7 +322,7 @@ export const cities: City[] = [
       { name: "Swan Valley", why: "Wineries and breweries 30 minutes from the city" },
     ],
     airport: "Perth Airport (PER), linked to the city by train",
-    verified: false,
+    verified: true,
   },
   {
     slug: "melbourne",
@@ -297,7 +344,7 @@ export const cities: City[] = [
       { area: "Docklands waterfront", why: "Right next to the stadium" },
     ],
     sights: [
-      { name: "MCG tour & National Sports Museum", why: "Essential for any sports fan" },
+      { name: "MCG tour & Australian Sports Museum", why: "Essential for any sports fan (closed on MCG event days)" },
       { name: "Queen Victoria Market", why: "Food, coffee and souvenirs" },
     ],
     dayTrips: [
@@ -305,7 +352,7 @@ export const cities: City[] = [
       { name: "Yarra Valley", why: "Wine country about an hour away" },
     ],
     airport: "Melbourne Airport (MEL), SkyBus to Southern Cross station",
-    verified: false,
+    verified: true,
   },
   {
     slug: "brisbane",
@@ -335,7 +382,7 @@ export const cities: City[] = [
       { name: "Sunshine Coast", why: "Quieter beaches and hinterland to the north" },
     ],
     airport: "Brisbane Airport (BNE), Airtrain to the city",
-    verified: false,
+    verified: true,
   },
   {
     slug: "adelaide",
@@ -357,7 +404,7 @@ export const cities: City[] = [
       { area: "Adelaide Central Market", why: "Food hall and produce" },
     ],
     sights: [
-      { name: "Adelaide Oval stadium tour", why: "Includes the roof climb option" },
+      { name: "RoofClimb Adelaide Oval", why: "Walk across the stadium roof, 50 m above the field" },
       { name: "Adelaide Botanic Garden", why: "Free and central" },
     ],
     dayTrips: [
@@ -365,7 +412,7 @@ export const cities: City[] = [
       { name: "Kangaroo Island", why: "Wildlife; ferry or short flight" },
     ],
     airport: "Adelaide Airport (ADL), about 15 minutes from the city",
-    verified: false,
+    verified: true,
   },
   {
     slug: "newcastle",
@@ -379,7 +426,7 @@ export const cities: City[] = [
     stayAreas: [
       { area: "City centre / Honeysuckle", why: "Harbourfront, close to the beaches" },
       { area: "Merewether & Bar Beach", why: "Beach stays" },
-      { area: "Sydney (day trip)", why: "Many fans visit from Sydney, about 2.5 hours away by train" },
+      { area: "Sydney (day trip)", why: "Many fans visit from Sydney, about 2.5–3 hours away by train" },
     ],
     eatDrinkAreas: [
       { area: "Darby Street", why: "Cafés, pubs and restaurants" },
@@ -391,7 +438,7 @@ export const cities: City[] = [
     ],
     dayTrips: [{ name: "Hunter Valley", why: "Australia's oldest wine region, under an hour away" }],
     airport: "Newcastle Airport (NTL); Sydney Airport by train or road",
-    verified: false,
+    verified: true,
   },
   {
     slug: "townsville",
@@ -414,14 +461,14 @@ export const cities: City[] = [
     ],
     sights: [
       { name: "Castle Hill", why: "Sunrise walk with views over the city" },
-      { name: "Reef HQ", why: "Great Barrier Reef aquarium" },
+      { name: "The Strand & Rock Pool", why: "Beachfront promenade with a free, netted saltwater swimming pool" },
     ],
     dayTrips: [
       { name: "Magnetic Island", why: "Beaches and wild koalas, 20 minutes by ferry" },
       { name: "Great Barrier Reef", why: "Snorkel and dive trips" },
     ],
     airport: "Townsville Airport (TSV), about 10 minutes from the city",
-    verified: false,
+    verified: true,
   },
 ];
 

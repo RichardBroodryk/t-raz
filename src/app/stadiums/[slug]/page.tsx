@@ -72,6 +72,11 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
                 </li>
               ))}
               <li>
+                <a href={stadium.officialTransport.url} target="_blank" rel="noopener">
+                  Match-day transport: {stadium.officialTransport.label} →
+                </a>
+              </li>
+              <li>
                 <a
                   href={mapsLink(`${stadium.knownAs ?? stadium.name}, ${city.name}, Australia`)}
                   target="_blank"
