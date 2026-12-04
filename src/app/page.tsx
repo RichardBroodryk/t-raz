@@ -78,10 +78,12 @@ export default function HomePage() {
               <h3>Domestic leagues</h3>
               <p>URC, Currie Cup, Premiership, Top 14, Super Rugby and the European cups.</p>
             </div>
-            <div className="card">
+            <Link className="card" href="/world-cup-2027/teams/">
+              <div className="meta">Live now</div>
               <h3>Follow-your-team planner</h3>
-              <p>Pick your nation and get every match, city and travel leg in one plan.</p>
-            </div>
+              <p>Every match, city and travel leg in one plan — Springboks first.</p>
+              <div className="more">Find your team →</div>
+            </Link>
           </div>
         </div>
       </section>
