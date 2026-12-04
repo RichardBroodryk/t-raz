@@ -18,6 +18,11 @@ export const metadata: Metadata = {
     siteName: `${site.name} — ${site.longName}`,
     type: "website",
     description: site.description,
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${site.name} — ${site.tagline}` }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og.png"],
   },
 };
 
@@ -32,6 +37,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="site-header">
           <div className="container">
             <Link href="/" className="brand" aria-label="T-RAZ home">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/mark.svg" alt="" width={34} height={34} className="brand-logo" />
               <span className="brand-mark">T-RAZ</span>
               <span className="brand-sub">{site.longName}</span>
             </Link>
