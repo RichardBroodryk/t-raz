@@ -59,6 +59,13 @@ export const tournament = {
   final: { date: "13 November 2027", stadiumSlug: "stadium-australia" },
 };
 
+export type Venue = {
+  name: string;
+  kind: "Pub" | "Brewery" | "Sports bar" | "Bar" | "Food & drink precinct" | "Restaurant & bar";
+  note: string;
+  checkedSource: string; // where existence/location was confirmed (Dec 2026)
+};
+
 export type Stadium = {
   slug: string;
   name: string; // tournament name
@@ -69,6 +76,7 @@ export type Stadium = {
   highlights: string[];
   gettingThere: string[];
   officialTransport: Source; // official planner for match-day transport
+  preMatch: Venue[]; // checked to exist; always "check hours before you go"
   verified: boolean; // transport details checked against official sources
 };
 
@@ -111,6 +119,26 @@ export const stadiums: Stadium[] = [
       label: "Transport for NSW — events",
       url: "https://transportnsw.info/events",
     },
+    preMatch: [
+      {
+        name: "The Locker Room",
+        kind: "Sports bar",
+        note: "Between Olympic Park station and the stadium — the obvious meeting point",
+        checkedSource: "https://www.timeout.com/sydney/hotels/become-a-concert-pro-with-these-hacks-to-sydney-olympic-park",
+      },
+      {
+        name: "The Brewery Bar + Kitchen",
+        kind: "Pub",
+        note: "At the Novotel, between the station and the stadium; open late on event days",
+        checkedSource: "https://www.sydney.com/destinations/sydney/sydney-west/sydney-olympic-park/food-and-drink/the-brewery-bar-and-kitchen",
+      },
+      {
+        name: "Boulevard Brasserie & Bar",
+        kind: "Restaurant & bar",
+        note: "Sit-down pre-match meal with views of the stadium (Novotel)",
+        checkedSource: "https://sitchu.com.au/sydney/restaurants/best-restaurants-sydney-olympic-park",
+      },
+    ],
     verified: true,
   },
   {
@@ -133,6 +161,32 @@ export const stadiums: Stadium[] = [
       label: "Transport for NSW — getting to Moore Park",
       url: "https://transportnsw.info/travel-info/visiting-nsw/getting-to-moore-park",
     },
+    preMatch: [
+      {
+        name: "Captain Cook Hotel",
+        kind: "Pub",
+        note: "Renovated corner pub with courtyard, right by Moore Park",
+        checkedSource: "https://www.timeout.com/sydney/bars/the-best-pubs-near-the-scg-and-allianz-stadium",
+      },
+      {
+        name: "The Bat & Ball Hotel",
+        kind: "Pub",
+        note: "A pre-game institution since 1929, on the walk from Surry Hills",
+        checkedSource: "https://www.timeout.com/sydney/bars/the-best-pubs-near-the-scg-and-allianz-stadium",
+      },
+      {
+        name: "Entertainment Quarter",
+        kind: "Food & drink precinct",
+        note: "Bars and restaurants next to the stadium, including Watson's with a big screen",
+        checkedSource: "https://www.entertainmentquarter.com.au/where-to-go-for-a-drink-or-feed-near-the-scg-your-guide-to-pre-and-post-game-eats-at-the-entertainment-quarter",
+      },
+      {
+        name: "Aurora Hotel",
+        kind: "Pub",
+        note: "Popular stop in Surry Hills on the walk from Central",
+        checkedSource: "https://www.timeout.com/sydney/bars/the-best-pubs-near-the-scg-and-allianz-stadium",
+      },
+    ],
     verified: true,
   },
   {
@@ -155,6 +209,26 @@ export const stadiums: Stadium[] = [
       label: "Transperth — Optus Stadium",
       url: "https://www.transperth.wa.gov.au/Journey-Planner/Optus-Stadium",
     },
+    preMatch: [
+      {
+        name: "The Camfield",
+        kind: "Pub",
+        note: "Huge pub about 100 m from the stadium: several bars, big screens and a beer garden — arrive early",
+        checkedSource: "https://www.visitperth.com/eat-and-drink/bars-and-pubs/venues/the-camfield",
+      },
+      {
+        name: "Blasta Brewing",
+        kind: "Brewery",
+        note: "Brewery near Burswood station, a short walk to the ground",
+        checkedSource: "https://www.victoriapark.wa.gov.au/gamedayplans.aspx",
+      },
+      {
+        name: "The Globe",
+        kind: "Pub",
+        note: "Big CBD beer garden across the road from the station for stadium trains",
+        checkedSource: "https://perthisok.com/eat-drink/the-globe-food-drink-perth-cbd",
+      },
+    ],
     verified: true,
   },
   {
@@ -176,6 +250,26 @@ export const stadiums: Stadium[] = [
       label: "Adelaide Metro — transport to Adelaide Oval",
       url: "https://adelaidemetro.com.au/plan-a-trip/transport-to-adelaide-oval",
     },
+    preMatch: [
+      {
+        name: "Home Ground",
+        kind: "Bar",
+        note: "On the riverbank, a short stroll over the footbridge to the Oval",
+        checkedSource: "https://www.indailysa.com.au/citymag/food-drink/2026/04/09/a-foodies-guide-to-gather-round",
+      },
+      {
+        name: "The Guardsman",
+        kind: "Sports bar",
+        note: "Next to Adelaide Railway Station on North Terrace, with plenty of screens",
+        checkedSource: "https://www.experienceadelaide.com.au/blog/help-me-find-a-post-footy-pub/",
+      },
+      {
+        name: "Cathedral Hotel",
+        kind: "Pub",
+        note: "Heritage pub in North Adelaide with a terrace near the Oval",
+        checkedSource: "https://www.timeout.com/adelaide/bars/adelaides-best-pubs",
+      },
+    ],
     verified: true,
   },
   {
@@ -198,6 +292,20 @@ export const stadiums: Stadium[] = [
       label: "Marvel Stadium — getting here",
       url: "https://marvelstadium.com.au/getting-here/",
     },
+    preMatch: [
+      {
+        name: "Moon Dog Doglands",
+        kind: "Food & drink precinct",
+        note: "Outside Gate 7 — open on Marvel Stadium event days only",
+        checkedSource: "https://whatson.melbourne.vic.gov.au/eat-and-drink/moon-dog-doglands",
+      },
+      {
+        name: "Quarterhouse",
+        kind: "Pub",
+        note: "Three-level pub opposite Southern Cross station, with screens and a rooftop",
+        checkedSource: "https://concreteplayground.com/australia/food-drink/now-open-quarterhouse-southern-cross-station",
+      },
+    ],
     verified: true,
   },
   {
@@ -220,6 +328,26 @@ export const stadiums: Stadium[] = [
       label: "Suncorp Stadium — public transport",
       url: "https://suncorpstadium.com.au/plan-your-visit/getting-here/public-transport",
     },
+    preMatch: [
+      {
+        name: "The Caxton Hotel",
+        kind: "Pub",
+        note: "Dating to 1864 and the unofficial home of big-match nights — a short walk to the stadium",
+        checkedSource: "https://www.indailyqld.com.au/theweekendedition-brisbane/best-of/2026/06/16/brisbanes-best-sports-bars",
+      },
+      {
+        name: "Caxton Street Brewing Co.",
+        kind: "Brewery",
+        note: "Brewery in Petrie Terrace, about 10 minutes' walk from the stadium",
+        checkedSource: "https://visit.brisbane.qld.au/inspiration/pre-and-post-game-at-suncorp-stadium",
+      },
+      {
+        name: "Brewski",
+        kind: "Bar",
+        note: "Craft beer bar on Caxton Street",
+        checkedSource: "https://craftypint.com/bar/406/Brewski",
+      },
+    ],
     verified: true,
   },
   {
@@ -239,6 +367,32 @@ export const stadiums: Stadium[] = [
       label: "Transport for NSW — events",
       url: "https://transportnsw.info/events",
     },
+    preMatch: [
+      {
+        name: "General Roberts Hotel",
+        kind: "Pub",
+        note: "Big local pub close to the stadium, plenty of room for groups",
+        checkedSource: "https://www.hunterhunter.com.au/newcastle/eat-drink/best-sports-bars-newcastle/",
+      },
+      {
+        name: "Wests Leagues Club",
+        kind: "Sports bar",
+        note: "About a 10-minute walk; a popular gathering point for home and away fans",
+        checkedSource: "https://aleagues.com.au/?p=209331",
+      },
+      {
+        name: "Sunnyside Tavern",
+        kind: "Pub",
+        note: "In Broadmeadow, less than a kilometre from the stadium",
+        checkedSource: "https://www.timeout.com/sydney/bars/sunnyside-tavern",
+      },
+      {
+        name: "Grainfed Brewing Company",
+        kind: "Brewery",
+        note: "Craft brewery in Lambton, close to the stadium",
+        checkedSource: "https://www.hunterhunter.com.au/newcastle/life-style/new-to-newcastle/",
+      },
+    ],
     verified: true,
   },
   {
@@ -261,6 +415,26 @@ export const stadiums: Stadium[] = [
       label: "Queensland Country Bank Stadium — getting here",
       url: "https://queenslandcountrybankstadium.com.au/plan-your-visit/getting-here",
     },
+    preMatch: [
+      {
+        name: "The TapHouse Townsville",
+        kind: "Bar",
+        note: "Award-winning craft beer bar on Flinders Street, a short walk to the stadium",
+        checkedSource: "https://www.queensland.com/sg/en/things-to-do/food-and-drink/p-64e1ffe18344c93404789642-the-taphouse-townsville",
+      },
+      {
+        name: "Molly Malone's",
+        kind: "Pub",
+        note: "Irish pub in the city centre with live music on weekends",
+        checkedSource: "https://www.theurbanlist.com/townsville/a-list/best-townsville-pubs",
+      },
+      {
+        name: "The Commonwealth Hotel",
+        kind: "Pub",
+        note: "Pub close to the stadium",
+        checkedSource: "https://www.queensland.com/sg/en/things-to-do/food-and-drink/p-64e1ffe18344c93404789642-the-taphouse-townsville",
+      },
+    ],
     verified: true,
   },
 ];

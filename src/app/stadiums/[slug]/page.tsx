@@ -6,6 +6,7 @@ import { mapsLink } from "@/lib/booking";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
+import PreMatchList from "@/components/PreMatchList";
 
 type Params = { slug: string };
 
@@ -87,6 +88,12 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
               </li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <PreMatchList venues={stadium.preMatch} cityName={city.name} />
         </div>
       </section>
 

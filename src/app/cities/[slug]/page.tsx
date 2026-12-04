@@ -6,6 +6,7 @@ import { mapsLink } from "@/lib/booking";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
+import PreMatchList from "@/components/PreMatchList";
 
 type Params = { slug: string };
 
@@ -62,6 +63,19 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
               </Link>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className={cityStadiums.length > 1 ? "container two-col" : "container"}>
+          {cityStadiums.map((s) => (
+            <PreMatchList
+              key={s.slug}
+              venues={s.preMatch}
+              cityName={city.name}
+              title={cityStadiums.length > 1 ? `Before a match at ${s.name}` : "Pre-match pubs, bars & food"}
+            />
+          ))}
         </div>
       </section>
 
