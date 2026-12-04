@@ -67,6 +67,8 @@ export type Photo = {
   alt: string;
   credit: string; // e.g. "Photo: Jane Smith / Unsplash"
   sourceUrl?: string;
+  license?: { name: string; url: string }; // required for CC BY / CC BY-SA
+  modified?: string; // e.g. "cropped" — CC licences require noting changes
 };
 
 export type Venue = {
@@ -199,6 +201,14 @@ export const stadiums: Stadium[] = [
         checkedSource: "https://www.timeout.com/sydney/bars/the-best-pubs-near-the-scg-and-allianz-stadium",
       },
     ],
+    photo: {
+      src: "/photos/sydney-football-stadium.webp",
+      alt: "Sydney Football Stadium at dusk",
+      credit: "Photo: Simon_sees / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=138852956",
+      license: { name: "CC BY 2.0", url: "https://creativecommons.org/licenses/by/2.0/" },
+      modified: "cropped",
+    },
     verified: true,
   },
   {
@@ -282,6 +292,14 @@ export const stadiums: Stadium[] = [
         checkedSource: "https://www.timeout.com/adelaide/bars/adelaides-best-pubs",
       },
     ],
+    photo: {
+      src: "/photos/adelaide-oval.webp",
+      alt: "Wallabies v Springboks rugby test at Adelaide Oval",
+      credit: "Photo: WolfishJT / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=122678277",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      modified: "cropped",
+    },
     verified: true,
   },
   {
@@ -318,6 +336,14 @@ export const stadiums: Stadium[] = [
         checkedSource: "https://concreteplayground.com/australia/food-drink/now-open-quarterhouse-southern-cross-station",
       },
     ],
+    photo: {
+      src: "/photos/docklands-stadium.webp",
+      alt: "Aerial view of Docklands Stadium, Melbourne",
+      credit: "Photo: Bob Tan / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=77126627",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      modified: "cropped",
+    },
     verified: true,
   },
   {
@@ -360,6 +386,14 @@ export const stadiums: Stadium[] = [
         checkedSource: "https://craftypint.com/bar/406/Brewski",
       },
     ],
+    photo: {
+      src: "/photos/brisbane-stadium.webp",
+      alt: "Rugby match under lights at Brisbane Stadium",
+      credit: "Photo: MarioBayo / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/w/index.php?curid=147781733",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/" },
+      modified: "cropped",
+    },
     verified: true,
   },
   {
