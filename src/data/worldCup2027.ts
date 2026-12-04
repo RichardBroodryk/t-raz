@@ -512,6 +512,7 @@ export const cities: City[] = [
     ],
     dayTrips: [{ name: "Blue Mountains", why: "About two hours west by train" }],
     airport: "Sydney Airport (SYD), about 15 minutes by train to Central",
+    photo: { src: "/photos/sydney.webp", alt: "Sydney Opera House and Harbour Bridge", credit: "Photo: Caleb / Unsplash" },
     verified: true,
   },
   {
@@ -542,6 +543,7 @@ export const cities: City[] = [
       { name: "Swan Valley", why: "Wineries and breweries 30 minutes from the city" },
     ],
     airport: "Perth Airport (PER), linked to the city by train",
+    photo: { src: "/photos/perth.webp", alt: "Perth city skyline across the Swan River", credit: "Photo: Steve Doig / Unsplash" },
     verified: true,
   },
   {
@@ -572,6 +574,7 @@ export const cities: City[] = [
       { name: "Yarra Valley", why: "Wine country about an hour away" },
     ],
     airport: "Melbourne Airport (MEL), SkyBus to Southern Cross station",
+    photo: { src: "/photos/melbourne.webp", alt: "Southbank and the Yarra River at dusk, Melbourne", credit: "Photo: Taso Katsionis / Unsplash" },
     verified: true,
   },
   {
