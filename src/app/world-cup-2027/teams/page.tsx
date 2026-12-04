@@ -5,6 +5,7 @@ import { officialSchedulePdf } from "@/data/fixtures2027";
 import RazBanner from "@/components/RazBanner";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/world-cup-2027/teams/" },
   title: "Follow your team — World Cup 2027 pools & routes",
   description:
     "All six World Cup 2027 pools and a city-by-city travel route for your team: matches, kick-off times, flights between host cities.",

@@ -12,6 +12,7 @@ import {
 import RazBanner from "@/components/RazBanner";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/world-cup-2027/" },
   title: "World Cup 2027 Australia — fan travel guide",
   description:
     "Rugby World Cup 2027 travel guide: all 7 Australian host cities and 8 stadiums, dates, time differences, where to stay, eat, drink and explore.",

@@ -1,7 +1,10 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { cities, tournament, stadiumsInCity } from "@/data/worldCup2027";
 import RazBanner from "@/components/RazBanner";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function HomePage() {
   return (

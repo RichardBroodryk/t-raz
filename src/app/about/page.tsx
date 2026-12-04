@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about/" },
   title: "About T-RAZ, privacy & affiliate links",
   description: "Who makes T-RAZ, how the guide is funded, and how we handle your privacy.",
 };

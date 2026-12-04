@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!t) return {};
   const who = t.nickname ? `${t.nickname} (${t.name})` : t.name;
   return {
+    alternates: { canonical: `/teams/${t.slug}/` },
     title: `${t.nickname ?? t.name} World Cup 2027 travel route — fixtures, cities, kick-off times`,
     description: `Follow ${who} at World Cup 2027: all pool matches, host cities, ${t.homeTimeLabel} kick-off times, travel legs and knockout paths across Australia.`,
   };

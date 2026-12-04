@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!stadium) return {};
   const city = getCity(stadium.citySlug)!;
   return {
+    alternates: { canonical: `/stadiums/${stadium.slug}/` },
     title: `${stadium.name}, ${city.name} — rugby fan guide`,
     description: `How to get to ${stadium.name}${stadium.knownAs ? ` (${stadium.knownAs})` : ""} in ${city.name} for World Cup 2027, plus where to stay and drink nearby.`,
   };
