@@ -694,6 +694,7 @@ export const cities: City[] = [
       { name: "Great Barrier Reef", why: "Snorkel and dive trips" },
     ],
     airport: "Townsville Airport (TSV), about 10 minutes from the city",
+    photo: { src: "/photos/townsville.webp", alt: "Palm trees along The Strand, Townsville", credit: "Photo: Steve Davidson / Unsplash" },
     verified: true,
   },
 ];
