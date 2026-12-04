@@ -568,6 +568,7 @@ export const cities: City[] = [
       { name: "Sunshine Coast", why: "Quieter beaches and hinterland to the north" },
     ],
     airport: "Brisbane Airport (BNE), Airtrain to the city",
+    photo: { src: "/photos/brisbane.webp", alt: "The Story Bridge lit up at night over the Brisbane River", credit: "Photo: Michael / Unsplash" },
     verified: true,
   },
   {
@@ -598,6 +599,7 @@ export const cities: City[] = [
       { name: "Kangaroo Island", why: "Wildlife; ferry or short flight" },
     ],
     airport: "Adelaide Airport (ADL), about 15 minutes from the city",
+    photo: { src: "/photos/adelaide.webp", alt: "The River Torrens and Riverbank footbridge in Adelaide", credit: "Photo: Jasmine Lafreniere / Unsplash" },
     verified: true,
   },
   {
@@ -624,6 +626,7 @@ export const cities: City[] = [
     ],
     dayTrips: [{ name: "Hunter Valley", why: "Australia's oldest wine region, under an hour away" }],
     airport: "Newcastle Airport (NTL); Sydney Airport by train or road",
+    photo: { src: "/photos/newcastle.webp", alt: "Nobbys Beach and lighthouse, Newcastle", credit: "Photo: Dominic Suryaputra / Unsplash" },
     verified: true,
   },
   {

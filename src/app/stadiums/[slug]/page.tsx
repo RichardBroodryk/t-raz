@@ -47,7 +47,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
           address: { "@type": "PostalAddress", addressLocality: city.name, addressRegion: city.state, addressCountry: "AU" },
         }}
       />
-      <section className="hero compact" style={heroStyle(stadium.photo)}>
+      <section className="hero compact" style={heroStyle(stadium.photo ?? city.photo)}>
         <div className="container">
           <div className="breadcrumb">
             <Link href="/world-cup-2027/">World Cup 2027</Link> ›{" "}
@@ -59,7 +59,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
             <span className="pill">{city.name}</span>
             <span className="pill">{stadium.capacity.toLocaleString("en-ZA")} seats</span>
           </div>
-          <PhotoCredit photo={stadium.photo} />
+          <PhotoCredit photo={stadium.photo ?? city.photo} />
         </div>
       </section>
 
