@@ -4,7 +4,7 @@ import type { Photo } from "@/data/worldCup2027";
 export function heroStyle(photo?: Photo): React.CSSProperties | undefined {
   if (!photo) return undefined;
   return {
-    backgroundImage: `linear-gradient(160deg, rgba(11,31,58,0.88), rgba(7,21,40,0.72)), url(${photo.src})`,
+    backgroundImage: `linear-gradient(160deg, rgba(10,29,94,0.86), rgba(3,15,64,0.74)), url(${photo.src})`,
     backgroundSize: "cover",
     backgroundPosition: "center",
   };

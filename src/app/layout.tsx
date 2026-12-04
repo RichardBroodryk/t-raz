@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#071528",
+  themeColor: "#030f40",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -50,8 +50,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="container">
             <Link href="/" className="brand" aria-label="T-RAZ home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/mark.svg" alt="" width={34} height={34} className="brand-logo" />
-              <span className="brand-mark">T-RAZ</span>
+              <img src="/brand/traz-mark.webp" alt="" width={76} height={38} className="brand-logo" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/traz-wordmark.webp" alt="T-RAZ" width={120} height={20} className="brand-word" />
               <span className="brand-sub">{site.longName}</span>
             </Link>
             <nav className="nav" aria-label="Main">

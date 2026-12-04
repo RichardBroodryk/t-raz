@@ -8,8 +8,10 @@ export default function HomePage() {
     <>
       <section className="hero">
         <div className="container">
-          <span className="eyebrow">{site.longName}</span>
-          <h1>T-RAZ</h1>
+          <h1 className="hero-logo">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/brand/traz-logo.webp" alt="T-RAZ — Travel Rugby" width={440} height={294} />
+          </h1>
           <p className="tagline">{site.tagline}</p>
           <p className="lead">
             Where to stay, eat, drink and explore in every city where rugby is
