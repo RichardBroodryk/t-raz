@@ -1,0 +1,431 @@
+// =====================================================
+// T-RAZ — WORLD CUP 2027 (AUSTRALIA) DATA
+//
+// Two kinds of content live here:
+//  1. TOURNAMENT FACTS (dates, venues, capacities, match
+//     allocations): taken from World Rugby / Rugby Australia
+//     announcements — see `sources` below.
+//  2. TRAVEL GUIDANCE (areas, transport, sights): drafted
+//     from general knowledge. Every city carries
+//     `verified: false` until each line has been checked,
+//     and the site shows a "being verified" note until then.
+//
+// Rule: never add a specific restaurant, bar or hotel here
+// unless it has been checked to exist and be open.
+// =====================================================
+
+export type Source = { label: string; url: string };
+
+export const sources: Source[] = [
+  {
+    label: "World Rugby — seven host cities confirmed",
+    url: "https://www.world.rugby/news/981084/australia-preparing-for-a-nationwide-festival-of-rugby-as-seven-host-cities-confirmed",
+  },
+  {
+    label: "World Rugby — eight venues selected",
+    url: "https://www.world.rugby/news/1019915/eight-state-of-the-art-venues-across-australia-to-host-mens-rugby-world-cup-2027",
+  },
+  {
+    label: "World Rugby — schedule, dates and tickets",
+    url: "https://www.world.rugby/news/1020949/mens-rugby-world-cup-2027-schedule-revealed-with-first-tickets-available-from-18-february",
+  },
+  {
+    label: "Rugby Australia — stadiums locked in",
+    url: "https://www.rugby.com.au/news/stadiums-locked-in-for-2027-rugby-world-cup-2026121",
+  },
+];
+
+export const officialScheduleUrl =
+  "https://www.rugbyworldcup.com/2027";
+
+export const tournament = {
+  name: "Rugby World Cup 2027",
+  host: "Australia",
+  startDate: "2027-10-01",
+  endDate: "2027-11-13",
+  datesLabel: "1 October – 13 November 2027",
+  teams: 24,
+  matches: 52,
+  matchDays: 19,
+  cities: 7,
+  venues: 8,
+  openingMatch: {
+    label: "Australia v Hong Kong China",
+    date: "1 October 2027",
+    stadiumSlug: "perth-stadium",
+  },
+  final: { date: "13 November 2027", stadiumSlug: "stadium-australia" },
+};
+
+export type Stadium = {
+  slug: string;
+  name: string; // tournament name
+  knownAs?: string; // everyday / commercial name (can change)
+  citySlug: string;
+  capacity: number;
+  hosts: string; // match allocation, as announced
+  highlights: string[];
+  gettingThere: string[]; // DRAFT until verified
+  verified: boolean;
+};
+
+export type City = {
+  slug: string;
+  name: string;
+  state: string;
+  timeZone: string;
+  timeFromSouthAfrica: string;
+  intro: string;
+  stadiumSlugs: string[];
+  stayAreas: { area: string; why: string }[];
+  eatDrinkAreas: { area: string; why: string }[];
+  sights: { name: string; why: string }[];
+  dayTrips: { name: string; why: string }[];
+  airport: string;
+  verified: boolean;
+};
+
+export const stadiums: Stadium[] = [
+  {
+    slug: "stadium-australia",
+    name: "Stadium Australia",
+    knownAs: "Accor Stadium",
+    citySlug: "sydney",
+    capacity: 82000,
+    hosts: "The Final on 13 November 2027 (full match list: see the official schedule)",
+    highlights: [
+      "Largest venue of the tournament",
+      "Hosted the 2003 Rugby World Cup final",
+      "In Sydney Olympic Park, west of the city centre",
+    ],
+    gettingThere: [
+      "Train to Olympic Park station, then a short walk to the stadium",
+      "Allow extra time after the match: queues for trains back to the city are long",
+    ],
+    verified: false,
+  },
+  {
+    slug: "sydney-football-stadium",
+    name: "Sydney Football Stadium",
+    knownAs: "Allianz Stadium",
+    citySlug: "sydney",
+    capacity: 42500,
+    hosts: "Three pool matches and two Round of 16 matches",
+    highlights: [
+      "Modern rectangular stadium at Moore Park, close to the city",
+      "Next to the Sydney Cricket Ground and the Entertainment Quarter",
+    ],
+    gettingThere: [
+      "Light rail to Moore Park stop, or walk about 30 minutes from Central station",
+      "Surry Hills and Paddington are walkable for pre-match food and drinks",
+    ],
+    verified: false,
+  },
+  {
+    slug: "perth-stadium",
+    name: "Perth Stadium",
+    knownAs: "Optus Stadium",
+    citySlug: "perth",
+    capacity: 60000,
+    hosts: "The Opening Match: Australia v Hong Kong China, 1 October 2027 (full match list: see the official schedule)",
+    highlights: [
+      "Opening Match venue",
+      "On the Burswood peninsula, across the Swan River from the city",
+    ],
+    gettingThere: [
+      "Train to Perth Stadium station, right next to the ground",
+      "Walk from East Perth over the Matagarup Bridge across the river",
+    ],
+    verified: false,
+  },
+  {
+    slug: "adelaide-oval",
+    name: "Adelaide Oval",
+    citySlug: "adelaide",
+    capacity: 53000,
+    hosts: "Returning 2003 venue (full match list: see the official schedule)",
+    highlights: [
+      "One of the world's most beautiful sports grounds",
+      "A short walk from the city centre across the River Torrens",
+    ],
+    gettingThere: [
+      "Walk from the city centre over the Riverbank footbridge",
+      "Trams and buses run along North Terrace, close to the ground",
+    ],
+    verified: false,
+  },
+  {
+    slug: "docklands-stadium",
+    name: "Docklands Stadium",
+    knownAs: "Marvel Stadium",
+    citySlug: "melbourne",
+    capacity: 53000,
+    hosts: "Every match played with the roof closed (full match list: see the official schedule)",
+    highlights: [
+      "The only tournament venue with a roof",
+      "On the western edge of the city centre",
+    ],
+    gettingThere: [
+      "Walk from Southern Cross station, a few minutes away",
+      "Free city-centre trams run close to the stadium",
+    ],
+    verified: false,
+  },
+  {
+    slug: "brisbane-stadium",
+    name: "Brisbane Stadium",
+    knownAs: "Suncorp Stadium",
+    citySlug: "brisbane",
+    capacity: 52500,
+    hosts: "Returning 2003 venue (full match list: see the official schedule)",
+    highlights: [
+      "Famous rectangular ground at Lang Park, Milton",
+      "Caxton Street nearby is a classic pre-match strip",
+    ],
+    gettingThere: [
+      "Train to Roma Street or Milton station, then walk",
+      "Walkable from the city centre in about 20 minutes",
+    ],
+    verified: false,
+  },
+  {
+    slug: "newcastle-stadium",
+    name: "Newcastle Stadium",
+    knownAs: "McDonald Jones Stadium",
+    citySlug: "newcastle",
+    capacity: 30000,
+    hosts: "Four pool matches — Newcastle's first Rugby World Cup",
+    highlights: ["World Cup debut venue", "In Broadmeadow, west of the city centre"],
+    gettingThere: [
+      "Train to Broadmeadow station, then walk",
+      "Event buses usually run from the city on match days",
+    ],
+    verified: false,
+  },
+  {
+    slug: "north-queensland-stadium",
+    name: "North Queensland Stadium",
+    knownAs: "Queensland Country Bank Stadium",
+    citySlug: "townsville",
+    capacity: 25000,
+    hosts: "Four pool matches — Townsville's first Rugby World Cup",
+    highlights: [
+      "Opened in 2020; roof design inspired by the pandanus plant",
+      "Right on the edge of the city centre, by Ross Creek",
+    ],
+    gettingThere: ["Walk from the city centre and Flinders Street"],
+    verified: false,
+  },
+];
+
+export const cities: City[] = [
+  {
+    slug: "sydney",
+    name: "Sydney",
+    state: "New South Wales",
+    timeZone: "AEDT (UTC+11) from 3 October 2027",
+    timeFromSouthAfrica: "+9 hours (+8 before 3 October)",
+    intro:
+      "Host of the Final and two venues. Harbour, beaches and the biggest rugby crowd of the tournament.",
+    stadiumSlugs: ["stadium-australia", "sydney-football-stadium"],
+    stayAreas: [
+      { area: "City centre / Circular Quay", why: "Best for sightseeing and trains to Olympic Park" },
+      { area: "Surry Hills", why: "Walkable to the Sydney Football Stadium, full of bars and cafés" },
+      { area: "Parramatta", why: "Closer to Stadium Australia and usually cheaper" },
+    ],
+    eatDrinkAreas: [
+      { area: "The Rocks", why: "Historic pubs by the harbour" },
+      { area: "Surry Hills & Paddington", why: "Pre- and post-match for Moore Park games" },
+      { area: "Darling Harbour", why: "Big waterfront venues that show the matches" },
+    ],
+    sights: [
+      { name: "Sydney Opera House & Harbour Bridge", why: "The classic first-day walk" },
+      { name: "Bondi to Coogee coastal walk", why: "Cliffs, beaches and ocean pools" },
+      { name: "Manly ferry", why: "The cheapest harbour cruise there is" },
+    ],
+    dayTrips: [{ name: "Blue Mountains", why: "About two hours west by train" }],
+    airport: "Sydney Airport (SYD), about 20 minutes by train to the city",
+    verified: false,
+  },
+  {
+    slug: "perth",
+    name: "Perth",
+    state: "Western Australia",
+    timeZone: "AWST (UTC+8, no daylight saving)",
+    timeFromSouthAfrica: "+6 hours",
+    intro:
+      "Where it all kicks off: the Opening Match on 1 October. Australia's closest major city to South Africa.",
+    stadiumSlugs: ["perth-stadium"],
+    stayAreas: [
+      { area: "City centre / East Perth", why: "Walk to the stadium over the Matagarup Bridge" },
+      { area: "Northbridge", why: "Nightlife on the doorstep" },
+      { area: "Fremantle", why: "Port-town character, train link to the city" },
+    ],
+    eatDrinkAreas: [
+      { area: "Northbridge", why: "Perth's main bar and restaurant district" },
+      { area: "Elizabeth Quay & the city", why: "Waterfront spots close to the stadium walk" },
+      { area: "Fremantle", why: "Breweries, markets and fish and chips" },
+    ],
+    sights: [
+      { name: "Kings Park", why: "City views and botanic gardens" },
+      { name: "Cottesloe Beach", why: "Indian Ocean sunsets" },
+    ],
+    dayTrips: [
+      { name: "Rottnest Island", why: "Ferry from Fremantle or Perth; home of the quokka" },
+      { name: "Swan Valley", why: "Wineries and breweries 30 minutes from the city" },
+    ],
+    airport: "Perth Airport (PER), linked to the city by train",
+    verified: false,
+  },
+  {
+    slug: "melbourne",
+    name: "Melbourne",
+    state: "Victoria",
+    timeZone: "AEDT (UTC+11) from 3 October 2027",
+    timeFromSouthAfrica: "+9 hours (+8 before 3 October)",
+    intro:
+      "Australia's sports capital. Every match is played under the closed roof of Docklands Stadium.",
+    stadiumSlugs: ["docklands-stadium"],
+    stayAreas: [
+      { area: "City centre (CBD)", why: "Free trams, walk to the stadium" },
+      { area: "Southbank", why: "Riverside, near the arts and casino precinct" },
+      { area: "St Kilda", why: "Beachside, lively, tram to the city" },
+    ],
+    eatDrinkAreas: [
+      { area: "CBD laneways", why: "Hidden bars and cafés everywhere" },
+      { area: "Fitzroy & Collingwood", why: "Pubs and live music" },
+      { area: "Docklands waterfront", why: "Right next to the stadium" },
+    ],
+    sights: [
+      { name: "MCG tour & National Sports Museum", why: "Essential for any sports fan" },
+      { name: "Queen Victoria Market", why: "Food, coffee and souvenirs" },
+    ],
+    dayTrips: [
+      { name: "Great Ocean Road", why: "One of the world's great coastal drives" },
+      { name: "Yarra Valley", why: "Wine country about an hour away" },
+    ],
+    airport: "Melbourne Airport (MEL), SkyBus to Southern Cross station",
+    verified: false,
+  },
+  {
+    slug: "brisbane",
+    name: "Brisbane",
+    state: "Queensland",
+    timeZone: "AEST (UTC+10, no daylight saving)",
+    timeFromSouthAfrica: "+8 hours",
+    intro:
+      "Warm spring weather, a river city and one of the best rectangular stadiums in the world.",
+    stadiumSlugs: ["brisbane-stadium"],
+    stayAreas: [
+      { area: "City centre", why: "Walk or train to the stadium" },
+      { area: "South Bank", why: "Parklands, river and restaurants" },
+      { area: "Paddington / Milton", why: "Closest to the stadium" },
+    ],
+    eatDrinkAreas: [
+      { area: "Caxton Street", why: "The traditional pre-match strip by the stadium" },
+      { area: "Fortitude Valley", why: "Brisbane's nightlife district" },
+      { area: "Howard Smith Wharves", why: "Riverside venues under the Story Bridge" },
+    ],
+    sights: [
+      { name: "South Bank Parklands", why: "City beach, markets and river walks" },
+      { name: "Lone Pine Koala Sanctuary", why: "Hold a koala; boat trip up the river" },
+    ],
+    dayTrips: [
+      { name: "Gold Coast", why: "Beaches about an hour south" },
+      { name: "Sunshine Coast", why: "Quieter beaches and hinterland to the north" },
+    ],
+    airport: "Brisbane Airport (BNE), Airtrain to the city",
+    verified: false,
+  },
+  {
+    slug: "adelaide",
+    name: "Adelaide",
+    state: "South Australia",
+    timeZone: "ACDT (UTC+10:30) from 3 October 2027",
+    timeFromSouthAfrica: "+8.5 hours (+7.5 before 3 October)",
+    intro:
+      "Compact, walkable and surrounded by wine country, with a stadium a stroll from the city.",
+    stadiumSlugs: ["adelaide-oval"],
+    stayAreas: [
+      { area: "City centre", why: "Walk to Adelaide Oval" },
+      { area: "North Adelaide", why: "Quiet, historic, right next to the ground" },
+      { area: "Glenelg", why: "Beachside, tram to the city" },
+    ],
+    eatDrinkAreas: [
+      { area: "Rundle Street (East End)", why: "Pubs and restaurants" },
+      { area: "Peel & Leigh Street laneways", why: "Small bars" },
+      { area: "Adelaide Central Market", why: "Food hall and produce" },
+    ],
+    sights: [
+      { name: "Adelaide Oval stadium tour", why: "Includes the roof climb option" },
+      { name: "Adelaide Botanic Garden", why: "Free and central" },
+    ],
+    dayTrips: [
+      { name: "Barossa Valley", why: "Famous wine region about an hour away" },
+      { name: "Kangaroo Island", why: "Wildlife; ferry or short flight" },
+    ],
+    airport: "Adelaide Airport (ADL), about 15 minutes from the city",
+    verified: false,
+  },
+  {
+    slug: "newcastle",
+    name: "Newcastle",
+    state: "New South Wales",
+    timeZone: "AEDT (UTC+11) from 3 October 2027",
+    timeFromSouthAfrica: "+9 hours (+8 before 3 October)",
+    intro:
+      "A first-time host city: surf beaches, a lively harbour and the Hunter Valley on the doorstep.",
+    stadiumSlugs: ["newcastle-stadium"],
+    stayAreas: [
+      { area: "City centre / Honeysuckle", why: "Harbourfront, close to the beaches" },
+      { area: "Merewether & Bar Beach", why: "Beach stays" },
+      { area: "Sydney (day trip)", why: "Many fans visit from Sydney, about 2.5 hours away by train" },
+    ],
+    eatDrinkAreas: [
+      { area: "Darby Street", why: "Cafés, pubs and restaurants" },
+      { area: "Honeysuckle", why: "Harbourside dining" },
+    ],
+    sights: [
+      { name: "Bathers Way coastal walk", why: "Beach to beach along the coast" },
+      { name: "Nobbys Beach & lighthouse", why: "Harbour entrance views" },
+    ],
+    dayTrips: [{ name: "Hunter Valley", why: "Australia's oldest wine region, under an hour away" }],
+    airport: "Newcastle Airport (NTL); Sydney Airport by train or road",
+    verified: false,
+  },
+  {
+    slug: "townsville",
+    name: "Townsville",
+    state: "Queensland",
+    timeZone: "AEST (UTC+10, no daylight saving)",
+    timeFromSouthAfrica: "+8 hours",
+    intro:
+      "Tropical North Queensland and a first-time host: the Great Barrier Reef and Magnetic Island next door.",
+    stadiumSlugs: ["north-queensland-stadium"],
+    stayAreas: [
+      { area: "City centre", why: "Walk to the stadium" },
+      { area: "The Strand", why: "Beachfront promenade" },
+      { area: "Magnetic Island", why: "Island stay, short ferry ride" },
+    ],
+    eatDrinkAreas: [
+      { area: "Flinders Street", why: "Main pub and bar strip, near the stadium" },
+      { area: "Palmer Street", why: "Restaurant row across Ross Creek" },
+      { area: "The Strand", why: "Waterfront cafés" },
+    ],
+    sights: [
+      { name: "Castle Hill", why: "Sunrise walk with views over the city" },
+      { name: "Reef HQ", why: "Great Barrier Reef aquarium" },
+    ],
+    dayTrips: [
+      { name: "Magnetic Island", why: "Beaches and wild koalas, 20 minutes by ferry" },
+      { name: "Great Barrier Reef", why: "Snorkel and dive trips" },
+    ],
+    airport: "Townsville Airport (TSV), about 10 minutes from the city",
+    verified: false,
+  },
+];
+
+export const getCity = (slug: string) => cities.find((c) => c.slug === slug);
+export const getStadium = (slug: string) => stadiums.find((s) => s.slug === slug);
+export const stadiumsInCity = (citySlug: string) =>
+  stadiums.filter((s) => s.citySlug === citySlug);

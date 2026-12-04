@@ -1,0 +1,27 @@
+import { hotelsLink, toursLink, flightsLink } from "@/lib/booking";
+
+type Props = { place: string; label: string };
+
+export default function BookBox({ place, label }: Props) {
+  return (
+    <div className="book-box">
+      <h3>Plan your {label} trip</h3>
+      <p>Compare prices early: World Cup weeks book out fast.</p>
+      <div className="btn-row">
+        <a className="btn btn-gold" href={hotelsLink(place)} target="_blank" rel="sponsored noopener">
+          Hotels in {label}
+        </a>
+        <a className="btn btn-ghost" href={toursLink(place)} target="_blank" rel="sponsored noopener">
+          Tours &amp; activities
+        </a>
+        <a className="btn btn-ghost" href={flightsLink()} target="_blank" rel="sponsored noopener">
+          Flights
+        </a>
+      </div>
+      <p className="disclosure">
+        Some links may earn T-RAZ a small commission at no extra cost to you.
+        It keeps the guide free.
+      </p>
+    </div>
+  );
+}

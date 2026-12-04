@@ -1,0 +1,96 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
+import { cities, tournament, stadiumsInCity } from "@/data/worldCup2027";
+import RazBanner from "@/components/RazBanner";
+
+export default function HomePage() {
+  return (
+    <>
+      <section className="hero">
+        <div className="container">
+          <span className="eyebrow">{site.longName}</span>
+          <h1>T-RAZ</h1>
+          <p className="tagline">{site.tagline}</p>
+          <p className="lead">
+            Where to stay, eat, drink and explore in every city where rugby is
+            played — built by fans, for fans on the road.
+          </p>
+          <div className="btn-row">
+            <Link className="btn btn-gold" href="/world-cup-2027/">
+              World Cup 2027 guide
+            </Link>
+            <Link className="btn btn-ghost" href="#cities">
+              Browse host cities
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="container">
+          <span className="eyebrow" style={{ color: "var(--navy-700)" }}>
+            Australia · {tournament.datesLabel}
+          </span>
+          <h2 className="section-title">World Cup 2027: your travel hub</h2>
+          <p className="section-intro">
+            {tournament.matches} matches, {tournament.cities} host cities and{" "}
+            {tournament.venues} stadiums across Australia. Everything you need to
+            follow your team from the Opening Match in Perth to the Final in
+            Sydney.
+          </p>
+          <Link className="btn btn-navy" href="/world-cup-2027/">
+            Open the World Cup 2027 hub
+          </Link>
+        </div>
+      </section>
+
+      <section id="cities" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <h2 className="section-title">Host city guides</h2>
+          <p className="section-intro">
+            Stadium access, the best areas to stay, where fans eat and drink, and
+            what to see between matches.
+          </p>
+          <div className="grid">
+            {cities.map((c) => (
+              <Link key={c.slug} href={`/cities/${c.slug}/`} className="card">
+                <div className="meta">{c.state}</div>
+                <h3>{c.name}</h3>
+                <p>{c.intro}</p>
+                <div className="more">
+                  {stadiumsInCity(c.slug).map((s) => s.name).join(" · ")} →
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <h2 className="section-title">Coming next</h2>
+          <div className="grid">
+            <div className="card">
+              <h3>Test match venues</h3>
+              <p>Twickenham, Ellis Park, Eden Park, the Aviva, Stade de France and more.</p>
+            </div>
+            <div className="card">
+              <h3>Domestic leagues</h3>
+              <p>URC, Currie Cup, Premiership, Top 14, Super Rugby and the European cups.</p>
+            </div>
+            <div className="card">
+              <h3>Follow-your-team planner</h3>
+              <p>Pick your nation and get every match, city and travel leg in one plan.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <RazBanner />
+        </div>
+      </section>
+    </>
+  );
+}

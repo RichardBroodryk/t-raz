@@ -1,0 +1,73 @@
+import type { Metadata, Viewport } from "next";
+import Link from "next/link";
+import "./globals.css";
+import { site } from "@/lib/site";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${site.name} — ${site.tagline}`,
+    template: `%s | ${site.name}`,
+  },
+  description: site.description,
+  openGraph: {
+    siteName: `${site.name} — ${site.longName}`,
+    type: "website",
+    description: site.description,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#071528",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <header className="site-header">
+          <div className="container">
+            <Link href="/" className="brand" aria-label="T-RAZ home">
+              <span className="brand-mark">T-RAZ</span>
+              <span className="brand-sub">{site.longName}</span>
+            </Link>
+            <nav className="nav" aria-label="Main">
+              <Link href="/world-cup-2027/">World Cup 2027</Link>
+              <Link href="/#cities">Cities</Link>
+              <Link href="/about/">About</Link>
+            </nav>
+          </div>
+        </header>
+
+        <main>{children}</main>
+
+        <footer className="site-footer">
+          <div className="container footer-grid">
+            <div>
+              <h4>T-RAZ</h4>
+              <p>{site.tagline}</p>
+              <p>
+                A sister site of <a href={site.razUrl}>Rugby Anthem Zone</a>.
+              </p>
+            </div>
+            <div>
+              <h4>Independent guide</h4>
+              <p>
+                T-RAZ is an independent fan travel guide. It is not affiliated
+                with, or endorsed by, World Rugby, Rugby World Cup Limited or any
+                union or competition.
+              </p>
+            </div>
+            <div>
+              <h4>Good to know</h4>
+              <p>
+                <Link href="/about/">About, privacy &amp; affiliate links</Link>
+              </p>
+              <p>© {new Date().getFullYear()} Rugby Anthem Zone</p>
+            </div>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,144 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { cities, getCity, stadiumsInCity } from "@/data/worldCup2027";
+import { mapsLink } from "@/lib/booking";
+import BookBox from "@/components/BookBox";
+import RazBanner from "@/components/RazBanner";
+import DraftNotice from "@/components/DraftNotice";
+
+type Params = { slug: string };
+
+export function generateStaticParams(): Params[] {
+  return cities.map((c) => ({ slug: c.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
+  const { slug } = await params;
+  const city = getCity(slug);
+  if (!city) return {};
+  return {
+    title: `${city.name} rugby travel guide — World Cup 2027`,
+    description: `Rugby fan guide to ${city.name}: getting to the stadium, best areas to stay, where to eat and drink, and what to see between matches at World Cup 2027.`,
+  };
+}
+
+export default async function CityPage({ params }: { params: Promise<Params> }) {
+  const { slug } = await params;
+  const city = getCity(slug);
+  if (!city) notFound();
+  const cityStadiums = stadiumsInCity(city.slug);
+  const place = `${city.name}, Australia`;
+
+  return (
+    <>
+      <section className="hero compact">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href="/world-cup-2027/">World Cup 2027</Link> › {city.name}
+          </div>
+          <h1>{city.name}</h1>
+          <p className="lead">{city.intro}</p>
+          <div className="info-row">
+            <span className="pill">{city.state}</span>
+            <span className="pill">{city.timeZone}</span>
+            <span className="pill">{city.timeFromSouthAfrica} vs South Africa</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div className="container">
+          <h2 className="section-title">
+            {cityStadiums.length > 1 ? "The stadiums" : "The stadium"}
+          </h2>
+          <div className="grid">
+            {cityStadiums.map((s) => (
+              <Link key={s.slug} href={`/stadiums/${s.slug}/`} className="card">
+                <div className="meta">{s.capacity.toLocaleString("en-ZA")} seats</div>
+                <h3>{s.name}</h3>
+                <p>{s.hosts}</p>
+                <div className="more">How to get there →</div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container two-col">
+          <div>
+            <h2 className="section-title">Where to stay</h2>
+            <ul className="list">
+              {city.stayAreas.map((a) => (
+                <li key={a.area}>
+                  <strong>{a.area}</strong>
+                  <span>{a.why}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2 className="section-title">Eat &amp; drink</h2>
+            <ul className="list">
+              {city.eatDrinkAreas.map((a) => (
+                <li key={a.area}>
+                  <strong>
+                    <a href={mapsLink(`${a.area}, ${place}`)} target="_blank" rel="noopener">
+                      {a.area}
+                    </a>
+                  </strong>
+                  <span>{a.why}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container two-col">
+          <div>
+            <h2 className="section-title">See &amp; do</h2>
+            <ul className="list">
+              {city.sights.map((s) => (
+                <li key={s.name}>
+                  <strong>{s.name}</strong>
+                  <span>{s.why}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2 className="section-title">Day trips</h2>
+            <ul className="list">
+              {city.dayTrips.map((d) => (
+                <li key={d.name}>
+                  <strong>{d.name}</strong>
+                  <span>{d.why}</span>
+                </li>
+              ))}
+              <li>
+                <strong>Arriving</strong>
+                <span>{city.airport}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <BookBox place={place} label={city.name} />
+          {!city.verified && <DraftNotice />}
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <RazBanner />
+        </div>
+      </section>
+    </>
+  );
+}
