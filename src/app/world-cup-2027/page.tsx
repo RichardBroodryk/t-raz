@@ -7,7 +7,6 @@ import {
   sources,
   getStadium,
   getCity,
-  officialScheduleUrl,
 } from "@/data/worldCup2027";
 import RazBanner from "@/components/RazBanner";
 
@@ -99,9 +98,7 @@ export default function WorldCupPage() {
               official platform risks invalid tickets.
             </p>
             <p style={{ marginTop: 12 }}>
-              <a href={officialScheduleUrl} target="_blank" rel="noopener">
-                Official schedule &amp; tickets →
-              </a>
+              <Link href="/world-cup-2027/tickets/">Tickets &amp; official packages guide →</Link>
             </p>
           </div>
           <div className="card">

@@ -56,8 +56,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span className="brand-sub">{site.longName}</span>
             </Link>
             <nav className="nav" aria-label="Main">
-              <Link href="/world-cup-2027/">World Cup 2027</Link>
+              <Link href="/world-cup-2027/">World Cup<span className="hide-sm"> 2027</span></Link>
               <Link href="/#cities">Cities</Link>
+              <Link href="/world-cup-2027/tickets/">Tickets</Link>
               <Link href="/about/">About</Link>
             </nav>
           </div>

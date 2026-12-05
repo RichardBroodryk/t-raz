@@ -6,6 +6,7 @@ import { officialSchedulePdf } from "@/data/fixtures2027";
 import { getStadium, getCity } from "@/data/worldCup2027";
 import { flightsLink, hotelsLink } from "@/lib/booking";
 import RazBanner from "@/components/RazBanner";
+import TicketsBox from "@/components/TicketsBox";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
@@ -131,6 +132,12 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
               );
             })}
           </ol>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <TicketsBox team={team.name} />
         </div>
       </section>
 

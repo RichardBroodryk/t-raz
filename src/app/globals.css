@@ -243,3 +243,20 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
   .nav a { font-size: 0.8rem; }
 }
 .hero h1, .hero .lead, .hero .breadcrumb { text-shadow: 0 1px 10px rgba(3, 15, 64, 0.65); }
+
+.warning-box { background: #fff4e5; border: 1px solid #f0c27a; border-left: 6px solid var(--gold); border-radius: var(--radius); padding: 22px 24px; }
+.warning-box h2 { margin: 0 0 8px; font-size: 1.3rem; }
+.warning-box p { margin: 0; color: #4a3a12; }
+.agent-list { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 8px; }
+.agent-list a { font-weight: 600; }
+.agent-list.two-cols { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.tickets-box { background: var(--navy-800); color: var(--white); border-radius: var(--radius); padding: 26px; display: grid; gap: 22px; grid-template-columns: 1fr; border: 1px solid rgba(240, 190, 40, 0.35); }
+@media (min-width: 860px) { .tickets-box { grid-template-columns: 1.3fr 1fr; } }
+.tickets-box h3 { margin: 0 0 6px; font-size: 1.35rem; }
+.tickets-box p { margin: 0 0 16px; opacity: 0.88; }
+.tickets-agents { background: rgba(255, 255, 255, 0.06); border-radius: 12px; padding: 16px 18px; }
+.tickets-agents ul { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
+.tickets-agents a { color: var(--gold-soft); font-weight: 600; }
+.fine-light { font-size: 0.78rem; opacity: 0.7; }
+.hide-sm { }
+@media (max-width: 640px) { .hide-sm { display: none; } }
