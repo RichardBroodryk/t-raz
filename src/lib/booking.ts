@@ -42,7 +42,13 @@ export const partnerLinks = {
   carHireQeeq: "https://qeeq.tpx.lu/4OHzNA0X",
   transfersWelcomePickups: "https://tpx.lu/9DhrSiyn",
   // City-specific attraction links (Tiqets), keyed by city slug
-  attractionsTiqets: { sydney: "https://tiqets.tpx.lu/DxHXpyZR" } as Record<string, string>,
+  attractionsTiqets: {
+    sydney: "https://tiqets.tpx.lu/DxHXpyZR",
+    melbourne: "https://tiqets.tpx.lu/3KCkRfxe",
+    brisbane: "https://tiqets.tpx.lu/pZbylol2",
+    perth: "https://tiqets.tpx.lu/1vvPMdez",
+    adelaide: "https://tiqets.tpx.lu/xvcW5ILu",
+  } as Record<string, string>,
 };
 
 export function flightsLink() {
