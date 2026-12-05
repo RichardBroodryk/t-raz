@@ -7,6 +7,7 @@ import { getStadium, getCity } from "@/data/worldCup2027";
 import { flightsLink, hotelsLink } from "@/lib/booking";
 import RazBanner from "@/components/RazBanner";
 import TicketsBox from "@/components/TicketsBox";
+import TravelEssentials from "@/components/TravelEssentials";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
@@ -163,6 +164,12 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
               Compare flights
             </a>
           </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <TravelEssentials />
         </div>
       </section>
 

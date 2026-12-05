@@ -1,4 +1,4 @@
-import { hotelsLink, toursLink, flightsLink } from "@/lib/booking";
+import { hotelsLink, partnerLinks } from "@/lib/booking";
 
 type Props = { place: string; label: string };
 
@@ -11,11 +11,14 @@ export default function BookBox({ place, label }: Props) {
         <a className="btn btn-gold" href={hotelsLink(place)} target="_blank" rel="sponsored noopener">
           Hotels in {label}
         </a>
-        <a className="btn btn-ghost" href={toursLink(place)} target="_blank" rel="sponsored noopener">
+        <a className="btn btn-ghost" href={partnerLinks.toursKlook} target="_blank" rel="sponsored noopener">
           Tours &amp; activities
         </a>
-        <a className="btn btn-ghost" href={flightsLink()} target="_blank" rel="sponsored noopener">
+        <a className="btn btn-ghost" href={partnerLinks.flightsKiwi} target="_blank" rel="sponsored noopener">
           Flights
+        </a>
+        <a className="btn btn-ghost" href={partnerLinks.esimAiralo} target="_blank" rel="sponsored noopener">
+          eSIM data
         </a>
       </div>
       <p className="disclosure">

@@ -32,8 +32,19 @@ export function toursLink(place: string) {
   return withParam(url, "partner_id", affiliateIds.getYourGuidePartnerId);
 }
 
+// Approved Travelpayouts partner links (generated in the T-RAZ dashboard,
+// marker 611836). Each short link carries the affiliate tracking.
+export const partnerLinks = {
+  esimAiralo: "https://airalo.tpx.lu/nADF9GlG",
+  esimSaily: "https://saily.tpx.lu/87sNoMgE",
+  toursKlook: "https://klook.tpx.lu/UconrX41",
+  flightsKiwi: "https://kiwi.tpx.lu/xX2gVTpj",
+  // Waiting for corrected links (current ones open the wrong page):
+  // carHireQeeq, attractionsTiqets, transfersWelcomePickups
+};
+
 export function flightsLink() {
-  return "https://www.skyscanner.net/";
+  return partnerLinks.flightsKiwi;
 }
 
 export function mapsLink(place: string) {

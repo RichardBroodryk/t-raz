@@ -9,6 +9,7 @@ import {
   getCity,
 } from "@/data/worldCup2027";
 import RazBanner from "@/components/RazBanner";
+import TravelEssentials from "@/components/TravelEssentials";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/world-cup-2027/" },
@@ -110,6 +111,12 @@ export default function WorldCupPage() {
               cities early.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section style={{ paddingTop: 0 }}>
+        <div className="container">
+          <TravelEssentials />
         </div>
       </section>
 

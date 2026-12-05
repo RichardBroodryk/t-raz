@@ -260,3 +260,6 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .fine-light { font-size: 0.78rem; opacity: 0.7; }
 .hide-sm { }
 @media (max-width: 640px) { .hide-sm { display: none; } }
+
+.essential-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
+.essential-links a { font-weight: 700; }
