@@ -48,8 +48,14 @@ export default function AboutPage() {
           <h2>Privacy</h2>
           <p>
             T-RAZ does not ask you to create an account and does not collect
-            personal information. When you follow a link to a booking partner,
-            that partner's own privacy policy applies.
+            personal information such as your name or email.
+          </p>
+          <p>
+            To earn commission, T-RAZ uses Travelpayouts, an affiliate network.
+            Its script recognises links to booking partners (for example hotels
+            and tours) and may use cookies or similar technology so that a
+            booking can be credited to T-RAZ. When you follow a link to a
+            booking partner, that partner&apos;s own privacy policy applies.
           </p>
 
           <h2>Accuracy</h2>

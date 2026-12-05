@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import "./globals.css";
 import { site } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
@@ -65,6 +66,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </header>
 
         <main>{children}</main>
+
+        {/* Travelpayouts Drive: turns partner links (Booking.com, GetYourGuide…)
+            into T-RAZ affiliate links. Same file as the dashboard snippet. */}
+        <Script
+          id="travelpayouts-drive"
+          src="https://emrldtp.com/NjExODM2.js?t=611836"
+          strategy="afterInteractive"
+          data-cmp-ab="2"
+        />
 
         <footer className="site-footer">
           <div className="container footer-grid">
