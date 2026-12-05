@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cities, getCity, stadiumsInCity } from "@/data/worldCup2027";
-import { mapsLink } from "@/lib/booking";
+import { mapsLink, partnerLinks } from "@/lib/booking";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
@@ -131,6 +131,13 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
         <div className="container two-col">
           <div>
             <h2 className="section-title">See &amp; do</h2>
+            {partnerLinks.attractionsTiqets[city.slug] && (
+              <p className="section-intro" style={{ marginBottom: 12 }}>
+                <a href={partnerLinks.attractionsTiqets[city.slug]} target="_blank" rel="sponsored noopener">
+                  Skip-the-line tickets for {city.name} attractions (Tiqets) →
+                </a>
+              </p>
+            )}
             <ul className="list">
               {city.sights.map((s) => (
                 <li key={s.name}>
@@ -152,6 +159,10 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
               <li>
                 <strong>Arriving</strong>
                 <span>{city.airport}</span>
+                <span className="inline-links">
+                  <a href={partnerLinks.transfersWelcomePickups} target="_blank" rel="sponsored noopener">Book an airport transfer →</a>
+                  <a href={partnerLinks.carHireQeeq} target="_blank" rel="sponsored noopener">Car hire for day trips →</a>
+                </span>
               </li>
             </ul>
           </div>

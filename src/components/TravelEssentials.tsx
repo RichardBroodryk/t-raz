@@ -17,6 +17,16 @@ export default function TravelEssentials() {
       links: [{ label: "Search flights (Kiwi.com)", href: partnerLinks.flightsKiwi }],
     },
     {
+      title: "Airport transfers",
+      text: "Have a driver waiting at arrivals — easiest after a long-haul flight with bags and flags.",
+      links: [{ label: "Book a transfer (Welcome Pickups)", href: partnerLinks.transfersWelcomePickups }],
+    },
+    {
+      title: "Car hire for the drives",
+      text: "Handy for the Gold Coast from Brisbane, the Hunter Valley from Newcastle, or exploring around Townsville.",
+      links: [{ label: "Compare car hire (QEEQ)", href: partnerLinks.carHireQeeq }],
+    },
+    {
       title: "Things to do between matches",
       text: "Tours, day trips and attraction deals in every host city.",
       links: [{ label: "Tours & deals (Klook)", href: partnerLinks.toursKlook }],

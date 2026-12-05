@@ -39,8 +39,10 @@ export const partnerLinks = {
   esimSaily: "https://saily.tpx.lu/87sNoMgE",
   toursKlook: "https://klook.tpx.lu/UconrX41",
   flightsKiwi: "https://kiwi.tpx.lu/xX2gVTpj",
-  // Waiting for corrected links (current ones open the wrong page):
-  // carHireQeeq, attractionsTiqets, transfersWelcomePickups
+  carHireQeeq: "https://qeeq.tpx.lu/4OHzNA0X",
+  transfersWelcomePickups: "https://tpx.lu/9DhrSiyn",
+  // City-specific attraction links (Tiqets), keyed by city slug
+  attractionsTiqets: { sydney: "https://tiqets.tpx.lu/DxHXpyZR" } as Record<string, string>,
 };
 
 export function flightsLink() {

@@ -263,3 +263,6 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 
 .essential-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; }
 .essential-links a { font-weight: 700; }
+
+.inline-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.inline-links a { font-weight: 700; font-size: 0.92rem; }

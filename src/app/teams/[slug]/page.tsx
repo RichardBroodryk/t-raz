@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { teamRoutes, getTeamRoute, homeKickOff, teamSlug } from "@/data/teams2027";
 import { officialSchedulePdf } from "@/data/fixtures2027";
 import { getStadium, getCity } from "@/data/worldCup2027";
-import { flightsLink, hotelsLink } from "@/lib/booking";
+import { flightsLink, hotelsLink, partnerLinks } from "@/lib/booking";
 import RazBanner from "@/components/RazBanner";
 import TicketsBox from "@/components/TicketsBox";
 import TravelEssentials from "@/components/TravelEssentials";
@@ -162,6 +162,9 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
           <div className="btn-row" style={{ marginTop: 16 }}>
             <a className="btn btn-gold" href={flightsLink()} target="_blank" rel="sponsored noopener">
               Compare flights
+            </a>
+            <a className="btn btn-outline" href={partnerLinks.carHireQeeq} target="_blank" rel="sponsored noopener">
+              Car hire
             </a>
           </div>
         </div>
