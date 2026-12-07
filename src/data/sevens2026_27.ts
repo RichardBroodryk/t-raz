@@ -164,6 +164,7 @@ export const sevensStops: SevensStop[] = [
       { area: "East Perth", why: "Right next to the stadium, by the river." },
     ],
     hotelSearch: "East Perth, Perth, Australia",
+    klook: "https://klook.tpx.lu/to0ltkNw",
   },
   {
     slug: "vancouver",
@@ -193,6 +194,8 @@ export const sevensStops: SevensStop[] = [
       { area: "Gastown", why: "Historic bars and restaurants, a short walk or one SkyTrain stop away." },
     ],
     hotelSearch: "Downtown Vancouver, Canada",
+    klook: "https://klook.tpx.lu/e2zFxnqB",
+    tiqets: "https://tiqets.tpx.lu/BxTBztpB",
   },
   {
     slug: "new-york",
@@ -223,6 +226,8 @@ export const sevensStops: SevensStop[] = [
       { area: "Newark", why: "Closest to the stadium and the airport." },
     ],
     hotelSearch: "Jersey City, New Jersey",
+    klook: "https://klook.tpx.lu/950SWrmt",
+    tiqets: "https://tiqets.tpx.lu/NS9kS8vh",
   },
   {
     slug: "hong-kong",
@@ -281,6 +286,7 @@ export const sevensStops: SevensStop[] = [
       { area: "Campo Grande / station area", why: "Handy for the high-speed train from Madrid." },
     ],
     hotelSearch: "Valladolid, Spain",
+    klook: "https://klook.tpx.lu/ouGGQrRc",
   },
   {
     slug: "bordeaux",
@@ -311,6 +317,8 @@ export const sevensStops: SevensStop[] = [
       { area: "Saint-Jean", why: "Next to the main railway station, direct Tram C to the stadium." },
     ],
     hotelSearch: "Bordeaux centre, France",
+    klook: "https://klook.tpx.lu/pBCUyu1n",
+    tiqets: "https://tiqets.tpx.lu/94ixlrZQ",
   },
 ];
 
