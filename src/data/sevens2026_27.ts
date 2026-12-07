@@ -27,6 +27,8 @@ export type SevensStop = {
   airport: string;
   stayAreas: { area: string; why: string }[];
   hotelSearch: string;
+  klook?: string; // city-specific Klook affiliate link (Travelpayouts)
+  tiqets?: string; // city-specific Tiqets affiliate link (Travelpayouts)
   note?: string;
 };
 
@@ -130,6 +132,8 @@ export const sevensStops: SevensStop[] = [
       { area: "Marina Bay / City Hall", why: "On the Circle Line — a few stops to Stadium station — and the main sights." },
     ],
     hotelSearch: "Kallang, Singapore",
+    klook: "https://klook.tpx.lu/xiws5W75",
+    tiqets: "https://tiqets.tpx.lu/d6FQCsH8",
   },
   {
     slug: "perth",
@@ -248,6 +252,8 @@ export const sevensStops: SevensStop[] = [
       { area: "Wan Chai / Causeway Bay", why: "The traditional Sevens party base on Hong Kong Island." },
     ],
     hotelSearch: "Kowloon, Hong Kong",
+    klook: "https://klook.tpx.lu/tEsYkxRc",
+    tiqets: "https://tiqets.tpx.lu/fOEzkqf1",
   },
   {
     slug: "valladolid",

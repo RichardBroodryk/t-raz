@@ -35,7 +35,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
   const { slug } = await params;
   const s = getSevensStop(slug);
   if (!s) notFound();
-  const tiqets = partnerLinks.attractionsTiqets[s.slug];
+  const tiqets = s.tiqets ?? partnerLinks.attractionsTiqets[s.slug];
 
   return (
     <>
@@ -139,6 +139,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
           <BookBox
             place={s.hotelSearch}
             label={s.city}
+            toursHref={s.klook ?? partnerLinks.toursKlook}
             note="Sevens weekends fill hotels fast — compare prices as soon as your tickets are sorted."
           />
           <div className="btn-row" style={{ marginTop: 16 }}>
