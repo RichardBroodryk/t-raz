@@ -7,4 +7,5 @@ export const site = {
   // Official address (domain registered Dec 2026).
   url: "https://www.t-raz.co.za",
   razUrl: "https://www.rugbyanthemzone.com",
+  raz7evensUrl: "https://www.raz7evens.co.za",
 };

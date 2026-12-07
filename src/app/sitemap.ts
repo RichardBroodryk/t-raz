@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { cities, stadiums } from "@/data/worldCup2027";
 import { teamRoutes } from "@/data/teams2027";
+import { sevensStops } from "@/data/sevens2026_27";
 
 export const dynamic = "force-static";
 
@@ -12,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/world-cup-2027/teams/",
     "/world-cup-2027/tickets/",
     "/about/",
+    "/sevens/",
+    ...sevensStops.map((s) => `/sevens/${s.slug}/`),
     ...teamRoutes.map((t) => `/teams/${t.slug}/`),
     ...cities.map((c) => `/cities/${c.slug}/`),
     ...stadiums.map((s) => `/stadiums/${s.slug}/`),

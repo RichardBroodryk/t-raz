@@ -83,6 +83,12 @@ export default function HomePage() {
               <h3>Domestic leagues</h3>
               <p>URC, Currie Cup, Premiership, Top 14, Super Rugby and the European cups.</p>
             </div>
+            <Link className="card" href="/sevens/">
+              <div className="meta">Live now</div>
+              <h3>Sevens city guides</h3>
+              <p>Every HSBC SVNS 2026/27 stop: Dubai to Bordeaux — stadium transport, where to stay, time differences.</p>
+              <div className="more">Follow the circuit →</div>
+            </Link>
             <Link className="card" href="/world-cup-2027/teams/">
               <div className="meta">Live now</div>
               <h3>Follow-your-team planner</h3>
