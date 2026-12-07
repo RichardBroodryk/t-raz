@@ -148,7 +148,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
             </a>
             {tiqets && (
               <a className="btn btn-outline" href={tiqets} target="_blank" rel="sponsored noopener">
-                {s.city} attractions
+                {s.tiqetsLabel ?? `${s.city} attractions`}
               </a>
             )}
           </div>
