@@ -29,6 +29,7 @@ export type SevensStop = {
   hotelSearch: string;
   klook?: string; // city-specific Klook affiliate link (Travelpayouts)
   tiqets?: string; // city-specific Tiqets affiliate link (Travelpayouts)
+  tiqetsLabel?: string; // button text when the link is for a nearby city
   note?: string;
 };
 
@@ -287,6 +288,8 @@ export const sevensStops: SevensStop[] = [
     ],
     hotelSearch: "Valladolid, Spain",
     klook: "https://klook.tpx.lu/ouGGQrRc",
+    tiqets: "https://tiqets.tpx.lu/sr7jGDnJ",
+    tiqetsLabel: "Madrid attractions",
   },
   {
     slug: "bordeaux",
