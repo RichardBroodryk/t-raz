@@ -8,6 +8,12 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   alternates: { canonical: "/sevens/" },
   title: `HSBC SVNS ${sevensSeason} travel guide — every Sevens city`,
+  openGraph: {
+    siteName: `${site.name} — ${site.longName}`,
+    type: "website",
+    images: [{ url: "/brand/og-sevens.png", width: 1200, height: 630, alt: "T-RAZ 7evens travel guide" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/brand/og-sevens.png"] },
   description: `Travel guides for every stop of the HSBC SVNS ${sevensSeason} season: Dubai, Cape Town, Singapore, Perth, Vancouver, New York, Hong Kong, Valladolid and Bordeaux — getting to the stadium, where to stay and time differences.`,
 };
 
@@ -38,6 +44,8 @@ export default function SevensHub() {
 
       <section className="hero compact">
         <div className="container">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="sevens-logo" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={260} height={260} />
           <span className="eyebrow">Men&apos;s and women&apos;s Sevens</span>
           <h1>HSBC SVNS {sevensSeason}: follow the circuit</h1>
           <p className="lead">

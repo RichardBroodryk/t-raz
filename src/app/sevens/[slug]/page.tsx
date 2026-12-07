@@ -20,6 +20,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!s) return {};
   return {
     alternates: { canonical: `/sevens/${s.slug}/` },
+    openGraph: {
+      siteName: `${site.name} — ${site.longName}`,
+      type: "website",
+      images: [{ url: "/brand/og-sevens.png", width: 1200, height: 630, alt: "T-RAZ 7evens travel guide" }],
+    },
+    twitter: { card: "summary_large_image", images: ["/brand/og-sevens.png"] },
     title: `${s.city} Sevens travel guide — getting to ${s.stadium}, where to stay`,
     description: `Fan guide to HSBC SVNS ${s.city} (${s.dates}): how to get to ${s.stadium}, the best areas to stay, airport tips and the time difference from South Africa.`,
   };
@@ -57,6 +63,8 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
           <div className="breadcrumb">
             <Link href="/sevens/">Sevens</Link> › {s.city}
           </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="sevens-logo small" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={130} height={130} />
           <span className="eyebrow">
             HSBC SVNS · {s.stage === "World Championship" ? "World Championship" : "Series"}
           </span>
