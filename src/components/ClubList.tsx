@@ -1,13 +1,20 @@
 import Link from "next/link";
 import type { Club } from "@/data/domestic2026_27";
 import { getVenue } from "@/data/venues";
+import { getStadium, getCity } from "@/data/worldCup2027";
 
 // Clubs with their home ground and a link to the stadium guide.
 export default function ClubList({ clubs }: { clubs: Club[] }) {
   return (
     <div className="grid">
       {clubs.map((c) => {
-        const v = c.venueSlug ? getVenue(c.venueSlug) : undefined;
+        const ev = c.venueSlug ? getVenue(c.venueSlug) : undefined;
+        const ws = !ev && c.venueSlug ? getStadium(c.venueSlug) : undefined;
+        const v = ev
+          ? { name: ev.name, city: ev.city, href: `/venues/${ev.slug}/` }
+          : ws
+            ? { name: ws.knownAs ?? ws.name, city: getCity(ws.citySlug)!.name, href: `/stadiums/${ws.slug}/` }
+            : undefined;
         const inner = (
           <>
             <div className="meta">{c.country}</div>
@@ -20,7 +27,7 @@ export default function ClubList({ clubs }: { clubs: Club[] }) {
           </>
         );
         return v ? (
-          <Link key={c.name} className="card" href={`/venues/${v.slug}/`}>
+          <Link key={c.name} className="card" href={v.href}>
             {inner}
           </Link>
         ) : (

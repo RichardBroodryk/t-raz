@@ -28,7 +28,7 @@ export const menu: MenuSection[] = [
       { label: "EPCR Challenge Cup" },
       { label: "Premiership", href: "/premiership/", note: "10 clubs · final at Twickenham" },
       { label: "Top 14", href: "/top-14/", note: "14 clubs · final at Stade de France" },
-      { label: "Super Rugby Pacific" },
+      { label: "Super Rugby Pacific", href: "/super-rugby/", note: "10 teams · from 12 Feb 2027" },
       { label: "Japan League One" },
     ],
   },

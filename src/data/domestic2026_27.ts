@@ -142,3 +142,24 @@ export const top14 = {
     { name: "RC Vannes", country: "France", venueSlug: "la-rabine" },
   ] as Club[],
 };
+
+export const superRugby = {
+  name: "Super Rugby Pacific",
+  season: "2027",
+  dates: "12 February – 26 June 2027",
+  format:
+    "Ten teams from New Zealand, Australia and Fiji (Moana Pasifika left after 2026). Sixteen regular-season rounds, then play-offs and the Grand Final on 26 June 2027. Super Round returns to Christchurch.",
+  fixturesUrl: "https://super.rugby",
+  clubs: [
+    { name: "Blues", country: "New Zealand", venueSlug: "eden-park" },
+    { name: "Chiefs", country: "New Zealand", venueSlug: "fmg-stadium-waikato" },
+    { name: "Crusaders", country: "New Zealand", venueSlug: "one-nz-stadium" },
+    { name: "Highlanders", country: "New Zealand", venueSlug: "forsyth-barr" },
+    { name: "Hurricanes", country: "New Zealand", venueSlug: "hnry-stadium" },
+    { name: "Brumbies", country: "Australia", venueSlug: "gio-stadium", note: "Two matches at Manuka Oval" },
+    { name: "Reds", country: "Australia", venueSlug: "brisbane-stadium" },
+    { name: "Waratahs", country: "Australia", venueSlug: "sydney-football-stadium" },
+    { name: "Western Force", country: "Australia", venueSlug: "hbf-park" },
+    { name: "Fijian Drua", country: "Fiji", venueSlug: "hfc-bank-stadium", note: "Also Lautoka and Ba" },
+  ] as Club[],
+};
