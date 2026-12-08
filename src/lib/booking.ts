@@ -48,6 +48,12 @@ export const partnerLinks = {
     brisbane: "https://tiqets.tpx.lu/pZbylol2",
     perth: "https://tiqets.tpx.lu/1vvPMdez",
     adelaide: "https://tiqets.tpx.lu/xvcW5ILu",
+    townsville: "https://tiqets.tpx.lu/1498tuqz",
+  } as Record<string, string>,
+  // City-specific tour links (Klook), keyed by World Cup city slug
+  toursKlookCity: {
+    perth: "https://klook.tpx.lu/to0ltkNw",
+    townsville: "https://klook.tpx.lu/CId5bTIP",
   } as Record<string, string>,
 };
 
