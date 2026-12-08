@@ -14,8 +14,8 @@ export const menu: MenuSection[] = [
       { label: "Follow your team", href: "/world-cup-2027/teams/", note: "All 24 World Cup teams" },
       { label: "World Cup tickets", href: "/world-cup-2027/tickets/", note: "Official agents and packages" },
       { label: "Six Nations 2027", href: "/six-nations-2027/", note: "5 Feb – 13 Mar 2027" },
-      { label: "Rugby Championship 2027" },
-      { label: "July Tests" },
+      { label: "Rugby Championship 2027", href: "/rugby-championship-2027/", note: "All Blacks v Springboks from 10 July" },
+      { label: "2027 Tests & warm-ups", href: "/rugby-championship-2027/#tests", note: "Before the World Cup" },
     ],
   },
   {

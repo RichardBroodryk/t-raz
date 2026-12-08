@@ -1,4 +1,5 @@
 import { menFixtures, womenFixtures } from "@/data/sixNations2027";
+import { tests2027 } from "@/data/tests2027";
 import { urc, championsCup, premiership, top14, superRugby } from "@/data/domestic2026_27";
 
 // Which competitions use a stadium — shown on the venue page and Venues A–Z.
@@ -6,6 +7,7 @@ export function competitionsAt(slug: string) {
   const tags: { label: string; href: string }[] = [];
   if (menFixtures.some((f) => f.venueSlug === slug)) tags.push({ label: "Six Nations 2027", href: "/six-nations-2027/" });
   if (womenFixtures.some((f) => f.venueSlug === slug)) tags.push({ label: "Women's Six Nations 2027", href: "/six-nations-2027/#women" });
+  if (tests2027.some((t) => t.venueSlug === slug)) tags.push({ label: "Tests 2027", href: "/rugby-championship-2027/" });
   if (urc.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "URC", href: "/urc/" });
   if (premiership.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "Premiership", href: "/premiership/" });
   if (premiership.finalVenueSlug === slug) tags.push({ label: "Premiership final 2027", href: "/premiership/" });
