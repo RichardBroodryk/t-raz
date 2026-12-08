@@ -71,6 +71,7 @@ export const sevensStops: SevensStop[] = [
       { area: "Downtown / DIFC", why: "Close to Financial Centre Metro shuttle stop, and the classic Dubai sights." },
     ],
     hotelSearch: "Dubai Marina, Dubai",
+    klook: "https://klook.tpx.lu/3vyQ4BHN",
   },
   {
     slug: "cape-town",

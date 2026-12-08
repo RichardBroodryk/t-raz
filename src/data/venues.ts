@@ -1796,7 +1796,9 @@ export const venues: Venue[] = [
         "why": "Riverside hotels, a short walk away."
       }
     ],
-    "hotelSearch": "Melbourne CBD, Australia"
+    "hotelSearch": "Melbourne CBD, Australia",
+    "klook": "https://klook.tpx.lu/nX2W07Uk",
+    "tiqets": "https://tiqets.tpx.lu/3KCkRfxe",
   },
   {
     "slug": "toyota-stadium-bloemfontein",

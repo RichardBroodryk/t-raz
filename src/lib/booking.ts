@@ -54,6 +54,11 @@ export const partnerLinks = {
   toursKlookCity: {
     perth: "https://klook.tpx.lu/to0ltkNw",
     townsville: "https://klook.tpx.lu/CId5bTIP",
+    sydney: "https://klook.tpx.lu/0sc69rKJ",
+    melbourne: "https://klook.tpx.lu/nX2W07Uk",
+    brisbane: "https://klook.tpx.lu/g4mUMBkc",
+    adelaide: "https://klook.tpx.lu/1RKb7NGh",
+    newcastle: "https://klook.tpx.lu/AgxySTAj",
   } as Record<string, string>,
 };
 
