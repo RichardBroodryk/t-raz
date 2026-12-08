@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { getVenue, venues } from "@/data/venues";
 import { menFixtures, womenFixtures, localTime, matchDay, saTime } from "@/data/sixNations2027";
 import { mapsLink, partnerLinks } from "@/lib/booking";
+import { tests2027 } from "@/data/tests2027";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import JsonLd from "@/components/JsonLd";
@@ -35,6 +36,9 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
   const matches = [
     ...menFixtures.filter((f) => f.venueSlug === v.slug).map((f) => ({ ...f, comp: "Six Nations", w: "" })),
     ...womenFixtures.filter((f) => f.venueSlug === v.slug).map((f) => ({ ...f, comp: "Women's Six Nations", w: " Women" })),
+    ...tests2027
+      .filter((t) => t.venueSlug === v.slug && t.kickOff)
+      .map((t) => ({ round: 0, kickOff: t.kickOff!, home: t.home, away: t.away, venueSlug: t.venueSlug, venueNote: undefined, comp: t.comp, w: "" })),
   ].sort((a, b) => a.kickOff.localeCompare(b.kickOff));
 
   return (
@@ -95,7 +99,13 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
                       {m.w}
                     </strong>
                     <span>
-                      <Link href="/six-nations-2027/">{m.comp} 2027</Link>, round {m.round}
+                      {m.round > 0 ? (
+                        <>
+                          <Link href="/six-nations-2027/">{m.comp} 2027</Link>, round {m.round}
+                        </>
+                      ) : (
+                        <Link href="/rugby-championship-2027/">{m.comp} 2027</Link>
+                      )}
                       {m.venueNote ? ` · ${m.venueNote}` : ""}
                     </span>
                   </div>

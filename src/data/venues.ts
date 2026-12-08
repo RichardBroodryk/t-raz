@@ -1660,6 +1660,47 @@ export const venues: Venue[] = [
     "knownAs": "National Stadium",
     "note": "2027 Drua home matches are split between Suva, Lautoka (Churchill Park) and Ba (Govind Park) — check each fixture."
   },
+  {
+    "slug": "mcg",
+    "name": "Melbourne Cricket Ground",
+    "knownAs": "The MCG",
+    "city": "Melbourne",
+    "country": "Australia",
+    "flag": "🇦🇺",
+    "timeZone": "Australia/Melbourne",
+    "intro": "Australia's biggest stadium, in Yarra Park beside the city centre — host of the 2027 Bledisloe Cup Test.",
+    "gettingThere": [
+      "Train to Jolimont (Hurstbridge or Mernda lines from the City Loop) — about 5 minutes' walk through Yarra Park.",
+      "Richmond station is about 850 m away, walking via Punt Road Oval.",
+      "Trams 48 and 75 stop at Jolimont; tram 70 runs along Flinders Street past Melbourne Park, with a footbridge to the MCG."
+    ],
+    "sources": [
+      {
+        "label": "MCG — getting to the 'G",
+        "url": "https://www.mcg.org.au/plan-a-visit/get-to-the-mcg"
+      },
+      {
+        "label": "PTV — getting to and from the MCG",
+        "url": "https://ptv.vic.gov.au/more/lets-go-to-the-footy/your-guide-getting-to-and-from-the-g"
+      }
+    ],
+    "airport": "Melbourne Airport (MEL): SkyBus to Southern Cross station, about 30 minutes.",
+    "stayAreas": [
+      {
+        "area": "Melbourne CBD",
+        "why": "Walk or tram to the MCG, with laneway bars and restaurants."
+      },
+      {
+        "area": "Richmond",
+        "why": "Pubs on Swan Street, a walk from the ground."
+      },
+      {
+        "area": "Southbank",
+        "why": "Riverside hotels, a short walk away."
+      }
+    ],
+    "hotelSearch": "Melbourne CBD, Australia"
+  },
 ];
 
 export function getVenue(slug: string) {
