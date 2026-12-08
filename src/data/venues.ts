@@ -223,6 +223,8 @@ export const venues: Venue[] = [
       { area: "Salthill", why: "Seafront promenade, a short taxi ride away." },
     ],
     hotelSearch: "Galway city centre, Ireland",
+    klook: "https://klook.tpx.lu/5Ju5pwDj",
+    tiqets: "https://tiqets.tpx.lu/OdaRMaWt",
   },
   {
     slug: "stadium-of-light",
@@ -323,6 +325,7 @@ export const venues: Venue[] = [
       { area: "King's Island / St Mary's", why: "Next to King John's Castle, between the centre and the stadium." },
     ],
     hotelSearch: "Limerick city centre, Ireland",
+    klook: "https://klook.tpx.lu/fK2K9T1a",
     note: "Some Munster home matches are played at Virgin Media Park in Cork — check the fixture.",
   },
   {
@@ -349,6 +352,8 @@ export const venues: Venue[] = [
       { area: "Ormeau Road", why: "Between the centre and the ground, with good bars." },
     ],
     hotelSearch: "Belfast city centre",
+    klook: "https://klook.tpx.lu/Hwerk8uB",
+    tiqets: "https://tiqets.tpx.lu/usJooQ5t",
   },
   {
     slug: "scotstoun",
@@ -374,6 +379,8 @@ export const venues: Venue[] = [
       { area: "City centre", why: "More hotels, with trains and buses out to the stadium." },
     ],
     hotelSearch: "West End, Glasgow",
+    klook: "https://klook.tpx.lu/bmGB5vhp",
+    tiqets: "https://tiqets.tpx.lu/dCHEqXW7",
   },
   {
     slug: "cardiff-arms-park",
@@ -657,6 +664,8 @@ export const venues: Venue[] = [
       { area: "Vieux Lyon", why: "The Renaissance old town, a metro ride from Part-Dieu." },
     ],
     hotelSearch: "Part-Dieu, Lyon",
+    klook: "https://klook.tpx.lu/0tjOFtBw",
+    tiqets: "https://tiqets.tpx.lu/NMBoq8Pt",
   },
   {
     "slug": "recreation-ground",
@@ -1141,6 +1150,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Lyon Presqu'ile, France",
+    "klook": "https://klook.tpx.lu/0tjOFtBw",
+    "tiqets": "https://tiqets.tpx.lu/NMBoq8Pt",
     "knownAs": "Stade de Gerland"
   },
   {
@@ -1358,6 +1369,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Toulouse Capitole, France",
+    "klook": "https://klook.tpx.lu/sKCTJPTQ",
     "note": "Toulouse also play some big matches at the Stadium de Toulouse, in the city centre."
   },
   {
