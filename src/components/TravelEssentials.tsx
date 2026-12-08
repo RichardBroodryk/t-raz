@@ -19,7 +19,10 @@ export default function TravelEssentials() {
     {
       title: "Airport transfers",
       text: "Have a driver waiting at arrivals — easiest after a long-haul flight with bags and flags.",
-      links: [{ label: "Book a transfer (Welcome Pickups)", href: partnerLinks.transfersWelcomePickups }],
+      links: [
+        { label: "Welcome Pickups", href: partnerLinks.transfersWelcomePickups },
+        { label: "Kiwitaxi", href: partnerLinks.transfersKiwitaxi },
+      ],
     },
     {
       title: "Car hire for the drives",
@@ -29,7 +32,10 @@ export default function TravelEssentials() {
     {
       title: "Things to do between matches",
       text: "Tours, day trips and attraction deals in every host city.",
-      links: [{ label: "Tours & deals (Klook)", href: partnerLinks.toursKlook }],
+      links: [
+        { label: "Tours & deals (Klook)", href: partnerLinks.toursKlook },
+        { label: "City sightseeing passes (Go City)", href: partnerLinks.cityPassGoCity },
+      ],
     },
   ];
   return (

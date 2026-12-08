@@ -171,6 +171,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
             note="Big-match weekends fill hotels fast — compare prices as soon as your tickets are sorted."
             toursHref={v.klook ?? partnerLinks.toursKlook}
             hotelsHref={v.hotels ?? v.klook}
+            asia={v.country === "Japan"}
           />
           {v.tiqets && (
             <div className="btn-row" style={{ marginTop: 16 }}>

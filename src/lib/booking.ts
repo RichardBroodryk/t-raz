@@ -41,6 +41,9 @@ export const partnerLinks = {
   flightsKiwi: "https://kiwi.tpx.lu/xX2gVTpj",
   carHireQeeq: "https://qeeq.tpx.lu/4OHzNA0X",
   transfersWelcomePickups: "https://tpx.lu/9DhrSiyn",
+  transfersKiwitaxi: "https://kiwitaxi.tpx.lu/foEv2sw8",
+  cityPassGoCity: "https://gocity.tpx.lu/RMB4VC7F",
+  toursKKday: "https://kkday.tpx.lu/qxMJkOBC",
   // City-specific attraction links (Tiqets), keyed by city slug
   attractionsTiqets: {
     sydney: "https://tiqets.tpx.lu/DxHXpyZR",
