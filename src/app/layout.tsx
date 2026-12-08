@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import Script from "next/script";
+import MainNav from "@/components/MainNav";
 import "./globals.css";
 import { site } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
@@ -56,13 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <img src="/brand/traz-wordmark.webp" alt="T-RAZ" width={120} height={20} className="brand-word" />
               <span className="brand-sub">{site.longName}</span>
             </Link>
-            <nav className="nav" aria-label="Main">
-              <Link href="/world-cup-2027/">World Cup<span className="hide-sm"> 2027</span></Link>
-              <Link href="/#cities">Cities</Link>
-              <Link href="/sevens/">Sevens</Link>
-              <Link href="/world-cup-2027/tickets/">Tickets</Link>
-              <Link href="/about/">About</Link>
-            </nav>
+            <MainNav />
           </div>
         </header>
 

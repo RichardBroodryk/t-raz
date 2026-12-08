@@ -1,0 +1,53 @@
+import { sevensStops } from "@/data/sevens2026_27";
+
+// The main menu. An item without href shows as "Soon" (not a link)
+// until its guide is published.
+export type MenuItem = { label: string; href?: string; note?: string };
+export type MenuSection = { label: string; href?: string; logo?: string; items?: MenuItem[] };
+
+export const menu: MenuSection[] = [
+  {
+    label: "International",
+    logo: "/brand/traz-mark.webp",
+    items: [
+      { label: "World Cup 2027", href: "/world-cup-2027/", note: "Australia, 1 Oct – 13 Nov 2027" },
+      { label: "Follow your team", href: "/world-cup-2027/teams/", note: "All 24 World Cup teams" },
+      { label: "World Cup tickets", href: "/world-cup-2027/tickets/", note: "Official agents and packages" },
+      { label: "Six Nations 2027" },
+      { label: "Rugby Championship 2027" },
+      { label: "July Tests" },
+    ],
+  },
+  {
+    label: "Domestic",
+    logo: "/brand/traz-domestic-logo.webp",
+    items: [
+      { label: "United Rugby Championship" },
+      { label: "Investec Champions Cup" },
+      { label: "EPCR Challenge Cup" },
+      { label: "Premiership" },
+      { label: "Top 14" },
+      { label: "Super Rugby Pacific" },
+      { label: "Japan League One" },
+    ],
+  },
+  {
+    label: "Women",
+    logo: "/brand/traz-her-logo.webp",
+    items: [
+      { label: "Women's Six Nations 2027" },
+      { label: "WXV" },
+      { label: "Women's World Cup 2029" },
+    ],
+  },
+  {
+    label: "Sevens",
+    logo: "/brand/traz-7evens-logo.webp",
+    items: [
+      { label: "HSBC SVNS 2026/27", href: "/sevens/", note: "All nine cities" },
+      ...sevensStops.map((s) => ({ label: `${s.flag} ${s.city}`, href: `/sevens/${s.slug}/`, note: s.dates })),
+    ],
+  },
+  { label: "Venues", href: "/venues/" },
+  { label: "About", href: "/about/" },
+];
