@@ -1863,6 +1863,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Sannomiya, Kobe",
+    "klook": "https://klook.tpx.lu/e6KJRWzS",
+    "tiqets": "https://tiqets.tpx.lu/ug94AOWn",
     "knownAs": "Misaki Park Stadium"
   },
   {
@@ -1896,6 +1898,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Shinjuku, Tokyo",
+    "klook": "https://klook.tpx.lu/sO7KcJ7r",
+    "tiqets": "https://tiqets.tpx.lu/x3CVxytw",
     "knownAs": "MUFG Stadium"
   },
   {
@@ -1928,7 +1932,10 @@ export const venues: Venue[] = [
         "why": "More hotels, with Shinkansen links to Kumagaya."
       }
     ],
-    "hotelSearch": "Kumagaya, Saitama"
+    "hotelSearch": "Kumagaya, Saitama",
+    "klook": "https://klook.tpx.lu/He1QjnS8",
+    "tiqets": "https://tiqets.tpx.lu/x3CVxytw",
+    "tiqetsLabel": "Tokyo attractions",
   },
 ];
 
