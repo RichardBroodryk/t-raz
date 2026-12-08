@@ -20,6 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/domestic/",
     "/urc/",
     "/champions-cup/",
+    "/premiership/",
+    "/top-14/",
     ...venues.map((v) => `/venues/${v.slug}/`),
     ...sevensStops.map((s) => `/sevens/${s.slug}/`),
     ...teamRoutes.map((t) => `/teams/${t.slug}/`),
