@@ -635,6 +635,765 @@ export const venues: Venue[] = [
     ],
     hotelSearch: "Part-Dieu, Lyon",
   },
+  {
+    "slug": "recreation-ground",
+    "name": "The Recreation Ground",
+    "city": "Bath",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Bath Rugby's riverside home, a few minutes' walk from the Roman Baths and the abbey.",
+    "gettingThere": [
+      "Bath Spa station is about a 10-minute walk — follow the River Avon from the station (and the crowds in blue, black and white).",
+      "The bus station is next to the railway station.",
+      "There is no parking at the Rec; use the city's park-and-ride sites."
+    ],
+    "sources": [
+      {
+        "label": "Bath Rugby",
+        "url": "https://www.bathrugby.com"
+      }
+    ],
+    "airport": "Bristol Airport (BRS) is closest; London Paddington is about 1h30 by train.",
+    "stayAreas": [
+      {
+        "area": "Bath city centre",
+        "why": "Walk to the ground past the abbey and the Roman Baths."
+      },
+      {
+        "area": "Widcombe",
+        "why": "Pubs just across the river from the station."
+      }
+    ],
+    "hotelSearch": "Bath city centre, England",
+    "knownAs": "The Rec",
+    "note": "The Rec is being redeveloped: in 2026/27 Bath play two home matches (rounds 16 and 18) at the Select Car Leasing Stadium, Reading."
+  },
+  {
+    "slug": "ashton-gate",
+    "name": "Ashton Gate",
+    "city": "Bristol",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Bristol Bears' home in south Bristol, shared with Bristol City FC.",
+    "gettingThere": [
+      "Dedicated match-day buses run to the stadium, including the AG3 from Temple Meads station and the city centre (First Bus).",
+      "The metrobus m2 stops about 450 m away; routes 24, 75 and 76 also serve the area.",
+      "Walking from Temple Meads takes about 40–45 minutes."
+    ],
+    "sources": [
+      {
+        "label": "First Bus — Bristol Bears match-day buses",
+        "url": "https://www.firstbus.co.uk/bristol-bath-and-west/plan-journey/bristol-bears-rugby"
+      }
+    ],
+    "airport": "Bristol Airport (BRS), about 20–30 minutes by road.",
+    "stayAreas": [
+      {
+        "area": "Harbourside",
+        "why": "Waterfront bars and restaurants, on the bus routes to the stadium."
+      },
+      {
+        "area": "Temple Meads / city centre",
+        "why": "Handy for trains and the AG3 match-day bus."
+      }
+    ],
+    "hotelSearch": "Harbourside, Bristol",
+    "note": "Bristol host Gloucester at the Principality Stadium, Cardiff, in round 13 of the 2026/27 PREM."
+  },
+  {
+    "slug": "sandy-park",
+    "name": "Sandy Park",
+    "city": "Exeter",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Exeter Chiefs' home on the eastern edge of the city, by the M5.",
+    "gettingThere": [
+      "Train to Digby & Sowton — less than 10 minutes' walk using the bridge over the A379 (from Exmouth-line trains, use Newcourt).",
+      "There is no on-site parking on match days; the Digby park-and-ride is a few minutes' walk.",
+      "The route from Digby & Sowton station is wheelchair accessible."
+    ],
+    "sources": [
+      {
+        "label": "Exeter Chiefs — getting to Sandy Park",
+        "url": "https://www.exeterchiefs.co.uk/match-day/getting-to-sandy-park"
+      }
+    ],
+    "airport": "Exeter Airport (EXT) is close by; Bristol has more flights. London to Exeter is about 2h30 by train.",
+    "stayAreas": [
+      {
+        "area": "Exeter city centre",
+        "why": "The cathedral quarter and quayside, a short train ride to Digby & Sowton."
+      },
+      {
+        "area": "Topsham",
+        "why": "Riverside village with good pubs, on the Exmouth line."
+      }
+    ],
+    "hotelSearch": "Exeter city centre, England"
+  },
+  {
+    "slug": "kingsholm",
+    "name": "Kingsholm",
+    "city": "Gloucester",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Gloucester's famous old ground and its Shed, a short walk from the city centre.",
+    "gettingThere": [
+      "Gloucester station is about a 10-minute walk — turn right out of the station and follow the signs.",
+      "The bus station (Gloucester Transport Hub) is next to the railway station.",
+      "Parking at the ground is very limited."
+    ],
+    "sources": [
+      {
+        "label": "Gloucester Rugby",
+        "url": "https://www.gloucesterrugby.co.uk"
+      }
+    ],
+    "airport": "Bristol (BRS) and Birmingham (BHX) are the nearest airports, with trains to Gloucester.",
+    "stayAreas": [
+      {
+        "area": "Gloucester city centre and docks",
+        "why": "Walk to the ground, with the historic docks for food and drink."
+      },
+      {
+        "area": "Cheltenham",
+        "why": "Bigger choice of hotels, a short train ride away."
+      }
+    ],
+    "hotelSearch": "Gloucester, England"
+  },
+  {
+    "slug": "twickenham-stoop",
+    "name": "Twickenham Stoop",
+    "city": "London",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Harlequins' home, just across the road from Allianz Stadium Twickenham.",
+    "gettingThere": [
+      "Train to Twickenham (direct from London Waterloo), then a short walk to the Stoop.",
+      "Official match-day parking is at the Rosebine car park, about 6 minutes' walk; parking nearby is in demand, so book ahead.",
+      "Bus 267 serves Twickenham from Hammersmith."
+    ],
+    "sources": [
+      {
+        "label": "Harlequins",
+        "url": "https://www.quins.co.uk"
+      }
+    ],
+    "airport": "London Heathrow (LHR) is closest.",
+    "stayAreas": [
+      {
+        "area": "Twickenham / Richmond",
+        "why": "Riverside pubs and a short trip to the ground."
+      },
+      {
+        "area": "Waterloo / South Bank",
+        "why": "Central London with direct trains to Twickenham."
+      }
+    ],
+    "hotelSearch": "Richmond, London",
+    "knownAs": "The Stoop",
+    "note": "In 2026/27 Harlequins also play two home matches at Allianz Stadium Twickenham (v Northampton and v Newcastle)."
+  },
+  {
+    "slug": "welford-road",
+    "name": "Mattioli Woods Welford Road",
+    "city": "Leicester",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Leicester Tigers' historic home, walkable from the station and the city centre.",
+    "gettingThere": [
+      "From Leicester station: turn right, cross the road, turn left onto Waterloo Way and walk up to Tigers Way — the stadium is in front of you.",
+      "Frequent buses run from the city centre in under 10 minutes.",
+      "There is no parking at the Crumbie car park on match days."
+    ],
+    "sources": [
+      {
+        "label": "Leicester Tigers",
+        "url": "https://www.leicestertigers.com"
+      }
+    ],
+    "airport": "East Midlands Airport (EMA) is closest; Birmingham (BHX) has more flights. London St Pancras to Leicester is about an hour.",
+    "stayAreas": [
+      {
+        "area": "Leicester city centre",
+        "why": "Walk to the ground, with plenty of pubs for match day."
+      }
+    ],
+    "hotelSearch": "Leicester city centre, England",
+    "knownAs": "Welford Road"
+  },
+  {
+    "slug": "kingston-park",
+    "name": "Kingston Park",
+    "city": "Newcastle",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Newcastle Red Bulls' home in the north of the city, on the Metro line to the airport.",
+    "gettingThere": [
+      "Kingston Park and Bank Foot Metro stations are each about a 5–10 minute walk.",
+      "Both are on the Airport branch: trains every 15 minutes, about 20 minutes to the city centre and 5 minutes to the airport.",
+      "Park-and-ride sites connect to the Metro."
+    ],
+    "sources": [
+      {
+        "label": "Newcastle Red Bulls — the stadium",
+        "url": "https://www.newcastleredbulls.com/en/misc/stadium"
+      }
+    ],
+    "airport": "Newcastle Airport (NCL) is about 5 minutes away by Metro.",
+    "stayAreas": [
+      {
+        "area": "Newcastle Quayside / city centre",
+        "why": "The famous nightlife, 20 minutes by Metro."
+      },
+      {
+        "area": "Gosforth",
+        "why": "Leafy suburb with good pubs, on the way to the ground."
+      }
+    ],
+    "hotelSearch": "Newcastle upon Tyne city centre"
+  },
+  {
+    "slug": "corpacq-stadium",
+    "name": "CorpAcq Stadium",
+    "city": "Salford (Manchester)",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Sale Sharks' home in Salford, west of Manchester city centre near the Trafford Centre.",
+    "gettingThere": [
+      "The nearest Metrolink stop is Trafford Centre, about a 20-minute walk; match-day shuttles and a Sale Sharks park-and-ride have run from the Trafford Centre.",
+      "Bus routes 67 and 100 stop a short distance from the ground.",
+      "General parking at the stadium is limited."
+    ],
+    "sources": [
+      {
+        "label": "TfGM — getting to the stadium",
+        "url": "https://tfgm.com/getting-to-aj-bell-stadium"
+      },
+      {
+        "label": "Sale Sharks",
+        "url": "https://www.salesharks.com"
+      }
+    ],
+    "airport": "Manchester Airport (MAN), about 25 minutes by road.",
+    "stayAreas": [
+      {
+        "area": "Manchester city centre",
+        "why": "Huge choice of hotels and nightlife."
+      },
+      {
+        "area": "Salford Quays / MediaCityUK",
+        "why": "Waterside hotels, on the Metrolink."
+      }
+    ],
+    "hotelSearch": "Salford Quays, Manchester",
+    "knownAs": "Salford Community Stadium"
+  },
+  {
+    "slug": "stonex-stadium",
+    "name": "StoneX Stadium",
+    "city": "London (Barnet)",
+    "country": "England",
+    "flag": "🏴",
+    "timeZone": "Europe/London",
+    "intro": "Saracens' home in north London, at Barnet Copthall.",
+    "gettingThere": [
+      "Free Saracens shuttle buses run on match days from Mill Hill Broadway, Mill Hill East and Edgware stations.",
+      "Mill Hill Broadway is on Thameslink (about 17 minutes from St Pancras); Mill Hill East is on the Northern line (change at Finchley Central).",
+      "Bus 221 also stops on Pursley Road by the stadium."
+    ],
+    "sources": [
+      {
+        "label": "Saracens — getting to StoneX Stadium",
+        "url": "https://www.saracens.com/match-day/getting-to-stonex-stadium/"
+      }
+    ],
+    "airport": "London Luton (LTN) is the nearest; Heathrow and the other London airports by train.",
+    "stayAreas": [
+      {
+        "area": "King's Cross / St Pancras",
+        "why": "Direct Thameslink trains to Mill Hill Broadway."
+      },
+      {
+        "area": "Hendon / Mill Hill",
+        "why": "Closest to the ground."
+      }
+    ],
+    "hotelSearch": "Kings Cross, London",
+    "note": "Saracens host Harlequins at Tottenham Hotspur Stadium in round 11 of the 2026/27 PREM."
+  },
+  {
+    "slug": "stade-jean-dauger",
+    "name": "Stade Jean-Dauger",
+    "city": "Bayonne",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Aviron Bayonnais' home in the Basque Country, close to the city centre and the Nive.",
+    "gettingThere": [
+      "About 2 km from Bayonne station — around 10 minutes by city bus, or a 25-minute walk.",
+      "Several Txik Txak (Chronoplus) lines, including tram-bus T2, serve the stadium.",
+      "Biarritz is a short bus ride away for the beaches."
+    ],
+    "sources": [
+      {
+        "label": "Txik Txak — Basque Country buses",
+        "url": "https://www.txiktxak.fr/en/visit-the-basque-country-with-txik-txak/"
+      }
+    ],
+    "airport": "Biarritz Pays Basque airport (BIQ), a few kilometres away.",
+    "stayAreas": [
+      {
+        "area": "Petit Bayonne / Grand Bayonne",
+        "why": "The old town's bars and restaurants, walking distance to the stadium."
+      },
+      {
+        "area": "Biarritz",
+        "why": "Seaside resort a short bus ride away."
+      }
+    ],
+    "hotelSearch": "Bayonne, France"
+  },
+  {
+    "slug": "chaban-delmas",
+    "name": "Stade Chaban-Delmas",
+    "city": "Bordeaux",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Union Bordeaux Bègles' atmospheric home, a short tram ride from the centre.",
+    "gettingThere": [
+      "Tram A to the Stade Chaban-Delmas stop — about 10–15 minutes from the city centre.",
+      "Lianes 9 and other buses also stop nearby.",
+      "Trams run until midnight (1 am Thursday to Saturday)."
+    ],
+    "sources": [
+      {
+        "label": "TBM — Bordeaux stadiums and venues",
+        "url": "https://webviews.infotbm.com/en/news/bordeaux-stadiums-venues-major-metropolitan-events.html"
+      }
+    ],
+    "airport": "Bordeaux–Mérignac (BOD), with tram and shuttle links to the city.",
+    "stayAreas": [
+      {
+        "area": "Centre / Saint-Pierre",
+        "why": "Old-town bars and restaurants, on tram A."
+      },
+      {
+        "area": "Chartrons",
+        "why": "Wine bars and riverside dining."
+      }
+    ],
+    "hotelSearch": "Bordeaux centre, France",
+    "klook": "https://klook.tpx.lu/pBCUyu1n",
+    "tiqets": "https://tiqets.tpx.lu/94ixlrZQ",
+    "note": "Top 14 semi-finals (June 2027) are at Stade Atlantique, Bordeaux — see its guide."
+  },
+  {
+    "slug": "stade-pierre-fabre",
+    "name": "Stade Pierre-Fabre",
+    "city": "Castres",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Castres Olympique's home in the heart of Tarn rugby country.",
+    "gettingThere": [
+      "The stadium is about 20–25 minutes' walk (1.7–2.3 km) from Castres station.",
+      "A coach stop (Fuzies – Av Jean Desplats) is under 10 minutes' walk away."
+    ],
+    "sources": [
+      {
+        "label": "Tourisme Occitanie — Castres Olympique",
+        "url": "https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/castres-olympique-castres_TFOFMACRTL1739444531/"
+      }
+    ],
+    "airport": "Toulouse–Blagnac (TLS) is the main airport, with trains and coaches to Castres.",
+    "stayAreas": [
+      {
+        "area": "Castres centre",
+        "why": "Riverside old town, walking distance to the stadium."
+      }
+    ],
+    "hotelSearch": "Castres, France"
+  },
+  {
+    "slug": "marcel-michelin",
+    "name": "Stade Marcel-Michelin",
+    "city": "Clermont-Ferrand",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "ASM Clermont Auvergne's famous yellow-and-blue cauldron.",
+    "gettingThere": [
+      "Tram A to the Stade Marcel-Michelin stop, a few minutes from the main entrance.",
+      "Park in the city-centre car parks on tram line A (Jaude, Salins, Carmes) and ride in.",
+      "T2C bus B also stops at the stadium."
+    ],
+    "sources": [
+      {
+        "label": "T2C — Clermont public transport",
+        "url": "https://www.t2c.fr"
+      }
+    ],
+    "airport": "Clermont-Ferrand Auvergne airport (CFE); Lyon (LYS) has more flights.",
+    "stayAreas": [
+      {
+        "area": "Place de Jaude / centre",
+        "why": "On tram A, with the cathedral and old town nearby."
+      }
+    ],
+    "hotelSearch": "Clermont-Ferrand, France"
+  },
+  {
+    "slug": "marcel-deflandre",
+    "name": "Stade Marcel-Deflandre",
+    "city": "La Rochelle",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Stade Rochelais' sold-out yellow-and-black home in the Atlantic port city.",
+    "gettingThere": [
+      "Yélo city buses stop at Annette Epaud on Avenue Jean Guiton, under 5 minutes' walk from the stadium.",
+      "Taxis run from the station and the old port."
+    ],
+    "sources": [
+      {
+        "label": "Yélo — La Rochelle public transport",
+        "url": "https://yelo.agglo-larochelle.fr"
+      }
+    ],
+    "airport": "La Rochelle–Île de Ré airport (LRH); Paris to La Rochelle is about 3 hours by TGV.",
+    "stayAreas": [
+      {
+        "area": "Vieux-Port",
+        "why": "The towers, the harbour and the best restaurants."
+      },
+      {
+        "area": "Station area",
+        "why": "Handy for trains and buses."
+      }
+    ],
+    "hotelSearch": "La Rochelle Vieux Port, France"
+  },
+  {
+    "slug": "gerland",
+    "name": "Matmut Stadium de Gerland",
+    "city": "Lyon",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "LOU Rugby's home in the Gerland district, the old Stade de Gerland.",
+    "gettingThere": [
+      "Metro B to Stade de Gerland – Le LOU, less than 100 m from the entrance — about 10 minutes from Part-Dieu.",
+      "Tram T1 stops at Debourg, about 600 m away."
+    ],
+    "sources": [
+      {
+        "label": "Ville de Lyon — Matmut Stadium",
+        "url": "https://www.lyon.fr/lieu/stade/matmut-stadium-ex-stade-de-gerland"
+      }
+    ],
+    "airport": "Lyon Saint-Exupéry (LYS): Rhônexpress tram to Part-Dieu, then metro B.",
+    "stayAreas": [
+      {
+        "area": "Presqu'île",
+        "why": "Lyon's centre, with bouchons and bars."
+      },
+      {
+        "area": "Part-Dieu",
+        "why": "Main station, direct metro to the stadium."
+      }
+    ],
+    "hotelSearch": "Lyon Presqu'ile, France",
+    "knownAs": "Stade de Gerland"
+  },
+  {
+    "slug": "septeo-stadium",
+    "name": "Septeo Stadium",
+    "city": "Montpellier",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Montpellier Hérault Rugby's modern home in the south-west of the city.",
+    "gettingThere": [
+      "Tram line 5 (direction Grès de Montpellier) to Yves du Manoir or Ovalie.",
+      "Check TaM for works and diversions around the new tram line before the match."
+    ],
+    "sources": [
+      {
+        "label": "Montpellier Hérault Rugby — 2026/27 venue information (PDF)",
+        "url": "https://www.montpellier-rugby.com/wp-content/uploads/2026/09/Plaquette_26-27_EVENEMENTIEL_V4.pdf"
+      }
+    ],
+    "airport": "Montpellier–Méditerranée (MPL), with shuttle buses to the city.",
+    "stayAreas": [
+      {
+        "area": "Écusson (old town)",
+        "why": "Squares, cafés and the Place de la Comédie."
+      },
+      {
+        "area": "Port Marianne",
+        "why": "Modern district with hotels and restaurants."
+      }
+    ],
+    "hotelSearch": "Montpellier centre, France"
+  },
+  {
+    "slug": "stade-du-hameau",
+    "name": "Stade du Hameau",
+    "city": "Pau",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Section Paloise's home, with the Pyrenees on the horizon.",
+    "gettingThere": [
+      "Free Idélis match-day shuttles run every 15 minutes, from two hours before to two hours after matches.",
+      "Bus T2 (Monday–Saturday) stops at Pau Stades du Hameau; line D runs on Sundays.",
+      "There is a large car park shared with the neighbouring stadium."
+    ],
+    "sources": [
+      {
+        "label": "Pau tourism — Stade du Hameau",
+        "url": "https://en.tourismepau.com/discover/here-and-nowhere-else/meeting-and-sharing/major-stadiums-en/"
+      }
+    ],
+    "airport": "Pau Pyrénées airport (PUF); Biarritz and Toulouse have more flights.",
+    "stayAreas": [
+      {
+        "area": "Pau centre / Boulevard des Pyrénées",
+        "why": "Mountain views, the château and the best bars."
+      }
+    ],
+    "hotelSearch": "Pau, France"
+  },
+  {
+    "slug": "aime-giral",
+    "name": "Stade Aimé-Giral",
+    "city": "Perpignan",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "USAP's passionate Catalan home, just north of Perpignan's centre.",
+    "gettingThere": [
+      "About 2 km from the centre; Sankéo city buses run from Variétés every 15 minutes (about 6 minutes).",
+      "Taxis from the station or the centre are a short ride."
+    ],
+    "sources": [
+      {
+        "label": "Sankéo — Perpignan buses",
+        "url": "https://www.sankeo.com"
+      }
+    ],
+    "airport": "Perpignan airport (PGF); Barcelona is about 2 hours away.",
+    "stayAreas": [
+      {
+        "area": "Perpignan old town",
+        "why": "Castillet, Catalan tapas bars and squares."
+      }
+    ],
+    "hotelSearch": "Perpignan, France"
+  },
+  {
+    "slug": "plenitude-arena",
+    "name": "Plenitude Arena",
+    "city": "Paris (La Défense)",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Racing 92's covered arena at La Défense — formerly Paris La Défense Arena.",
+    "gettingThere": [
+      "RER A, RER E, Metro 1, tram T2 and Transilien L and U to La Défense (Grande Arche); take exit 2 (Dôme – Valmy / Arena) and follow the signs.",
+      "RER A to Nanterre-Préfecture or RER E to Nanterre-La-Folie are alternatives."
+    ],
+    "sources": [
+      {
+        "label": "Plenitude Arena — getting here",
+        "url": "https://www.parisladefense-arena.com/en/itinerary/"
+      }
+    ],
+    "airport": "Paris Charles de Gaulle (CDG) and Orly (ORY), both linked to central Paris by RER.",
+    "stayAreas": [
+      {
+        "area": "La Défense",
+        "why": "Business hotels next to the arena."
+      },
+      {
+        "area": "Central Paris (Étoile / Champs-Élysées)",
+        "why": "Metro 1 and RER A run direct to La Défense."
+      }
+    ],
+    "hotelSearch": "La Defense, Paris",
+    "knownAs": "Paris La Défense Arena"
+  },
+  {
+    "slug": "jean-bouin",
+    "name": "Stade Jean-Bouin",
+    "city": "Paris",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Stade Français' home in the 16th arrondissement, next to the Parc des Princes.",
+    "gettingThere": [
+      "Metro 9 to Porte de Saint-Cloud (about 5 minutes' walk) or Metro 10 to Porte d'Auteuil (about 10 minutes).",
+      "Porte d'Auteuil is normally westbound only, with eastbound trains added on event days.",
+      "Arrive early — the metro and walkways get busy before kick-off."
+    ],
+    "sources": [
+      {
+        "label": "RATP",
+        "url": "https://www.ratp.fr/en"
+      }
+    ],
+    "airport": "Paris Charles de Gaulle (CDG) and Orly (ORY).",
+    "stayAreas": [
+      {
+        "area": "Auteuil / 16th arrondissement",
+        "why": "Quiet and close to the stadium."
+      },
+      {
+        "area": "Saint-Germain / central Paris",
+        "why": "Metro 9 and 10 run west to the stadium."
+      }
+    ],
+    "hotelSearch": "Paris 16e, France"
+  },
+  {
+    "slug": "stade-mayol",
+    "name": "Stade Mayol",
+    "city": "Toulon",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "RC Toulon's iconic ground on the quayside, right by the port.",
+    "gettingThere": [
+      "In the city centre beside the port — about 15 minutes' walk from Toulon station.",
+      "Wheelchair access is by lift."
+    ],
+    "sources": [
+      {
+        "label": "Provence-Alpes-Côte d'Azur tourism — Stade Mayol",
+        "url": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/stade-mayol-toulon-fr-4726977/"
+      }
+    ],
+    "airport": "Toulon-Hyères (TLN) is closest; Marseille (MRS) and Nice (NCE) have more flights.",
+    "stayAreas": [
+      {
+        "area": "Toulon port / old town",
+        "why": "Walk to the ground along the harbour."
+      },
+      {
+        "area": "Le Mourillon",
+        "why": "Beaches and seafood restaurants."
+      }
+    ],
+    "hotelSearch": "Toulon, France"
+  },
+  {
+    "slug": "ernest-wallon",
+    "name": "Stade Ernest-Wallon",
+    "city": "Toulouse",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Stade Toulousain's home in the north of the city — the most decorated club in Europe.",
+    "gettingThere": [
+      "A match-day shuttle runs from Barrière de Paris (metro B), starting two hours before kick-off.",
+      "Parking around the stadium is very limited — the club recommends public transport."
+    ],
+    "sources": [
+      {
+        "label": "Stade Toulousain — getting to the stadium",
+        "url": "https://www.to13.com/en/fan-zone/venir-au-stade/"
+      }
+    ],
+    "airport": "Toulouse–Blagnac (TLS), with tram and shuttle links to the city.",
+    "stayAreas": [
+      {
+        "area": "Capitole / centre",
+        "why": "The pink-brick old town, on metro A and B."
+      },
+      {
+        "area": "Saint-Cyprien",
+        "why": "Lively bars across the Garonne."
+      }
+    ],
+    "hotelSearch": "Toulouse Capitole, France",
+    "note": "Toulouse also play some big matches at the Stadium de Toulouse, in the city centre."
+  },
+  {
+    "slug": "la-rabine",
+    "name": "Stade de la Rabine",
+    "city": "Vannes",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "RC Vannes' home by the marina in Brittany's Gulf of Morbihan.",
+    "gettingThere": [
+      "The stadium is on the marina, walkable from the town centre; from the station allow about 20 minutes on foot.",
+      "Kicéo city bus line 2 runs to the port."
+    ],
+    "sources": [
+      {
+        "label": "Kicéo — Vannes buses",
+        "url": "https://www.kiceo.fr"
+      }
+    ],
+    "airport": "Nantes (NTE) and Rennes (RNS) airports, with trains to Vannes.",
+    "stayAreas": [
+      {
+        "area": "Vannes old town",
+        "why": "Medieval walls, half-timbered houses and crêperies."
+      },
+      {
+        "area": "Port area",
+        "why": "Next to the stadium."
+      }
+    ],
+    "hotelSearch": "Vannes, France"
+  },
+  {
+    "slug": "stade-atlantique",
+    "name": "Stade Atlantique",
+    "city": "Bordeaux",
+    "country": "France",
+    "flag": "🇫🇷",
+    "timeZone": "Europe/Paris",
+    "intro": "Bordeaux's big stadium in the north of the city — host of the Top 14 semi-finals and the HSBC SVNS finale.",
+    "gettingThere": [
+      "Tram C to Parc des Expositions (destination 'Parc des Expos – Stade'): about 15 minutes from Quinconces and 34 minutes from Saint-Jean station.",
+      "Stadium shuttles have run from Tram A (Cenon Gare) and Tram B (La Cité du Vin), with park-and-ride at Parc des Expositions."
+    ],
+    "sources": [
+      {
+        "label": "Bordeaux Métropole — getting to Stade Atlantique",
+        "url": "https://sedeplacer.bordeaux-metropole.fr/actualites/how-can-i-get-to-stade-atlantique-for-the-sevens-international-rugby-tournament"
+      }
+    ],
+    "airport": "Bordeaux–Mérignac (BOD): airport tram, then Tram C — about 1h15.",
+    "stayAreas": [
+      {
+        "area": "Centre / Quinconces",
+        "why": "On Tram C, 15 minutes to the stadium."
+      },
+      {
+        "area": "Saint-Jean",
+        "why": "Main station, direct Tram C."
+      }
+    ],
+    "hotelSearch": "Bordeaux centre, France",
+    "klook": "https://klook.tpx.lu/pBCUyu1n",
+    "tiqets": "https://tiqets.tpx.lu/94ixlrZQ",
+    "knownAs": "Matmut Atlantique"
+  },
 ];
 
 export function getVenue(slug: string) {

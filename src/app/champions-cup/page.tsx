@@ -100,10 +100,6 @@ export default function ChampionsCupPage() {
 
       <section style={{ paddingTop: 0 }}>
         <div className="container">
-          <p className="fine">
-            Stadium guides for the PREM and TOP 14 clubs are coming with the
-            Premiership and Top 14 guides.
-          </p>
           <RazBanner />
         </div>
       </section>
