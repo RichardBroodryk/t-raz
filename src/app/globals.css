@@ -267,6 +267,60 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .inline-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .inline-links a { font-weight: 700; font-size: 0.92rem; }
 
-.sevens-logo { display: block; width: 260px; height: auto; margin: 0 0 10px -12px; -webkit-mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); }
-.sevens-logo.small { width: 130px; margin: 0 0 6px -8px; }
-@media (max-width: 640px) { .sevens-logo { width: 200px; } .sevens-logo.small { width: 110px; } }
+
+/* ---------- main menu ---------- */
+.mainnav { position: relative; }
+.mainnav-panel { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 4px; }
+.mainnav-item { position: relative; }
+.mainnav-link {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: none; border: 0; cursor: pointer; font: inherit;
+  color: var(--white); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  padding: 18px 10px; opacity: 0.92;
+}
+.mainnav-link:hover, .mainnav-item.is-open > .mainnav-link { color: var(--gold); opacity: 1; }
+.mainnav-caret { font-size: 0.7rem; opacity: 0.8; }
+.mainnav-menu {
+  display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  min-width: 330px; max-height: 75vh; overflow-y: auto;
+  background: var(--white); color: var(--ink); border-radius: 14px; padding: 14px;
+  box-shadow: 0 18px 40px rgba(3, 15, 64, 0.28); border: 1px solid var(--line);
+}
+.mainnav-item.is-open > .mainnav-menu { display: block; }
+.mainnav-menu-logo { display: block; width: 64px; height: 64px; margin: 0 auto 8px; border-radius: 50%; object-fit: cover; background: var(--navy-900); }
+.mainnav-menu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.mainnav-menu li a, .mainnav-menu li.is-soon { display: block; padding: 8px 10px; border-radius: 8px; text-decoration: none; color: var(--ink); }
+.mainnav-menu li a:hover { background: var(--paper); }
+.mainnav-menu strong { display: block; font-size: 0.95rem; }
+.mainnav-menu span { display: block; font-size: 0.8rem; color: var(--muted); }
+.mainnav-menu li.is-soon strong { color: var(--muted); font-weight: 600; }
+.mainnav-menu em { font-style: normal; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; background: rgba(240, 190, 40, 0.2); color: #7a5a00; padding: 1px 7px; border-radius: 999px; margin-left: 6px; vertical-align: middle; }
+.mainnav-toggle { display: none; }
+
+@media (max-width: 900px) {
+  .mainnav-toggle {
+    display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+    background: transparent; color: var(--white); font: inherit; font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; padding: 7px 14px;
+  }
+  .mainnav-burger, .mainnav-burger::before, .mainnav-burger::after { display: block; width: 16px; height: 2px; background: currentColor; border-radius: 2px; position: relative; }
+  .mainnav-burger::before, .mainnav-burger::after { content: ""; position: absolute; left: 0; }
+  .mainnav-burger::before { top: -5px; }
+  .mainnav-burger::after { top: 5px; }
+  .mainnav-panel {
+    display: none; position: fixed; left: 0; right: 0; top: 60px; bottom: 0; overflow-y: auto;
+    flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 40px;
+    background: var(--navy-900); border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .mainnav.is-open .mainnav-panel { display: flex; }
+  .mainnav-link { width: 100%; justify-content: space-between; padding: 14px 4px; font-size: 1.05rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+  .mainnav-menu { position: static; transform: none; min-width: 0; max-height: none; box-shadow: none; margin: 8px 0 12px; }
+}
+
+/* ---------- section logos & centred heroes ---------- */
+.hero.centered .container { text-align: center; }
+.hero.centered .lead { margin-left: auto; margin-right: auto; }
+.hero.centered .btn-row, .hero.centered .info-row { justify-content: center; }
+.section-logo { display: block; width: 260px; height: auto; margin: 0 auto 10px; -webkit-mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); }
+.section-logo.small { width: 140px; }
+@media (max-width: 640px) { .section-logo { width: 200px; } .section-logo.small { width: 120px; } }

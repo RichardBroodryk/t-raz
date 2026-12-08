@@ -42,10 +42,10 @@ export default function SevensHub() {
         />
       ))}
 
-      <section className="hero compact">
+      <section className="hero compact centered">
         <div className="container">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="sevens-logo" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={260} height={260} />
+          <img className="section-logo" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={260} height={260} />
           <span className="eyebrow">Men&apos;s and women&apos;s Sevens</span>
           <h1>HSBC SVNS {sevensSeason}: follow the circuit</h1>
           <p className="lead">

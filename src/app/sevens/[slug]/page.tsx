@@ -58,13 +58,13 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
         }}
       />
 
-      <section className="hero compact">
+      <section className="hero compact centered">
         <div className="container">
           <div className="breadcrumb">
             <Link href="/sevens/">Sevens</Link> › {s.city}
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="sevens-logo small" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={130} height={130} />
+          <img className="section-logo small" src="/brand/traz-7evens-logo.webp" alt="T-RAZ 7evens travel guide" width={130} height={130} />
           <span className="eyebrow">
             HSBC SVNS · {s.stage === "World Championship" ? "World Championship" : "Series"}
           </span>
