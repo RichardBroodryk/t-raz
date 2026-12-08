@@ -54,6 +54,8 @@ export const venues: Venue[] = [
       { area: "Grand Canal Dock", why: "Modern hotels between the city and the stadium." },
     ],
     hotelSearch: "Ballsbridge, Dublin",
+    klook: "https://klook.tpx.lu/qlF56ko6",
+    tiqets: "https://tiqets.tpx.lu/ykpN1sWG",
   },
   {
     slug: "murrayfield",
@@ -81,6 +83,8 @@ export const venues: Venue[] = [
       { area: "Leith", why: "Waterfront restaurants, now linked by tram." },
     ],
     hotelSearch: "Haymarket, Edinburgh",
+    klook: "https://klook.tpx.lu/LEZapQ1W",
+    tiqets: "https://tiqets.tpx.lu/cwjDPVci",
     note: "The Hive Stadium (Edinburgh Rugby's ground, used for some Women's Six Nations matches) is on the Murrayfield site — same transport.",
   },
   {
@@ -108,6 +112,8 @@ export const venues: Venue[] = [
       { area: "Le Marais / Latin Quarter", why: "Classic Paris for the rest of the weekend, with easy RER links." },
     ],
     hotelSearch: "Gare du Nord, Paris",
+    klook: "https://klook.tpx.lu/girpD25W",
+    tiqets: "https://tiqets.tpx.lu/qP20ZXZA",
   },
   {
     slug: "twickenham",
@@ -133,6 +139,8 @@ export const venues: Venue[] = [
       { area: "Waterloo / South Bank", why: "Central London with direct trains to Twickenham." },
     ],
     hotelSearch: "Richmond, London",
+    klook: "https://klook.tpx.lu/iKtoprHP",
+    tiqets: "https://tiqets.tpx.lu/4JNWWkix",
   },
   {
     slug: "principality-stadium",
@@ -158,6 +166,8 @@ export const venues: Venue[] = [
       { area: "Cardiff Bay", why: "Waterfront restaurants, a short bus or train ride to the centre." },
     ],
     hotelSearch: "Cardiff city centre, Wales",
+    klook: "https://klook.tpx.lu/JpZVz87y",
+    tiqets: "https://tiqets.tpx.lu/95hRrLrc",
   },
   {
     slug: "stadio-olimpico",
@@ -184,6 +194,8 @@ export const venues: Venue[] = [
       { area: "Flaminio", why: "On the tram 2 line, quieter and close to the stadium." },
     ],
     hotelSearch: "Prati, Rome",
+    klook: "https://klook.tpx.lu/JP8B51RA",
+    tiqets: "https://tiqets.tpx.lu/sjBD5hEP",
   },
   {
     slug: "dexcom-stadium",
@@ -283,6 +295,8 @@ export const venues: Venue[] = [
       { area: "City centre / Temple Bar", why: "The classic Dublin base, a short DART ride away." },
     ],
     hotelSearch: "Ballsbridge, Dublin",
+    klook: "https://klook.tpx.lu/qlF56ko6",
+    tiqets: "https://tiqets.tpx.lu/ykpN1sWG",
   },
   {
     slug: "thomond-park",
@@ -383,6 +397,8 @@ export const venues: Venue[] = [
       { area: "Cardiff Bay", why: "Waterfront restaurants, a short bus or train ride away." },
     ],
     hotelSearch: "Cardiff city centre, Wales",
+    klook: "https://klook.tpx.lu/JpZVz87y",
+    tiqets: "https://tiqets.tpx.lu/95hRrLrc",
   },
   {
     slug: "rodney-parade",
@@ -797,6 +813,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Richmond, London",
+    "klook": "https://klook.tpx.lu/iKtoprHP",
+    "tiqets": "https://tiqets.tpx.lu/4JNWWkix",
     "knownAs": "The Stoop",
     "note": "In 2026/27 Harlequins also play two home matches at Allianz Stadium Twickenham (v Northampton and v Newcastle)."
   },
@@ -929,6 +947,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Kings Cross, London",
+    "klook": "https://klook.tpx.lu/iKtoprHP",
+    "tiqets": "https://tiqets.tpx.lu/4JNWWkix",
     "note": "Saracens host Harlequins at Tottenham Hotspur Stadium in round 11 of the 2026/27 PREM."
   },
   {
@@ -1232,6 +1252,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "La Defense, Paris",
+    "klook": "https://klook.tpx.lu/girpD25W",
+    "tiqets": "https://tiqets.tpx.lu/qP20ZXZA",
     "knownAs": "Paris La Défense Arena"
   },
   {
@@ -1264,7 +1286,9 @@ export const venues: Venue[] = [
         "why": "Metro 9 and 10 run west to the stadium."
       }
     ],
-    "hotelSearch": "Paris 16e, France"
+    "hotelSearch": "Paris 16e, France",
+    "klook": "https://klook.tpx.lu/girpD25W",
+    "tiqets": "https://tiqets.tpx.lu/qP20ZXZA",
   },
   {
     "slug": "stade-mayol",
