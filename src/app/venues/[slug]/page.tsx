@@ -175,7 +175,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
           {v.tiqets && (
             <div className="btn-row" style={{ marginTop: 16 }}>
               <a className="btn btn-outline" href={v.tiqets} target="_blank" rel="sponsored noopener">
-                {v.city.replace(/ \(.*\)$/, "")} attractions
+                {v.tiqetsLabel ?? `${v.city.replace(/ \(.*\)$/, "")} attractions`}
               </a>
             </div>
           )}

@@ -25,6 +25,7 @@ export type Venue = {
   hotelSearch: string;
   klook?: string; // city-specific affiliate links (Travelpayouts)
   tiqets?: string;
+  tiqetsLabel?: string; // button text when the Tiqets link is for a nearby city
   hotels?: string; // paid hotel search link (e.g. Klook Hotels); else Booking.com search
   note?: string;
 };
@@ -250,6 +251,9 @@ export const venues: Venue[] = [
       { area: "Newcastle", why: "Bigger choice of hotels and nightlife, direct on the Metro." },
     ],
     hotelSearch: "Sunderland, England",
+    klook: "https://klook.tpx.lu/4MKHReCU",
+    tiqets: "https://tiqets.tpx.lu/jIiVYeS3",
+    tiqetsLabel: "Newcastle attractions",
   },
   {
     slug: "franklins-gardens",
@@ -431,6 +435,9 @@ export const venues: Venue[] = [
       { area: "Cardiff", why: "Bigger choice of hotels and nightlife, a short train ride from Newport." },
     ],
     hotelSearch: "Newport, Wales",
+    klook: "https://klook.tpx.lu/JpZVz87y",
+    tiqets: "https://tiqets.tpx.lu/95hRrLrc",
+    tiqetsLabel: "Cardiff attractions",
   },
   {
     slug: "parc-y-scarlets",
@@ -456,6 +463,7 @@ export const venues: Venue[] = [
       { area: "Swansea", why: "More hotels and nightlife, a short train ride from Llanelli." },
     ],
     hotelSearch: "Llanelli, Wales",
+    klook: "https://klook.tpx.lu/kAX4tNW2",
   },
   {
     slug: "st-helens",
@@ -480,6 +488,7 @@ export const venues: Venue[] = [
       { area: "Mumbles", why: "Seaside village with pubs and restaurants, on the coast road past St Helen's." },
     ],
     hotelSearch: "Swansea, Wales",
+    hotels: "https://klook.tpx.lu/IT7bYnE8",
   },
   {
     slug: "stadio-monigo",
@@ -504,6 +513,9 @@ export const venues: Venue[] = [
       { area: "Venice / Mestre", why: "Make a city break of it — regular trains run to Treviso." },
     ],
     hotelSearch: "Treviso, Italy",
+    klook: "https://klook.tpx.lu/MiTHNoOo",
+    tiqets: "https://tiqets.tpx.lu/wOYdDHQF",
+    tiqetsLabel: "Venice attractions",
   },
   {
     slug: "stadio-lanfranchi",
@@ -527,6 +539,8 @@ export const venues: Venue[] = [
       { area: "Station area", why: "Handy for trains and buses to the stadium." },
     ],
     hotelSearch: "Parma, Italy",
+    klook: "https://klook.tpx.lu/613UTDMT",
+    tiqets: "https://tiqets.tpx.lu/xjOG3VmU",
   },
   {
     slug: "loftus-versfeld",
@@ -698,6 +712,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Bath city centre, England",
+    "klook": "https://klook.tpx.lu/bMUguCVq",
+    "tiqets": "https://tiqets.tpx.lu/Pscm3ztY",
     "knownAs": "The Rec",
     "note": "The Rec is being redeveloped: in 2026/27 Bath play two home matches (rounds 16 and 18) at the Select Car Leasing Stadium, Reading."
   },
@@ -732,6 +748,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Harbourside, Bristol",
+    "klook": "https://klook.tpx.lu/bjdPVSTF",
     "note": "Bristol host Gloucester at the Principality Stadium, Cardiff, in round 13 of the 2026/27 PREM."
   },
   {
@@ -764,7 +781,8 @@ export const venues: Venue[] = [
         "why": "Riverside village with good pubs, on the Exmouth line."
       }
     ],
-    "hotelSearch": "Exeter city centre, England"
+    "hotelSearch": "Exeter city centre, England",
+    "klook": "https://klook.tpx.lu/HfURvZX9",
   },
   {
     "slug": "kingsholm",
@@ -796,7 +814,8 @@ export const venues: Venue[] = [
         "why": "Bigger choice of hotels, a short train ride away."
       }
     ],
-    "hotelSearch": "Gloucester, England"
+    "hotelSearch": "Gloucester, England",
+    "klook": "https://klook.tpx.lu/YOjJhR8Q",
   },
   {
     "slug": "twickenham-stoop",
@@ -861,6 +880,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Leicester city centre, England",
+    "klook": "https://klook.tpx.lu/ShpmATWw",
     "knownAs": "Welford Road"
   },
   {
@@ -893,7 +913,9 @@ export const venues: Venue[] = [
         "why": "Leafy suburb with good pubs, on the way to the ground."
       }
     ],
-    "hotelSearch": "Newcastle upon Tyne city centre"
+    "hotelSearch": "Newcastle upon Tyne city centre",
+    "klook": "https://klook.tpx.lu/FftWamvl",
+    "tiqets": "https://tiqets.tpx.lu/jIiVYeS3",
   },
   {
     "slug": "corpacq-stadium",
@@ -930,6 +952,9 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Salford Quays, Manchester",
+    "klook": "https://klook.tpx.lu/ssN3jdH0",
+    "tiqets": "https://tiqets.tpx.lu/3siGUGiR",
+    "tiqetsLabel": "Manchester attractions",
     "knownAs": "Salford Community Stadium"
   },
   {
