@@ -36,9 +36,11 @@ export const menu: MenuSection[] = [
     label: "Women",
     logo: "/brand/traz-her-logo.webp",
     items: [
+      { label: "All women's rugby", href: "/women/", note: "Overview" },
       { label: "Women's Six Nations 2027", href: "/six-nations-2027/#women", note: "10 Apr – 15 May 2027" },
-      { label: "WXV" },
-      { label: "Women's World Cup 2029" },
+      { label: "Premiership Women's Rugby", href: "/women/#pwr", note: "Final at the Stoop, June 2027" },
+      { label: "WXV Global Series", href: "/women/#wxv", note: "Home-and-away Tests 2026–28" },
+      { label: "Women's World Cup 2029", href: "/women/#rwc2029", note: "Australia" },
     ],
   },
   {
