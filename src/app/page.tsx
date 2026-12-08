@@ -83,6 +83,12 @@ export default function HomePage() {
               <h3>Domestic leagues</h3>
               <p>URC, Currie Cup, Premiership, Top 14, Super Rugby and the European cups.</p>
             </div>
+            <Link className="card" href="/six-nations-2027/">
+              <div className="meta">Live now</div>
+              <h3>Six Nations 2027</h3>
+              <p>Every fixture with SA kick-off times, plus guides to Dublin, Edinburgh, Paris, Twickenham, Cardiff and Rome.</p>
+              <div className="more">Plan your trip →</div>
+            </Link>
             <Link className="card" href="/sevens/">
               <div className="meta">Live now</div>
               <h3>Sevens city guides</h3>

@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { stadiums, getCity } from "@/data/worldCup2027";
 import { sevensStops } from "@/data/sevens2026_27";
+import { venues as euroVenues } from "@/data/venues";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/venues/" },
   title: "Rugby stadium guides A–Z — getting there, where to stay",
   description:
-    "Every rugby stadium with a T-RAZ fan guide: World Cup 2027 venues in Australia and every HSBC SVNS Sevens stadium — transport, where to stay and nearby pubs.",
+    "Every rugby stadium with a T-RAZ fan guide: World Cup 2027 venues in Australia and every Six Nations 2027 and HSBC SVNS Sevens stadium — transport, where to stay and nearby pubs.",
 };
 
 type Venue = { name: string; place: string; href: string; tag: string };
@@ -23,6 +24,12 @@ export default function VenuesPage() {
         tag: "World Cup 2027",
       };
     }),
+    ...euroVenues.map((v) => ({
+      name: v.knownAs && !v.name.includes(v.knownAs) ? `${v.name} (${v.knownAs})` : v.name,
+      place: `${v.city}, ${v.country}`,
+      href: `/venues/${v.slug}/`,
+      tag: "Six Nations 2027",
+    })),
     ...sevensStops.map((s) => ({
       name: s.stadium,
       place: `${s.city}, ${s.country}`,

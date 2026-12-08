@@ -324,3 +324,18 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .section-logo { display: block; width: 260px; height: auto; margin: 0 auto 10px; -webkit-mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); mask-image: radial-gradient(circle at center, #000 58%, transparent 72%); }
 .section-logo.small { width: 140px; }
 @media (max-width: 640px) { .section-logo { width: 200px; } .section-logo.small { width: 120px; } }
+
+/* ---------- fixtures ---------- */
+.fixture-rounds { display: grid; gap: 22px; }
+.fixture-round h3 { margin: 0 0 8px; font-size: 1.05rem; color: var(--navy-700); }
+.fixture-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.fixture-list li { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+.fx-date { font-weight: 700; font-size: 0.9rem; color: var(--navy-700); }
+.fx-teams strong { display: block; }
+.fx-teams span { font-size: 0.88rem; color: var(--muted); }
+.fx-time { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.fx-time span:last-child { color: var(--muted); font-weight: 500; }
+@media (max-width: 640px) {
+  .fixture-list li { grid-template-columns: 1fr auto; }
+  .fx-date { grid-column: 1 / -1; }
+}

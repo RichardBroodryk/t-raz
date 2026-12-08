@@ -13,7 +13,7 @@ export const menu: MenuSection[] = [
       { label: "World Cup 2027", href: "/world-cup-2027/", note: "Australia, 1 Oct – 13 Nov 2027" },
       { label: "Follow your team", href: "/world-cup-2027/teams/", note: "All 24 World Cup teams" },
       { label: "World Cup tickets", href: "/world-cup-2027/tickets/", note: "Official agents and packages" },
-      { label: "Six Nations 2027" },
+      { label: "Six Nations 2027", href: "/six-nations-2027/", note: "5 Feb – 13 Mar 2027" },
       { label: "Rugby Championship 2027" },
       { label: "July Tests" },
     ],
@@ -35,7 +35,7 @@ export const menu: MenuSection[] = [
     label: "Women",
     logo: "/brand/traz-her-logo.webp",
     items: [
-      { label: "Women's Six Nations 2027" },
+      { label: "Women's Six Nations 2027", href: "/six-nations-2027/#women", note: "10 Apr – 15 May 2027" },
       { label: "WXV" },
       { label: "Women's World Cup 2029" },
     ],
