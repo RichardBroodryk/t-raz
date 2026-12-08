@@ -170,7 +170,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
             label={v.city.replace(/ \(.*\)$/, "")}
             note="Big-match weekends fill hotels fast — compare prices as soon as your tickets are sorted."
             toursHref={v.klook ?? partnerLinks.toursKlook}
-            hotelsHref={v.hotels}
+            hotelsHref={v.hotels ?? v.klook}
           />
           {v.tiqets && (
             <div className="btn-row" style={{ marginTop: 16 }}>

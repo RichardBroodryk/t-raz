@@ -171,7 +171,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
 
       <section style={{ paddingTop: 0 }}>
         <div className="container">
-          <BookBox place={place} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} />
+          <BookBox place={place} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} hotelsHref={partnerLinks.toursKlookCity[city.slug]} />
           {!city.verified && <DraftNotice />}
         </div>
       </section>

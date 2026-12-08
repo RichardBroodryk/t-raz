@@ -115,7 +115,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
 
       <section style={{ paddingTop: 0 }}>
         <div className="container">
-          <BookBox place={`${stadium.knownAs ?? stadium.name}, ${city.name}, Australia`} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} />
+          <BookBox place={`${stadium.knownAs ?? stadium.name}, ${city.name}, Australia`} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} hotelsHref={partnerLinks.toursKlookCity[city.slug]} />
           {!stadium.verified && <DraftNotice />}
           <p style={{ marginTop: 20 }}>
             <Link href={`/cities/${city.slug}/`}>← Full {city.name} guide: stay, eat, drink, explore</Link>

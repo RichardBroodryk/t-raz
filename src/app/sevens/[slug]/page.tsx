@@ -140,6 +140,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
             place={s.hotelSearch}
             label={s.city}
             toursHref={s.klook ?? partnerLinks.toursKlook}
+            hotelsHref={s.klook}
             note="Sevens weekends fill hotels fast — compare prices as soon as your tickets are sorted."
           />
           <div className="btn-row" style={{ marginTop: 16 }}>
