@@ -994,6 +994,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Bordeaux centre, France",
+    "klook": "https://klook.tpx.lu/pBCUyu1n",
+    "tiqets": "https://tiqets.tpx.lu/94ixlrZQ",
     "note": "Top 14 semi-finals (June 2027) are at Stade Atlantique, Bordeaux — see its guide."
   },
   {
@@ -1388,6 +1390,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Bordeaux centre, France",
+    "klook": "https://klook.tpx.lu/pBCUyu1n",
+    "tiqets": "https://tiqets.tpx.lu/94ixlrZQ",
     "knownAs": "Matmut Atlantique"
   },
 ];
