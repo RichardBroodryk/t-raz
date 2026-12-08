@@ -163,3 +163,61 @@ export const superRugby = {
     { name: "Fijian Drua", country: "Fiji", venueSlug: "hfc-bank-stadium", note: "Also Lautoka and Ba" },
   ] as Club[],
 };
+
+export const challengeCup = {
+  name: "EPCR Challenge Cup",
+  season: "2026/27",
+  format:
+    "18 clubs in three pools of six; each plays four pool matches. The top three in each pool plus the three best-placed clubs across all pools reach the Round of 16, joined by four clubs from the Investec Champions Cup.",
+  rounds: [
+    { label: "Pool rounds", dates: "16–18 Oct, 11–13 Dec 2026, 8–10 and 15–17 Jan 2027" },
+    { label: "Round of 16", dates: "2–4 April 2027" },
+    { label: "Quarter-finals", dates: "9–11 April 2027" },
+    { label: "Semi-finals", dates: "1–2 May 2027" },
+    { label: "Final", dates: "Friday 21 May 2027 — OL Stadium, Lyon", venueSlug: "ol-stadium" },
+  ],
+  fixturesUrl: "https://www.epcrugby.com/challenge-cup/ecc-format",
+  clubs: [
+    { name: "Aviron Bayonnais", country: "France", venueSlug: "stade-jean-dauger" },
+    { name: "Benetton", country: "Italy", venueSlug: "stadio-monigo" },
+    { name: "Black Lion", country: "Georgia", ground: "Tbilisi (Mikheil Meskhi Stadium or Avchala — check the fixture)" },
+    { name: "Castres Olympique", country: "France", venueSlug: "stade-pierre-fabre" },
+    { name: "Dragons", country: "Wales", venueSlug: "rodney-parade" },
+    { name: "Edinburgh", country: "Scotland", venueSlug: "murrayfield", note: "Hive Stadium" },
+    { name: "Harlequins", country: "England", venueSlug: "twickenham-stoop" },
+    { name: "Hollywoodbets Sharks", country: "South Africa", venueSlug: "kings-park" },
+    { name: "LOU Rugby", country: "France", venueSlug: "gerland" },
+    { name: "Newcastle Red Bulls", country: "England", venueSlug: "kingston-park" },
+    { name: "Ospreys", country: "Wales", venueSlug: "st-helens" },
+    { name: "RC Toulon", country: "France", venueSlug: "stade-mayol" },
+    { name: "RC Vannes", country: "France", venueSlug: "la-rabine" },
+    { name: "Scarlets", country: "Wales", venueSlug: "parc-y-scarlets" },
+    { name: "Toyota Cheetahs", country: "South Africa", venueSlug: "toyota-stadium-bloemfontein" },
+    { name: "USA Perpignan", country: "France", venueSlug: "aime-giral" },
+    { name: "Ulster", country: "Ireland", venueSlug: "affidea-stadium" },
+    { name: "Zebre Parma", country: "Italy", venueSlug: "stadio-lanfranchi" },
+  ] as Club[],
+};
+
+export const leagueOne = {
+  name: "Japan Rugby League One",
+  season: "2026/27",
+  dates: "12 December 2026 – 6 June 2027",
+  format:
+    "Twelve Division 1 teams each play 18 regular-season matches (seven opponents twice, four once). The top six reach the play-offs, with the final on Sunday 6 June 2027. Teams use several grounds during the season — check each fixture's venue on the official site.",
+  fixturesUrl: "https://league-one.jp/en/",
+  clubs: [
+    { name: "Kobelco Kobe Steelers", country: "Kobe, Hyogo", venueSlug: "noevir-stadium-kobe", note: "Champions" },
+    { name: "Saitama Wild Knights", country: "Kumagaya, Saitama", venueSlug: "kumagaya-rugby-stadium" },
+    { name: "Urayasu D-Rocks", country: "Urayasu, Chiba", venueSlug: "national-stadium-tokyo", note: "Two matches at the National Stadium" },
+    { name: "Kubota Spears Funabashi Tokyo Bay", country: "Funabashi, Chiba", ground: "Chiba / Tokyo grounds" },
+    { name: "Tokyo Suntory Sungoliath", country: "Tokyo", ground: "Tokyo grounds" },
+    { name: "Toshiba Brave Lupus Tokyo", country: "Tokyo", ground: "Tokyo grounds" },
+    { name: "Ricoh BlackRams Tokyo", country: "Tokyo", ground: "Tokyo grounds" },
+    { name: "Tochigi Honda Heat", country: "Utsunomiya, Tochigi", ground: "Honda Heat Green Stadium" },
+    { name: "Toyota Verblitz", country: "Toyota, Aichi", ground: "Aichi grounds" },
+    { name: "Mitsubishi Sagamihara Dynaboars", country: "Sagamihara, Kanagawa", ground: "Sagamihara Gion Stadium" },
+    { name: "Yokohama Canon Eagles", country: "Yokohama, Kanagawa", ground: "Kanagawa grounds" },
+    { name: "Shizuoka BlueRevs", country: "Shizuoka", ground: "Shizuoka grounds" },
+  ] as Club[],
+};

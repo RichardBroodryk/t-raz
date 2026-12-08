@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/super-rugby/",
     "/rugby-championship-2027/",
     "/women/",
+    "/challenge-cup/",
+    "/league-one/",
     ...venues.map((v) => `/venues/${v.slug}/`),
     ...sevensStops.map((s) => `/sevens/${s.slug}/`),
     ...teamRoutes.map((t) => `/teams/${t.slug}/`),

@@ -25,11 +25,11 @@ export const menu: MenuSection[] = [
       { label: "All club competitions", href: "/domestic/", note: "Overview" },
       { label: "United Rugby Championship", href: "/urc/", note: "16 clubs, 5 countries" },
       { label: "Investec Champions Cup", href: "/champions-cup/", note: "Final: Lyon, 22 May 2027" },
-      { label: "EPCR Challenge Cup" },
+      { label: "EPCR Challenge Cup", href: "/challenge-cup/", note: "Final: Lyon, 21 May 2027" },
       { label: "Premiership", href: "/premiership/", note: "10 clubs · final at Twickenham" },
       { label: "Top 14", href: "/top-14/", note: "14 clubs · final at Stade de France" },
       { label: "Super Rugby Pacific", href: "/super-rugby/", note: "10 teams · from 12 Feb 2027" },
-      { label: "Japan League One" },
+      { label: "Japan League One", href: "/league-one/", note: "12 teams · from 12 Dec 2026" },
     ],
   },
   {

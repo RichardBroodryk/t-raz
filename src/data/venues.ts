@@ -1701,6 +1701,137 @@ export const venues: Venue[] = [
     ],
     "hotelSearch": "Melbourne CBD, Australia"
   },
+  {
+    "slug": "toyota-stadium-bloemfontein",
+    "name": "Toyota Stadium",
+    "city": "Bloemfontein",
+    "country": "South Africa",
+    "flag": "🇿🇦",
+    "timeZone": "Africa/Johannesburg",
+    "intro": "The Cheetahs' home on Kings Way, Bloemfontein — a 2010 World Cup venue.",
+    "gettingThere": [
+      "Spectator entrance is from Att Horak Avenue; roads around the stadium close on big match days.",
+      "Toyota drivers with a match ticket have been offered free parking inside the stadium; park-and-ride has run for Springbok Tests.",
+      "Use secure parking with guards and keep valuables out of sight."
+    ],
+    "sources": [
+      {
+        "label": "Toyota Cheetahs — stadium",
+        "url": "https://fscheetahs.co.za/stadium-facts"
+      }
+    ],
+    "airport": "Bram Fischer International (BFN), about 15 minutes by road.",
+    "stayAreas": [
+      {
+        "area": "Westdene / Brandwag",
+        "why": "Restaurants and guesthouses close to the stadium."
+      },
+      {
+        "area": "Waterfront area",
+        "why": "Hotels and shopping near the Loch Logan Waterfront."
+      }
+    ],
+    "hotelSearch": "Bloemfontein, South Africa",
+    "knownAs": "Free State Stadium"
+  },
+  {
+    "slug": "noevir-stadium-kobe",
+    "name": "Noevir Stadium Kobe",
+    "city": "Kobe",
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "timeZone": "Asia/Tokyo",
+    "intro": "The Kobelco Kobe Steelers' roofed home by the harbour — a 2019 World Cup venue.",
+    "gettingThere": [
+      "Kobe Subway Kaigan Line from Sannomiya-Hanadokeimae to Misaki-koen (about 10 minutes), then a 5-minute walk.",
+      "Wadamisaki station (one stop earlier) is about 6 minutes' walk.",
+      "JR Hyogo station is also walkable and can be quieter after the match."
+    ],
+    "sources": [
+      {
+        "label": "Kobe City — Misaki Park Stadium access",
+        "url": "https://www.rugbyworldcup.com/news/439508"
+      }
+    ],
+    "airport": "Kobe Airport (UKB) for domestic flights; Kansai International (KIX) by ferry or train.",
+    "stayAreas": [
+      {
+        "area": "Sannomiya",
+        "why": "Kobe's centre, 10 minutes by subway."
+      },
+      {
+        "area": "Harborland",
+        "why": "Waterfront hotels close to the stadium."
+      }
+    ],
+    "hotelSearch": "Sannomiya, Kobe",
+    "knownAs": "Misaki Park Stadium"
+  },
+  {
+    "slug": "national-stadium-tokyo",
+    "name": "Japan National Stadium",
+    "city": "Tokyo",
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "timeZone": "Asia/Tokyo",
+    "intro": "The Tokyo 2020 Olympic Stadium — host of Urayasu D-Rocks' League One matches in 2027.",
+    "gettingThere": [
+      "Toei Oedo Line to Kokuritsu-Kyogijo (exit A2) — about a minute's walk.",
+      "JR Chuo-Sobu Line to Sendagaya or Shinanomachi — about 5 minutes.",
+      "Tokyo Metro Ginza Line to Gaiemmae — about 10–15 minutes."
+    ],
+    "sources": [
+      {
+        "label": "Japan Sport Council — access",
+        "url": "https://www.jpnsport.go.jp/corp/english/about/tabid/398/Default.aspx"
+      }
+    ],
+    "airport": "Tokyo Haneda (HND) and Narita (NRT).",
+    "stayAreas": [
+      {
+        "area": "Shinjuku",
+        "why": "Huge choice of hotels, a short train ride away."
+      },
+      {
+        "area": "Shibuya / Harajuku",
+        "why": "Close to the stadium and Tokyo's nightlife."
+      }
+    ],
+    "hotelSearch": "Shinjuku, Tokyo",
+    "knownAs": "MUFG Stadium"
+  },
+  {
+    "slug": "kumagaya-rugby-stadium",
+    "name": "Kumagaya Rugby Stadium",
+    "city": "Kumagaya (Saitama)",
+    "country": "Japan",
+    "flag": "🇯🇵",
+    "timeZone": "Asia/Tokyo",
+    "intro": "Saitama Wild Knights' home in Kumagaya, north of Tokyo — a 2019 World Cup venue.",
+    "gettingThere": [
+      "The stadium is 3–4 km from Kumagaya station (about 50 minutes on foot).",
+      "Match-day shuttle buses have run from Kumagaya station; local buses leave from the north exit towards the sports park.",
+      "Kumagaya is about 40 minutes from Tokyo by Shinkansen."
+    ],
+    "sources": [
+      {
+        "label": "Kumagaya City — rugby",
+        "url": "https://www.city.kumagaya.lg.jp/kumagaya-rugby/"
+      }
+    ],
+    "airport": "Tokyo Narita (NRT) and Haneda (HND), then train via Tokyo or Omiya.",
+    "stayAreas": [
+      {
+        "area": "Kumagaya",
+        "why": "Closest to the stadium, by the station."
+      },
+      {
+        "area": "Omiya / Tokyo",
+        "why": "More hotels, with Shinkansen links to Kumagaya."
+      }
+    ],
+    "hotelSearch": "Kumagaya, Saitama"
+  },
 ];
 
 export function getVenue(slug: string) {
