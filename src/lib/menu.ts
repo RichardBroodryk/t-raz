@@ -22,8 +22,9 @@ export const menu: MenuSection[] = [
     label: "Domestic",
     logo: "/brand/traz-domestic-logo.webp",
     items: [
-      { label: "United Rugby Championship" },
-      { label: "Investec Champions Cup" },
+      { label: "All club competitions", href: "/domestic/", note: "Overview" },
+      { label: "United Rugby Championship", href: "/urc/", note: "16 clubs, 5 countries" },
+      { label: "Investec Champions Cup", href: "/champions-cup/", note: "Final: Lyon, 22 May 2027" },
       { label: "EPCR Challenge Cup" },
       { label: "Premiership" },
       { label: "Top 14" },

@@ -8,6 +8,7 @@ import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { clubsAt, competitionsAt } from "@/lib/venueTags";
 
 type Params = { slug: string };
 
@@ -60,6 +61,22 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
           <h1>{v.name}</h1>
           {v.knownAs && <p className="tagline">Also known as {v.knownAs}</p>}
           <p className="lead">{v.intro}</p>
+          {(() => {
+            const clubs = clubsAt(v.slug);
+            const comps = competitionsAt(v.slug);
+            return (
+              <div className="info-row">
+                {clubs.map((c) => (
+                  <span key={c.name} className="pill">Home of {c.name}</span>
+                ))}
+                {comps.map((t) => (
+                  <Link key={t.label} className="pill" href={t.href} style={{ textDecoration: "none" }}>
+                    {t.label}
+                  </Link>
+                ))}
+              </div>
+            );
+          })()}
         </div>
       </section>
 
