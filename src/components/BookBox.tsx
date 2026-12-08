@@ -2,7 +2,7 @@ import { hotelsLink, partnerLinks } from "@/lib/booking";
 
 type Props = { place: string; label: string; note?: string; toursHref?: string; hotelsHref?: string };
 
-export default function BookBox({ place, label, note = "Compare prices early: World Cup weeks book out fast.", toursHref = partnerLinks.toursKlook, hotelsHref }: Props) {
+export default function BookBox({ place, label, note = "Compare prices early: World Cup weeks book out fast.", toursHref, hotelsHref }: Props) {
   return (
     <div className="book-box">
       <h3>Plan your {label} trip</h3>
@@ -11,7 +11,7 @@ export default function BookBox({ place, label, note = "Compare prices early: Wo
         <a className="btn btn-gold" href={hotelsHref ?? hotelsLink(place)} target="_blank" rel="sponsored noopener">
           Hotels in {label}
         </a>
-        <a className="btn btn-ghost" href={toursHref} target="_blank" rel="sponsored noopener">
+        <a className="btn btn-ghost" href={toursHref ?? partnerLinks.toursKlook} target="_blank" rel="sponsored noopener">
           Tours &amp; activities
         </a>
         <a className="btn btn-ghost" href={partnerLinks.flightsKiwi} target="_blank" rel="sponsored noopener">

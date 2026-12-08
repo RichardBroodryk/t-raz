@@ -1507,7 +1507,9 @@ export const venues: Venue[] = [
         "why": "Harbour-side hotels and nightlife, a train ride away."
       }
     ],
-    "hotelSearch": "Kingsland, Auckland"
+    "hotelSearch": "Kingsland, Auckland",
+    "klook": "https://klook.tpx.lu/y8G1pq3X",
+    "tiqets": "https://tiqets.tpx.lu/W7l7TsGj",
   },
   {
     "slug": "fmg-stadium-waikato",
@@ -1535,7 +1537,10 @@ export const venues: Venue[] = [
         "why": "Walk to the stadium, with the city's bars nearby."
       }
     ],
-    "hotelSearch": "Hamilton, New Zealand"
+    "hotelSearch": "Hamilton, New Zealand",
+    "klook": "https://klook.tpx.lu/ZABbLPGh",
+    "tiqets": "https://tiqets.tpx.lu/W7l7TsGj",
+    "tiqetsLabel": "Auckland attractions",
   },
   {
     "slug": "one-nz-stadium",
@@ -1572,6 +1577,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Christchurch central city",
+    "klook": "https://klook.tpx.lu/vRmHC5AR",
+    "tiqets": "https://tiqets.tpx.lu/G3ZjmQG7",
     "knownAs": "Te Kaha"
   },
   {
@@ -1600,7 +1607,8 @@ export const venues: Venue[] = [
         "why": "Bars, restaurants and an easy walk to the stadium."
       }
     ],
-    "hotelSearch": "Dunedin, New Zealand"
+    "hotelSearch": "Dunedin, New Zealand",
+    "klook": "https://klook.tpx.lu/mWJVUQdE",
   },
   {
     "slug": "hnry-stadium",
@@ -1633,6 +1641,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Wellington CBD, New Zealand",
+    "klook": "https://klook.tpx.lu/tJlI59kl",
     "knownAs": "Sky Stadium"
   },
   {
@@ -1670,6 +1679,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Civic, Canberra",
+    "tiqets": "https://tiqets.tpx.lu/PI3DHTlc",
+    "klook": "https://klook.tpx.lu/BEWB7iDs",
     "note": "In 2027 the Brumbies play two home matches at Manuka Oval, south of the city centre."
   },
   {
@@ -1707,6 +1718,8 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "East Perth, Perth, Australia",
+    "klook": "https://klook.tpx.lu/to0ltkNw",
+    "tiqets": "https://tiqets.tpx.lu/1vvPMdez",
     "knownAs": "Perth Rectangular Stadium"
   },
   {
@@ -1740,6 +1753,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Suva, Fiji",
+    "klook": "https://klook.tpx.lu/yBdYVxRN",
     "knownAs": "National Stadium",
     "note": "2027 Drua home matches are split between Suva, Lautoka (Churchill Park) and Ba (Govind Park) — check each fixture."
   },

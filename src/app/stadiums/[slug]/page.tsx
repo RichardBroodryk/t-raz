@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { stadiums, getStadium, getCity } from "@/data/worldCup2027";
-import { mapsLink } from "@/lib/booking";
+import { mapsLink, partnerLinks } from "@/lib/booking";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
@@ -115,7 +115,7 @@ export default async function StadiumPage({ params }: { params: Promise<Params> 
 
       <section style={{ paddingTop: 0 }}>
         <div className="container">
-          <BookBox place={`${stadium.knownAs ?? stadium.name}, ${city.name}, Australia`} label={city.name} />
+          <BookBox place={`${stadium.knownAs ?? stadium.name}, ${city.name}, Australia`} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} />
           {!stadium.verified && <DraftNotice />}
           <p style={{ marginTop: 20 }}>
             <Link href={`/cities/${city.slug}/`}>← Full {city.name} guide: stay, eat, drink, explore</Link>
