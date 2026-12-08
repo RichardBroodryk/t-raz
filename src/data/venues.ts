@@ -997,7 +997,10 @@ export const venues: Venue[] = [
         "why": "Seaside resort a short bus ride away."
       }
     ],
-    "hotelSearch": "Bayonne, France"
+    "hotelSearch": "Bayonne, France",
+    "klook": "https://klook.tpx.lu/NjccwqiT",
+    "hotels": "https://klook.tpx.lu/P4jZEwt3",
+    "tiqets": "https://tiqets.tpx.lu/4TsBrKLu",
   },
   {
     "slug": "chaban-delmas",
@@ -1059,7 +1062,8 @@ export const venues: Venue[] = [
         "why": "Riverside old town, walking distance to the stadium."
       }
     ],
-    "hotelSearch": "Castres, France"
+    "hotelSearch": "Castres, France",
+    "hotels": "https://klook.tpx.lu/wqAtLxmA",
   },
   {
     "slug": "marcel-michelin",
@@ -1087,7 +1091,8 @@ export const venues: Venue[] = [
         "why": "On tram A, with the cathedral and old town nearby."
       }
     ],
-    "hotelSearch": "Clermont-Ferrand, France"
+    "hotelSearch": "Clermont-Ferrand, France",
+    "hotels": "https://klook.tpx.lu/Y2vUFV5U",
   },
   {
     "slug": "marcel-deflandre",
@@ -1118,7 +1123,9 @@ export const venues: Venue[] = [
         "why": "Handy for trains and buses."
       }
     ],
-    "hotelSearch": "La Rochelle Vieux Port, France"
+    "hotelSearch": "La Rochelle Vieux Port, France",
+    "hotels": "https://klook.tpx.lu/AzreVcbv",
+    "tiqets": "https://tiqets.tpx.lu/ZtFNqzUZ",
   },
   {
     "slug": "gerland",
@@ -1183,7 +1190,9 @@ export const venues: Venue[] = [
         "why": "Modern district with hotels and restaurants."
       }
     ],
-    "hotelSearch": "Montpellier centre, France"
+    "hotelSearch": "Montpellier centre, France",
+    "klook": "https://klook.tpx.lu/4S4i3Bjw",
+    "tiqets": "https://tiqets.tpx.lu/lJyPtkVc",
   },
   {
     "slug": "stade-du-hameau",
@@ -1211,7 +1220,8 @@ export const venues: Venue[] = [
         "why": "Mountain views, the château and the best bars."
       }
     ],
-    "hotelSearch": "Pau, France"
+    "hotelSearch": "Pau, France",
+    "klook": "https://klook.tpx.lu/OPAfIstS",
   },
   {
     "slug": "aime-giral",
@@ -1238,7 +1248,9 @@ export const venues: Venue[] = [
         "why": "Castillet, Catalan tapas bars and squares."
       }
     ],
-    "hotelSearch": "Perpignan, France"
+    "hotelSearch": "Perpignan, France",
+    "hotels": "https://klook.tpx.lu/pRiHtfqh",
+    "tiqets": "https://tiqets.tpx.lu/se5wzeVo",
   },
   {
     "slug": "plenitude-arena",
@@ -1337,7 +1349,8 @@ export const venues: Venue[] = [
         "why": "Beaches and seafood restaurants."
       }
     ],
-    "hotelSearch": "Toulon, France"
+    "hotelSearch": "Toulon, France",
+    "hotels": "https://klook.tpx.lu/x1XqiqSj",
   },
   {
     "slug": "ernest-wallon",
@@ -1369,6 +1382,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Toulouse Capitole, France",
+    "tiqets": "https://tiqets.tpx.lu/BiqEjxRw",
     "klook": "https://klook.tpx.lu/sKCTJPTQ",
     "note": "Toulouse also play some big matches at the Stadium de Toulouse, in the city centre."
   },
@@ -1401,7 +1415,8 @@ export const venues: Venue[] = [
         "why": "Next to the stadium."
       }
     ],
-    "hotelSearch": "Vannes, France"
+    "hotelSearch": "Vannes, France",
+    "hotels": "https://klook.tpx.lu/Ra2JMRgy",
   },
   {
     "slug": "stade-atlantique",
