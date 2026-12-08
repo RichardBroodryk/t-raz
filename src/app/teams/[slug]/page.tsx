@@ -122,7 +122,7 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
                     </span>
                   </div>
                   <div className="btn-row" style={{ marginTop: 14 }}>
-                    <a className="btn btn-navy" href={hotelsLink(`${city.name}, Australia`)} target="_blank" rel="sponsored noopener">
+                    <a className="btn btn-navy" href={partnerLinks.toursKlookCity[city.slug] ?? hotelsLink(`${city.name}, Australia`)} target="_blank" rel="sponsored noopener">
                       Hotels in {city.name}
                     </a>
                     <Link className="btn btn-outline" href={`/cities/${city.slug}/`}>
