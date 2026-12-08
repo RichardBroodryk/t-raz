@@ -1679,6 +1679,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Civic, Canberra",
+    "tiqets": "https://tiqets.tpx.lu/PI3DHTlc",
     "klook": "https://klook.tpx.lu/BEWB7iDs",
     "note": "In 2027 the Brumbies play two home matches at Manuka Oval, south of the city centre."
   },
