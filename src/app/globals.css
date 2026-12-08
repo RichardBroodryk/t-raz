@@ -339,3 +339,7 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
   .fixture-list li { grid-template-columns: 1fr auto; }
   .fx-date { grid-column: 1 / -1; }
 }
+
+.more-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 14px; font-size: 0.9rem; }
+.more-links span { opacity: 0.75; }
+.more-links a { color: var(--gold-soft); font-weight: 600; }
