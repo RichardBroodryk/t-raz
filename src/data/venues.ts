@@ -25,6 +25,7 @@ export type Venue = {
   hotelSearch: string;
   klook?: string; // city-specific affiliate links (Travelpayouts)
   tiqets?: string;
+  hotels?: string; // paid hotel search link (e.g. Klook Hotels); else Booking.com search
   note?: string;
 };
 
@@ -543,6 +544,7 @@ export const venues: Venue[] = [
       { area: "Brooklyn / Menlyn", why: "Restaurants, malls and hotels a short drive away." },
     ],
     hotelSearch: "Hatfield, Pretoria",
+    klook: "https://klook.tpx.lu/a1a0rTIG",
   },
   {
     slug: "ellis-park",
@@ -569,6 +571,8 @@ export const venues: Venue[] = [
       { area: "Melville / Parkhurst", why: "Restaurant and bar streets a short drive from the stadium." },
     ],
     hotelSearch: "Rosebank, Johannesburg",
+    klook: "https://klook.tpx.lu/qtIBEhPi",
+    tiqets: "https://tiqets.tpx.lu/RDGeTQhR",
   },
   {
     slug: "kings-park",
@@ -595,6 +599,7 @@ export const venues: Venue[] = [
       { area: "Morningside / Florida Road", why: "Durban's restaurant strip, near the stadium." },
     ],
     hotelSearch: "Durban beachfront",
+    klook: "https://klook.tpx.lu/IvGVH1mr",
   },
   {
     slug: "dhl-stadium",
@@ -622,6 +627,8 @@ export const venues: Venue[] = [
       { area: "City Bowl", why: "On the Fan Walk and shuttle routes." },
     ],
     hotelSearch: "Green Point, Cape Town",
+    klook: "https://klook.tpx.lu/d8SByaBW",
+    tiqets: "https://tiqets.tpx.lu/UmWnu58L",
     note: "Cape Town also hosts the HSBC SVNS Sevens at this stadium every December — see the T-RAZ Sevens guide.",
   },
   {
@@ -1756,6 +1763,7 @@ export const venues: Venue[] = [
       }
     ],
     "hotelSearch": "Bloemfontein, South Africa",
+    "hotels": "https://klook.tpx.lu/oMPxOZms",
     "knownAs": "Free State Stadium"
   },
   {

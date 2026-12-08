@@ -105,6 +105,8 @@ export const sevensStops: SevensStop[] = [
       { area: "City Bowl", why: "On the Fan Walk and shuttle routes, with plenty of bars for after the matches." },
     ],
     hotelSearch: "Green Point, Cape Town",
+    klook: "https://klook.tpx.lu/d8SByaBW",
+    tiqets: "https://tiqets.tpx.lu/UmWnu58L",
   },
   {
     slug: "singapore",
