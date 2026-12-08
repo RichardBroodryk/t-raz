@@ -1,5 +1,5 @@
 import { menFixtures, womenFixtures } from "@/data/sixNations2027";
-import { urc, championsCup, premiership, top14 } from "@/data/domestic2026_27";
+import { urc, championsCup, premiership, top14, superRugby } from "@/data/domestic2026_27";
 
 // Which competitions use a stadium — shown on the venue page and Venues A–Z.
 export function competitionsAt(slug: string) {
@@ -9,6 +9,7 @@ export function competitionsAt(slug: string) {
   if (urc.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "URC", href: "/urc/" });
   if (premiership.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "Premiership", href: "/premiership/" });
   if (premiership.finalVenueSlug === slug) tags.push({ label: "Premiership final 2027", href: "/premiership/" });
+  if (superRugby.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "Super Rugby Pacific", href: "/super-rugby/" });
   if (top14.clubs.some((c) => c.venueSlug === slug)) tags.push({ label: "Top 14", href: "/top-14/" });
   if (top14.semiVenueSlug === slug) tags.push({ label: "Top 14 semi-finals 2027", href: "/top-14/" });
   if (top14.finalVenueSlug === slug) tags.push({ label: "Top 14 final 2027", href: "/top-14/" });
@@ -18,6 +19,6 @@ export function competitionsAt(slug: string) {
 }
 
 export function clubsAt(slug: string) {
-  const all = [...urc.clubs, ...premiership.clubs, ...top14.clubs, ...Object.values(championsCup.clubs).flat()];
+  const all = [...urc.clubs, ...premiership.clubs, ...top14.clubs, ...superRugby.clubs, ...Object.values(championsCup.clubs).flat()];
   return Array.from(new Map(all.filter((c) => c.venueSlug === slug).map((c) => [c.name, c])).values());
 }

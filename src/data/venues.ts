@@ -1394,6 +1394,272 @@ export const venues: Venue[] = [
     "tiqets": "https://tiqets.tpx.lu/94ixlrZQ",
     "knownAs": "Matmut Atlantique"
   },
+  {
+    "slug": "eden-park",
+    "name": "Eden Park",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "timeZone": "Pacific/Auckland",
+    "intro": "New Zealand's national stadium and the Blues' home, in the inner-west suburb of Kingsland.",
+    "gettingThere": [
+      "Western Line train from Waitematā (Britomart) to Kingsland — about 20 minutes — then a 10-minute walk.",
+      "For selected events Auckland Transport runs event buses from the city centre — check the AT events page.",
+      "Trains run every 10–20 minutes; extra services run after big matches."
+    ],
+    "sources": [
+      {
+        "label": "Auckland Transport — getting to Eden Park",
+        "url": "https://at.govt.nz/bus-train-ferry/events/eden-park/"
+      }
+    ],
+    "airport": "Auckland Airport (AKL), about 30–40 minutes by road; the AirportLink bus connects with trains.",
+    "stayAreas": [
+      {
+        "area": "Kingsland / Mount Eden",
+        "why": "Walk to the ground, with cafés and bars on Dominion Road and Kingsland's main street."
+      },
+      {
+        "area": "City centre / Viaduct",
+        "why": "Harbour-side hotels and nightlife, a train ride away."
+      }
+    ],
+    "hotelSearch": "Kingsland, Auckland"
+  },
+  {
+    "slug": "fmg-stadium-waikato",
+    "name": "FMG Stadium Waikato",
+    "city": "Hamilton",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "timeZone": "Pacific/Auckland",
+    "intro": "The Chiefs' home, on the edge of Hamilton's city centre.",
+    "gettingThere": [
+      "An easy 15–20 minute walk from the city centre.",
+      "A free rugby shuttle bus has run to the stadium on match days — wave it down at official stops along the route.",
+      "Regular buses towards Frankton or Waikato Hospital stop on Ulster Street, about 5 minutes' walk away."
+    ],
+    "sources": [
+      {
+        "label": "FMG Stadium Waikato — getting here",
+        "url": "https://fmgstadiumwaikato.co.nz/home/getting-here"
+      }
+    ],
+    "airport": "Hamilton Airport (HLZ) is small; most visitors fly into Auckland (AKL), about 1h30 by road.",
+    "stayAreas": [
+      {
+        "area": "Hamilton city centre / Hood Street",
+        "why": "Walk to the stadium, with the city's bars nearby."
+      }
+    ],
+    "hotelSearch": "Hamilton, New Zealand"
+  },
+  {
+    "slug": "one-nz-stadium",
+    "name": "One New Zealand Stadium",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "timeZone": "Pacific/Auckland",
+    "intro": "The Crusaders' new roofed home in central Christchurch, opened in April 2026 — host of Super Round 2027.",
+    "gettingThere": [
+      "About 400–500 m from the central Bus Interchange and an 8-minute walk from The Terrace.",
+      "Metro's pre-booked Event Direct shuttles run from pick-up points around the city to Latimer Square and Ara, a short walk away.",
+      "There is no on-site parking and nearby roads close on event days."
+    ],
+    "sources": [
+      {
+        "label": "Metro — getting to One New Zealand Stadium",
+        "url": "https://www.metroinfo.co.nz/news/unpacking-your-options-to-get-to-one-new-zealand-stadium-at-te-kaha/"
+      },
+      {
+        "label": "Crusaders — stadium FAQs",
+        "url": "https://crusaders.co.nz/latest/news/one-nz-stadium-faqs/"
+      }
+    ],
+    "airport": "Christchurch Airport (CHC), about 20–25 minutes by road.",
+    "stayAreas": [
+      {
+        "area": "Central city / The Terrace",
+        "why": "Walk to the stadium, with riverside bars on The Terrace."
+      },
+      {
+        "area": "Riccarton",
+        "why": "Hotels and restaurants a short bus ride west."
+      }
+    ],
+    "hotelSearch": "Christchurch central city",
+    "knownAs": "Te Kaha"
+  },
+  {
+    "slug": "forsyth-barr",
+    "name": "Forsyth Barr Stadium",
+    "city": "Dunedin",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "timeZone": "Pacific/Auckland",
+    "intro": "The Highlanders' roofed stadium, a walk from the Octagon in the student city.",
+    "gettingThere": [
+      "An easy 20-minute walk from the Octagon.",
+      "Timetabled Orbus services run from the city centre to the Albany Street / Fourth Street area.",
+      "Parking nearby is limited; free parking is available in the harbour area, with a walkway from Wickliffe Street."
+    ],
+    "sources": [
+      {
+        "label": "Forsyth Barr Stadium — getting here",
+        "url": "https://forsythbarrstadium.co.nz/your-visit/getting-here"
+      }
+    ],
+    "airport": "Dunedin Airport (DUD), about 30 minutes south of the city.",
+    "stayAreas": [
+      {
+        "area": "The Octagon / city centre",
+        "why": "Bars, restaurants and an easy walk to the stadium."
+      }
+    ],
+    "hotelSearch": "Dunedin, New Zealand"
+  },
+  {
+    "slug": "hnry-stadium",
+    "name": "Hnry Stadium",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "flag": "🇳🇿",
+    "timeZone": "Pacific/Auckland",
+    "intro": "The Hurricanes' home on Waterloo Quay — 'the Cake Tin' — right next to Wellington's railway station.",
+    "gettingThere": [
+      "From Wellington Railway Station, walk the 650 m Fran Wilde Walkway — about 5–10 minutes.",
+      "The bus terminal is next to the walkway entrance; all regional train services arrive at Wellington station.",
+      "From the Interislander ferry, take the shuttle to the railway station and walk."
+    ],
+    "sources": [
+      {
+        "label": "Hnry Stadium — getting here",
+        "url": "https://www.hnrystadium.co.nz/plan-your-visit/getting-here"
+      }
+    ],
+    "airport": "Wellington Airport (WLG), about 20 minutes by road.",
+    "stayAreas": [
+      {
+        "area": "Lambton Quay / CBD",
+        "why": "Walk to the stadium along the quay."
+      },
+      {
+        "area": "Courtenay Place / Cuba Street",
+        "why": "Wellington's bar and restaurant heart."
+      }
+    ],
+    "hotelSearch": "Wellington CBD, New Zealand",
+    "knownAs": "Sky Stadium"
+  },
+  {
+    "slug": "gio-stadium",
+    "name": "GIO Stadium Canberra",
+    "city": "Canberra",
+    "country": "Australia",
+    "flag": "🇦🇺",
+    "timeZone": "Australia/Sydney",
+    "intro": "The Brumbies' home in Bruce, north-west of the city centre.",
+    "gettingThere": [
+      "Free chartered game-day buses (CDC Canberra) run from Gungahlin, Belconnen, Tuggeranong, Woden, Civic and Queanbeyan, dropping off at the East Gate.",
+      "If you miss the shuttles, the R9 is the closest regular bus route.",
+      "Allow extra time for the trip home after big matches."
+    ],
+    "sources": [
+      {
+        "label": "GIO Stadium Canberra — public transport",
+        "url": "https://giostadiumcanberra.com.au/public-transport/"
+      },
+      {
+        "label": "Transport Canberra — Brumbies home games",
+        "url": "https://www.transport.act.gov.au/news/events/event-items/brumbies-and-raiders-home-games-at-gio-stadium"
+      }
+    ],
+    "airport": "Canberra Airport (CBR), about 20 minutes by road; Sydney is about 3 hours by road.",
+    "stayAreas": [
+      {
+        "area": "Civic (city centre)",
+        "why": "Hotels, bars and the game-day buses."
+      },
+      {
+        "area": "Braddon",
+        "why": "Canberra's café and bar strip, next to Civic."
+      }
+    ],
+    "hotelSearch": "Civic, Canberra",
+    "note": "In 2027 the Brumbies play two home matches at Manuka Oval, south of the city centre."
+  },
+  {
+    "slug": "hbf-park",
+    "name": "HBF Park",
+    "city": "Perth",
+    "country": "Australia",
+    "flag": "🇦🇺",
+    "timeZone": "Australia/Perth",
+    "intro": "The Western Force's home on the edge of Perth's CBD — also the Perth Sevens venue.",
+    "gettingThere": [
+      "Train to Claisebrook station — a short walk. Armadale, Midland, Airport and Ellenbrook line trains stop there; East Perth station is also walkable.",
+      "Event tickets usually include free Transperth travel — keep your ticket on you.",
+      "Parking nearby is very limited. Address: 310 Pier Street, Perth."
+    ],
+    "sources": [
+      {
+        "label": "HBF Park — getting here",
+        "url": "https://www.hbfpark.com.au/visit/getting-here"
+      },
+      {
+        "label": "Transperth — event journey planner",
+        "url": "https://www.transperth.wa.gov.au/Journey-Planner/Events"
+      }
+    ],
+    "airport": "Perth Airport (PER). The Airport line runs to the city and stops at Claisebrook.",
+    "stayAreas": [
+      {
+        "area": "Perth CBD",
+        "why": "One train stop or a 20-minute walk to the stadium."
+      },
+      {
+        "area": "Northbridge",
+        "why": "Bars and food, walking distance to the ground."
+      }
+    ],
+    "hotelSearch": "East Perth, Perth, Australia",
+    "knownAs": "Perth Rectangular Stadium"
+  },
+  {
+    "slug": "hfc-bank-stadium",
+    "name": "HFC Bank Stadium",
+    "city": "Suva",
+    "country": "Fiji",
+    "flag": "🇫🇯",
+    "timeZone": "Pacific/Fiji",
+    "intro": "Fiji's national stadium in Suva — one of three Fijian Drua home venues, with Churchill Park (Lautoka) and Govind Park (Ba).",
+    "gettingThere": [
+      "The stadium is in Laucala Bay, east of Suva's centre — taxis are plentiful and cheap.",
+      "Lautoka and Ba matches are on the west of Viti Levu, close to Nadi International Airport.",
+      "Check the Drua's announcements for match-day transport and gate times."
+    ],
+    "sources": [
+      {
+        "label": "Fijian Drua",
+        "url": "https://drua.rugby"
+      }
+    ],
+    "airport": "Nadi International (NAN) is Fiji's main airport (best for Lautoka and Ba); Nausori (SUV) serves Suva.",
+    "stayAreas": [
+      {
+        "area": "Suva city / waterfront",
+        "why": "Hotels near the stadium and the market."
+      },
+      {
+        "area": "Nadi / Denarau",
+        "why": "Resort hotels close to Lautoka and Ba matches."
+      }
+    ],
+    "hotelSearch": "Suva, Fiji",
+    "knownAs": "National Stadium",
+    "note": "2027 Drua home matches are split between Suva, Lautoka (Churchill Park) and Ba (Govind Park) — check each fixture."
+  },
 ];
 
 export function getVenue(slug: string) {
