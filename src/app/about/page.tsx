@@ -42,7 +42,8 @@ export default function AboutPage() {
             Some booking links (for example hotels, tours and flights) are
             affiliate links. If you book through them, T-RAZ may earn a small
             commission at no extra cost to you. This never changes what we
-            recommend.
+            recommend. The affiliate networks we work with or have applied to
+            include Travelpayouts, GetYourGuide, Impact and Awin.
           </p>
 
           <h2>Privacy</h2>
