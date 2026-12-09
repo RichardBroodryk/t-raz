@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { urc } from "@/data/domestic2026_27";
 import ClubList from "@/components/ClubList";
 import RazBanner from "@/components/RazBanner";
-import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -23,18 +22,7 @@ const countries = ["Ireland", "Scotland", "Wales", "Italy", "South Africa"];
 export default function UrcPage() {
   return (
     <>
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "SportsEvent",
-          name: `${urc.name} ${urc.season}`,
-          startDate: "2026-09-25",
-          endDate: "2027-06-19",
-          sport: "Rugby union",
-          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-          url: `${site.url}/urc/`,
-        }}
-      />
+      {/* No season-wide event data: Google expects one match at one place. */}
 
       <section className="hero compact centered">
         <div className="container">

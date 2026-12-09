@@ -32,6 +32,10 @@ export default function SixNations2027() {
     <>
       {all.map((f) => {
         const v = f.venueSlug ? getVenue(f.venueSlug) : undefined;
+        // Google needs a location: skip matches whose venue is not announced yet,
+        // and give Parma matches the city until Italy names the stadium.
+        const parma = !v && f.venueNote?.startsWith("Parma");
+        if (!v && !parma) return null;
         const w = "women" in f ? " Women" : "";
         return (
           <JsonLd
@@ -44,15 +48,17 @@ export default function SixNations2027() {
               eventStatus: "https://schema.org/EventScheduled",
               eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
               sport: "Rugby union",
-              ...(v
+              location: v
                 ? {
-                    location: {
-                      "@type": "StadiumOrArena",
-                      name: v.name,
-                      address: { "@type": "PostalAddress", addressLocality: v.city, addressCountry: v.country },
-                    },
+                    "@type": "StadiumOrArena",
+                    name: v.name,
+                    address: { "@type": "PostalAddress", addressLocality: v.city, addressCountry: v.country },
                   }
-                : {}),
+                : {
+                    "@type": "Place",
+                    name: "Parma",
+                    address: { "@type": "PostalAddress", addressLocality: "Parma", addressCountry: "Italy" },
+                  },
               competitor: [
                 { "@type": "SportsTeam", name: `${f.home}${w}` },
                 { "@type": "SportsTeam", name: `${f.away}${w}` },
