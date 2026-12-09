@@ -36,6 +36,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        {/* Impact (Skyscanner affiliate) site verification */}
+        {/* eslint-disable-next-line @next/next/no-head-element */}
+        <meta name="impact-site-verification" {...{ value: "ca48cc51-7eec-4b8a-9cb1-793d1d6e5d4f" }} />
+      </head>
       <body>
         <JsonLd
           data={{
