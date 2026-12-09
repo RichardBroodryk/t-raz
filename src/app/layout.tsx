@@ -79,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <p>{site.tagline}</p>
               <p>
                 A sister site of <a href={site.razUrl}>Rugby Anthem Zone</a>.
+                Cricket fans: <a href={site.tcazUrl}>T-CAZ, Travel Cricket Adventure Zone</a>.
               </p>
             </div>
             <div>
