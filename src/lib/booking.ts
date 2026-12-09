@@ -11,7 +11,7 @@
 
 export const affiliateIds = {
   bookingAid: "", // Booking.com Affiliate Partner Programme "aid"
-  getYourGuidePartnerId: "", // GetYourGuide partner_id
+  getYourGuidePartnerId: "4TZE0AU", // GetYourGuide partner_id (shared by T-CAZ and T-RAZ)
   skyscannerAssociateId: "", // Skyscanner (via Impact) — add when approved
 };
 
