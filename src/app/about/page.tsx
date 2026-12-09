@@ -58,6 +58,15 @@ export default function AboutPage() {
             booking partner, that partner&apos;s own privacy policy applies.
           </p>
 
+          <h2>Contact</h2>
+          <p>
+            Questions, corrections or partnership enquiries:{" "}
+            <a href="mailto:rugbyanthemzone@outlook.com">rugbyanthemzone@outlook.com</a>.
+            This address is shared by T-RAZ and its sister site{" "}
+            <a href={site.tcazUrl}>T-CAZ</a>.
+          </p>
+          <p>Site builder: RF Broodryk.</p>
+
           <h2>Accuracy</h2>
           <p>
             We check details carefully, but transport, opening times and venue
