@@ -3,6 +3,7 @@ import Link from "next/link";
 import { pools, teamRoutes, teamSlug, poolSource } from "@/data/teams2027";
 import { officialSchedulePdf } from "@/data/fixtures2027";
 import RazBanner from "@/components/RazBanner";
+import { TeamName } from "@/components/TeamBadge";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/world-cup-2027/teams/" },
@@ -36,9 +37,9 @@ export default function TeamsPage() {
                 {teams.map((t) => (
                   <li key={t}>
                     {withRoute.has(t) ? (
-                      <Link href={`/teams/${teamSlug(t)}/`}>{t} →</Link>
+                      <Link href={`/teams/${teamSlug(t)}/`}><TeamName name={t} /> →</Link>
                     ) : (
-                      <span>{t}</span>
+                      <TeamName name={t} />
                     )}
                   </li>
                 ))}

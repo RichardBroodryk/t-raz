@@ -78,7 +78,13 @@ export default function MainNav() {
                     item.href ? (
                       <li key={item.label}>
                         <Link href={item.href}>
-                          <strong>{item.label}</strong>
+                          <strong>
+                            {item.flags?.map((f) => (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img key={f} className="menu-flag" src={`/flags/4x3/${f}.svg`} alt="" width={20} height={15} />
+                            ))}
+                            {item.label}
+                          </strong>
                           {item.note && <span>{item.note}</span>}
                         </Link>
                       </li>

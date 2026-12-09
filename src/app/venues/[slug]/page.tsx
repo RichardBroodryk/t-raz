@@ -10,6 +10,7 @@ import RazBanner from "@/components/RazBanner";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { clubsAt, competitionsAt } from "@/lib/venueTags";
+import { Matchup } from "@/components/TeamBadge";
 
 type Params = { slug: string };
 
@@ -94,9 +95,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
                   <div className="fx-date">{matchDay(m.kickOff, v.timeZone)}</div>
                   <div className="fx-teams">
                     <strong>
-                      {m.home}
-                      {m.w} v {m.away}
-                      {m.w}
+                      <Matchup home={m.home} away={m.away} women={!!m.w} />
                     </strong>
                     <span>
                       {m.round > 0 ? (

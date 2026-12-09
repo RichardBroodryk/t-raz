@@ -1,3 +1,10 @@
+/* Flag emoji everywhere (Windows has none): Twemoji flags subset, CC BY 4.0 */
+@font-face {
+  font-family: "Twemoji Country Flags";
+  src: url("/fonts/TwemojiCountryFlags.woff2") format("woff2");
+  unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E007F;
+  font-display: swap;
+}
 :root {
   --navy-900: #030f40;
   --navy-800: #0a1d5e;
@@ -20,7 +27,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Twemoji Country Flags", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
   background: var(--paper);
   line-height: 1.55;
@@ -332,7 +339,8 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .fixture-list li { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; align-items: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
 .fx-date { font-weight: 700; font-size: 0.9rem; color: var(--navy-700); }
 .fx-teams strong { display: block; }
-.fx-teams span { font-size: 0.88rem; color: var(--muted); }
+.fx-teams > span { font-size: 0.88rem; color: var(--muted); }
+.fx-teams strong { margin-bottom: 4px; }
 .fx-time { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
 .fx-time span:last-child { color: var(--muted); font-weight: 500; }
 @media (max-width: 640px) {
@@ -343,3 +351,25 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .more-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 14px; font-size: 0.9rem; }
 .more-links span { opacity: 0.75; }
 .more-links a { color: var(--gold-soft); font-weight: 600; }
+
+/* Team and club badges (T-RAZ's own designs, not official emblems) */
+.team-badge {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  border-radius: 50%; font-weight: 800; letter-spacing: 0.02em; line-height: 1; color: #fff;
+  box-shadow: 0 0 0 2px #fff, 0 1px 4px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.85), 0 1px 1px rgba(0, 0, 0, 0.6);
+}
+.team-badge.flag { padding: 0; overflow: hidden; background: #fff; }
+.team-badge.flag img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.team-name { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; }
+.team-nick { font-style: normal; font-weight: 600; color: var(--navy-700); }
+.hero .team-nick, .hero-team .team-nick { color: var(--gold); }
+.matchup { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.matchup .vs { font-weight: 600; color: var(--muted); }
+.hero-team { display: flex; align-items: center; gap: 18px; }
+.hero-team .team-badge { box-shadow: 0 0 0 3px rgba(255,255,255,0.9), 0 4px 14px rgba(0,0,0,0.35); }
+.team-list .team-name { gap: 10px; }
+.club-head { display: flex; align-items: center; gap: 10px; }
+.club-head h3 { margin: 0; }
+.meta-flag { display: inline-block; width: 18px; height: 13px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; box-shadow: 0 0 0 1px rgba(0,0,0,0.12); }
+.menu-flag { display: inline-block; width: 20px; height: 15px; border-radius: 2px; margin-right: 6px; vertical-align: -2px; box-shadow: 0 0 0 1px rgba(0,0,0,0.12); }

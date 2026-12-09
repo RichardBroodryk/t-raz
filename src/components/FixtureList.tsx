@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Fixture } from "@/data/sixNations2027";
 import { homeTimeZone, localTime, matchDay, saTime } from "@/data/sixNations2027";
 import { getVenue } from "@/data/venues";
+import { Matchup } from "@/components/TeamBadge";
 
 // Fixtures grouped by round: local kick-off and South African time.
 export default function FixtureList({ fixtures, women = false }: { fixtures: Fixture[]; women?: boolean }) {
@@ -22,9 +23,7 @@ export default function FixtureList({ fixtures, women = false }: { fixtures: Fix
                     <div className="fx-date">{matchDay(f.kickOff, tz)}</div>
                     <div className="fx-teams">
                       <strong>
-                        {f.home}
-                        {women ? " Women" : ""} v {f.away}
-                        {women ? " Women" : ""}
+                        <Matchup home={f.home} away={f.away} women={women} />
                       </strong>
                       <span>
                         {venue ? (

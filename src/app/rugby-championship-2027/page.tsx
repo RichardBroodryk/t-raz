@@ -8,6 +8,7 @@ import { localTime, saTime } from "@/data/sixNations2027";
 import RazBanner from "@/components/RazBanner";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { Matchup } from "@/components/TeamBadge";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/rugby-championship-2027/" },
@@ -32,7 +33,7 @@ function Row({ t }: { t: Test }) {
       <div className="fx-date">{day}</div>
       <div className="fx-teams">
         <strong>
-          {t.home} v {t.away}
+          <Matchup home={t.home} away={t.away} />
         </strong>
         <span>
           <Link href={p.href}>

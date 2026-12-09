@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { Club } from "@/data/domestic2026_27";
 import { getVenue } from "@/data/venues";
 import { getStadium, getCity } from "@/data/worldCup2027";
+import { ClubBadge } from "@/components/ClubBadge";
+import { clubCountryFlag } from "@/data/clubStyles";
 
 // Clubs with their home ground and a link to the stadium guide.
 export default function ClubList({ clubs }: { clubs: Club[] }) {
@@ -17,8 +19,17 @@ export default function ClubList({ clubs }: { clubs: Club[] }) {
             : undefined;
         const inner = (
           <>
-            <div className="meta">{c.country}</div>
-            <h3>{c.name}</h3>
+            <div className="meta">
+              {clubCountryFlag(c.country) && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img className="meta-flag" src={`/flags/4x3/${clubCountryFlag(c.country)}.svg`} alt="" width={18} height={13} />
+              )}
+              {c.country}
+            </div>
+            <div className="club-head">
+              <ClubBadge name={c.name} />
+              <h3>{c.name}</h3>
+            </div>
             <p>
               {v ? `${v.name}, ${v.city}` : c.ground ?? "Stadium guide coming soon"}
               {c.note ? ` · ${c.note}` : ""}

@@ -10,6 +10,7 @@ import TicketsBox from "@/components/TicketsBox";
 import TravelEssentials from "@/components/TravelEssentials";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { TeamBadge, TeamName } from "@/components/TeamBadge";
 
 type Params = { slug: string };
 
@@ -84,7 +85,10 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
             <Link href="/world-cup-2027/teams/">Follow your team</Link> › {team.name}
           </div>
           <span className="eyebrow">Pool {team.pool}</span>
-          <h1>Follow {team.title}</h1>
+          <div className="hero-team">
+            <TeamBadge name={team.name} size={64} />
+            <h1>Follow {team.title}</h1>
+          </div>
           <p className="lead">
             {team.name}&apos;s three pool matches take fans to{" "}
             {cityNames.length === 1
@@ -106,8 +110,11 @@ export default async function TeamPage({ params }: { params: Promise<Params> }) 
                 <li key={m.startIso} className="card">
                   <div className="meta">Pool {m.pool}</div>
                   <h3>
-                    {team.name} v{" "}
-                    <Link href={`/teams/${teamSlug(m.opponent)}/`}>{m.opponent}</Link>
+                    <span className="matchup">
+                      <TeamName name={team.name} nickname={false} />
+                      <span className="vs">v</span>
+                      <Link href={`/teams/${teamSlug(m.opponent)}/`}><TeamName name={m.opponent} /></Link>
+                    </span>
                   </h3>
                   <p>
                     <strong>{m.day}</strong>

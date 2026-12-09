@@ -58,6 +58,18 @@ export default function AboutPage() {
             booking partner, that partner&apos;s own privacy policy applies.
           </p>
 
+          <h2>Credits</h2>
+          <p>
+            Photos: Wikimedia Commons contributors, credited on each page.
+            Flags: <a href="https://github.com/lipis/flag-icons" target="_blank" rel="noopener">flag-icons</a>{" "}
+            (MIT licence) and{" "}
+            <a href="https://github.com/jdecked/twemoji" target="_blank" rel="noopener">Twemoji</a> flag
+            emoji (CC BY 4.0, via the country-flag-emoji-polyfill font). Team
+            nicknames are used descriptively. T-RAZ does not use official
+            union or club emblems: the club badges are T-RAZ&apos;s own simple
+            designs in each club&apos;s colours.
+          </p>
+
           <h2>Contact</h2>
           <p>
             Questions, corrections or partnership enquiries:{" "}
