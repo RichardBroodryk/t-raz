@@ -373,3 +373,11 @@ a.card:hover { transform: translateY(-2px); border-color: var(--gold); }
 .club-head h3 { margin: 0; }
 .meta-flag { display: inline-block; width: 18px; height: 13px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; box-shadow: 0 0 0 1px rgba(0,0,0,0.12); }
 .menu-flag { display: inline-block; width: 20px; height: 15px; border-radius: 2px; margin-right: 6px; vertical-align: -2px; box-shadow: 0 0 0 1px rgba(0,0,0,0.12); }
+
+/* Small place photos on city-page cards */
+.list li.place-item { display: flex; gap: 14px; align-items: flex-start; }
+.place-thumb { flex: none; width: 120px; height: 80px; object-fit: cover; border-radius: 8px; background: var(--line); }
+@media (max-width: 480px) { .place-thumb { width: 88px; height: 64px; } }
+.place-credits { margin-top: 18px; font-size: 0.85rem; color: var(--muted); }
+.place-credits summary { cursor: pointer; font-weight: 600; }
+.place-credits ul { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; }

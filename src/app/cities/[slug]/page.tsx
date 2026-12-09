@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { cities, getCity, stadiumsInCity } from "@/data/worldCup2027";
 import { mapsLink, partnerLinks } from "@/lib/booking";
 import BookBox from "@/components/BookBox";
+import PlaceItem, { PlaceCredits } from "@/components/PlaceItem";
+import { placePhoto } from "@/data/placePhotos";
 import RazBanner from "@/components/RazBanner";
 import DraftNotice from "@/components/DraftNotice";
 import PreMatchList from "@/components/PreMatchList";
@@ -113,14 +115,14 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
             <h2 className="section-title">Eat &amp; drink</h2>
             <ul className="list">
               {city.eatDrinkAreas.map((a) => (
-                <li key={a.area}>
+                <PlaceItem key={a.area} photo={placePhoto(city.slug, a.area)} alt={`${a.area}, ${city.name}`}>
                   <strong>
                     <a href={mapsLink(`${a.area}, ${place}`)} target="_blank" rel="noopener">
                       {a.area}
                     </a>
                   </strong>
                   <span>{a.why}</span>
-                </li>
+                </PlaceItem>
               ))}
             </ul>
           </div>
@@ -140,10 +142,10 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
             )}
             <ul className="list">
               {city.sights.map((s) => (
-                <li key={s.name}>
+                <PlaceItem key={s.name} photo={placePhoto(city.slug, s.name)} alt={s.name}>
                   <strong>{s.name}</strong>
                   <span>{s.why}</span>
-                </li>
+                </PlaceItem>
               ))}
             </ul>
           </div>
@@ -151,10 +153,10 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
             <h2 className="section-title">Day trips</h2>
             <ul className="list">
               {city.dayTrips.map((d) => (
-                <li key={d.name}>
+                <PlaceItem key={d.name} photo={placePhoto(city.slug, d.name)} alt={d.name}>
                   <strong>{d.name}</strong>
                   <span>{d.why}</span>
-                </li>
+                </PlaceItem>
               ))}
               <li>
                 <strong>Arriving</strong>
@@ -173,6 +175,9 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
         <div className="container">
           <BookBox place={place} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} hotelsHref={partnerLinks.toursKlookCity[city.slug]} />
           {!city.verified && <DraftNotice />}
+          <PlaceCredits
+            items={[...city.sights.map((x) => x.name), ...city.dayTrips.map((x) => x.name), ...city.eatDrinkAreas.map((x) => x.area)].map((name) => ({ name, photo: placePhoto(city.slug, name) }))}
+          />
         </div>
       </section>
 
