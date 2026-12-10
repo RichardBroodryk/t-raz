@@ -3,6 +3,7 @@ import type { Photo } from "@/data/worldCup2027";
 // Hero photos for venue and sevens pages, keyed by slug.
 // Wikimedia Commons photos, resized and cropped; credits shown on each page.
 export const venuePhotos: Record<string, Photo> = {
+  "hfc-bank-stadium": { src: "/photos/venues/hfc-bank-stadium.webp", alt: "HFC Bank Stadium, Suva", credit: "Photo supplied to T-RAZ" },
   "aviva-stadium": {
     src: "/photos/venues/aviva-stadium.webp",
     alt: "Aviva Stadium, Dublin",
@@ -486,6 +487,7 @@ export const venuePhotos: Record<string, Photo> = {
 };
 
 export const sevensPhotos: Record<string, Photo> = {
+  "dubai": { src: "/photos/sevens/dubai.webp", alt: "The Sevens Stadium, Dubai", credit: "Photo supplied to T-RAZ" },
   "cape-town": {
     src: "/photos/sevens/cape-town.webp",
     alt: "Cape Town Stadium, Cape Town",

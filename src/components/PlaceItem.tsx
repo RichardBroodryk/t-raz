@@ -7,7 +7,7 @@ export default function PlaceItem({ photo, alt, children }: { photo?: PlacePhoto
   return (
     <li className="place-item">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="place-thumb" src={photo.src} alt={alt} width={120} height={80} loading="lazy" title={`Photo: ${photo.credit}`} />
+      <img className="place-thumb" src={photo.src} alt={alt} width={120} height={80} loading="lazy" title={photo.credit.startsWith("Photo") ? photo.credit : `Photo: ${photo.credit}`} />
       <div>{children}</div>
     </li>
   );
@@ -23,9 +23,17 @@ export function PlaceCredits({ items }: { items: { name: string; photo?: PlacePh
       <ul>
         {used.map(({ name, photo: p }) => (
           <li key={name}>
-            {name}: <a href={p.sourceUrl} target="_blank" rel="noopener">{p.credit}</a>, Wikimedia Commons,{" "}
-            <a href={p.license.url} target="_blank" rel="noopener license">{p.license.name}</a>
-            {p.license.name.startsWith("Public") || p.license.name === "CC0" ? "" : " (cropped and resized)"}
+            {p.sourceUrl && p.license ? (
+              <>
+                {name}: <a href={p.sourceUrl} target="_blank" rel="noopener">{p.credit}</a>, Wikimedia Commons,{" "}
+                <a href={p.license.url} target="_blank" rel="noopener license">{p.license.name}</a>
+                {p.license.name.startsWith("Public") || p.license.name === "CC0" ? "" : " (cropped and resized)"}
+              </>
+            ) : (
+              <>
+                {name}: {p.credit}
+              </>
+            )}
           </li>
         ))}
       </ul>

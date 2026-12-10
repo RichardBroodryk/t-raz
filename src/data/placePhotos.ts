@@ -1,7 +1,8 @@
 // Small photos for the See & do, Day trips and Eat & drink cards on city pages.
 // All from Wikimedia Commons under free licences (CC BY, CC BY-SA, CC0 or public domain);
 // cropped and resized. Credits are listed on each city page.
-export type PlacePhoto = { src: string; credit: string; sourceUrl: string; license: { name: string; url: string } };
+// Photos without sourceUrl/license were supplied to T-RAZ.
+export type PlacePhoto = { src: string; credit: string; sourceUrl?: string; license?: { name: string; url: string } };
 
 const placePhotos: Record<string, PlacePhoto> = {
   "sydney|Sydney Opera House & Harbour Bridge": { src: "/photos/places/sydney-sydney-opera-house-harbour-bridge.webp", credit: "Benh LIEU SONG (Flickr)", sourceUrl: "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
@@ -42,6 +43,7 @@ const placePhotos: Record<string, PlacePhoto> = {
   "newcastle|Bathers Way coastal walk": { src: "/photos/places/newcastle-bathers-way-coastal-walk.webp", credit: "DaHuzyBru", sourceUrl: "https://commons.wikimedia.org/wiki/File:Merewether_Ocean_Baths,_December_2025_01.jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
   "newcastle|Nobbys Beach & lighthouse": { src: "/photos/places/newcastle-nobbys-beach-lighthouse.webp", credit: "DaHuzyBru", sourceUrl: "https://commons.wikimedia.org/wiki/File:Nobbys_Lighthouse,_December_2025_03.jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
   "newcastle|Hunter Valley": { src: "/photos/places/newcastle-hunter-valley.webp", credit: "Batsv", sourceUrl: "https://commons.wikimedia.org/wiki/File:Vineyard_in_the_Hunter_Valley_(01).jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
+  "newcastle|Darby Street": { src: "/photos/places/newcastle-darby-street.webp", credit: "Photo supplied to T-RAZ" },
   "newcastle|Honeysuckle": { src: "/photos/places/newcastle-honeysuckle.webp", credit: "User:Satellizer", sourceUrl: "https://commons.wikimedia.org/wiki/File:Honeysuckle_station,_Newcastle_light_rail,_27-Jan-19.jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
   "townsville|Castle Hill": { src: "/photos/places/townsville-castle-hill.webp", credit: "TheDinosaurMan08", sourceUrl: "https://commons.wikimedia.org/wiki/File:Castle_Hill,_Viewed_From_Townsville_Breakwater..jpg", license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" } },
   "townsville|The Strand & Rock Pool": { src: "/photos/places/townsville-the-strand-rock-pool.webp", credit: "Hector Garcia", sourceUrl: "https://commons.wikimedia.org/wiki/File:Strand_Townsville,_Queensland.jpg", license: { name: "CC BY-SA 2.0", url: "https://creativecommons.org/licenses/by-sa/2.0" } },
