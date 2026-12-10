@@ -113,6 +113,14 @@ export type City = {
 export const stadiums: Stadium[] = [
   {
     slug: "stadium-australia",
+    photo: {
+      src: "/photos/stadium-australia.webp",
+      alt: "Accor Stadium, Sydney",
+      credit: "Photo: Adam.J.W.C. / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Australia_Stadium.jpg",
+      license: { name: "CC BY-SA 2.5", url: "https://creativecommons.org/licenses/by-sa/2.5" },
+      modified: "resized and cropped",
+    },
     name: "Stadium Australia",
     knownAs: "Accor Stadium",
     citySlug: "sydney",
@@ -213,6 +221,14 @@ export const stadiums: Stadium[] = [
   },
   {
     slug: "perth-stadium",
+    photo: {
+      src: "/photos/perth-stadium.webp",
+      alt: "Optus Stadium, Perth",
+      credit: "Photo: Calistemon / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Eastern_scoreboard_at_Perth_Stadium,_November_2026_01.jpg",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" },
+      modified: "resized and cropped",
+    },
     name: "Perth Stadium",
     knownAs: "Optus Stadium",
     citySlug: "perth",
@@ -398,6 +414,14 @@ export const stadiums: Stadium[] = [
   },
   {
     slug: "newcastle-stadium",
+    photo: {
+      src: "/photos/newcastle-stadium.webp",
+      alt: "McDonald Jones Stadium, Newcastle",
+      credit: "Photo: Holdenman05 / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Hunter_Stadium_Day_(cropped).JPG",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" },
+      modified: "resized and cropped",
+    },
     name: "Newcastle Stadium",
     knownAs: "McDonald Jones Stadium",
     citySlug: "newcastle",
@@ -443,6 +467,14 @@ export const stadiums: Stadium[] = [
   },
   {
     slug: "north-queensland-stadium",
+    photo: {
+      src: "/photos/north-queensland-stadium.webp",
+      alt: "Queensland Country Bank Stadium, Townsville",
+      credit: "Photo: Greditdesu / Wikimedia Commons",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Queensland_Country_Bank_Stadium_on_a_non_game_day.jpg",
+      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" },
+      modified: "resized and cropped",
+    },
     name: "North Queensland Stadium",
     knownAs: "Queensland Country Bank Stadium",
     citySlug: "townsville",
