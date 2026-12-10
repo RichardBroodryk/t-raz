@@ -224,10 +224,7 @@ export const stadiums: Stadium[] = [
     photo: {
       src: "/photos/perth-stadium.webp",
       alt: "Optus Stadium, Perth",
-      credit: "Photo: Calistemon / Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Eastern_scoreboard_at_Perth_Stadium,_November_2026_01.jpg",
-      license: { name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0" },
-      modified: "resized and cropped",
+      credit: "Photo supplied to T-RAZ",
     },
     name: "Perth Stadium",
     knownAs: "Optus Stadium",

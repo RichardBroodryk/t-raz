@@ -407,10 +407,7 @@ export const venuePhotos: Record<string, Photo> = {
   "one-nz-stadium": {
     src: "/photos/venues/one-nz-stadium.webp",
     alt: "One New Zealand Stadium, Christchurch",
-    credit: "Photo: Tom Ackroyd / Wikimedia Commons",
-    sourceUrl: "https://commons.wikimedia.org/wiki/File:Te_Kaha_May_2025_05.jpg",
-    license: { name: "CC BY 4.0", url: "https://creativecommons.org/licenses/by/4.0" },
-    modified: "resized and cropped",
+    credit: "Photo supplied to T-RAZ",
   },
   "forsyth-barr": {
     src: "/photos/venues/forsyth-barr.webp",
