@@ -11,6 +11,8 @@ import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { clubsAt, competitionsAt } from "@/lib/venueTags";
 import { Matchup } from "@/components/TeamBadge";
+import { heroStyle, PhotoCredit } from "@/components/HeroPhoto";
+import { venuePhotos } from "@/data/heroPhotos";
 
 type Params = { slug: string };
 
@@ -55,7 +57,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
         }}
       />
 
-      <section className="hero compact centered">
+      <section className="hero compact centered" style={heroStyle(venuePhotos[v.slug], true)}>
         <div className="container">
           <div className="breadcrumb">
             <Link href="/venues/">Venues</Link> › {v.name}
@@ -82,6 +84,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
               </div>
             );
           })()}
+          <PhotoCredit photo={venuePhotos[v.slug]} />
         </div>
       </section>
 

@@ -7,6 +7,8 @@ import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { heroStyle, PhotoCredit } from "@/components/HeroPhoto";
+import { sevensPhotos } from "@/data/heroPhotos";
 
 type Params = { slug: string };
 
@@ -58,7 +60,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
         }}
       />
 
-      <section className="hero compact centered">
+      <section className="hero compact centered" style={heroStyle(sevensPhotos[s.slug], true)}>
         <div className="container">
           <div className="breadcrumb">
             <Link href="/sevens/">Sevens</Link> › {s.city}
@@ -77,6 +79,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
             <span className="pill">{s.stadium}</span>
             <span className="pill">{s.timeFromSouthAfrica}</span>
           </div>
+          <PhotoCredit photo={sevensPhotos[s.slug]} />
         </div>
       </section>
 

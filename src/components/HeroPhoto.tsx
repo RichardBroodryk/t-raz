@@ -1,10 +1,13 @@
 import type { Photo } from "@/data/worldCup2027";
 
 // Background style for a hero section when a photo is available.
-export function heroStyle(photo?: Photo): React.CSSProperties | undefined {
+export function heroStyle(photo?: Photo, centered = false): React.CSSProperties | undefined {
   if (!photo) return undefined;
+  const shade = centered
+    ? "linear-gradient(rgba(3,15,64,0.78), rgba(3,15,64,0.72))"
+    : "linear-gradient(90deg, rgba(3,15,64,0.88) 0%, rgba(3,15,64,0.62) 50%, rgba(3,15,64,0.2) 100%)";
   return {
-    backgroundImage: `linear-gradient(90deg, rgba(3,15,64,0.88) 0%, rgba(3,15,64,0.62) 50%, rgba(3,15,64,0.2) 100%), url(${photo.src})`,
+    backgroundImage: `${shade}, url(${photo.src})`,
     backgroundSize: "cover",
     backgroundPosition: "center",
   };
