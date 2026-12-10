@@ -174,6 +174,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
             toursHref={v.klook ?? partnerLinks.toursKlook}
             hotelsHref={v.hotels ?? v.klook}
             asia={v.country === "Japan"}
+            airport={v.airport}
           />
           {v.tiqets && (
             <div className="btn-row" style={{ marginTop: 16 }}>

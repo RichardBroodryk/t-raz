@@ -144,6 +144,7 @@ export default async function SevensStopPage({ params }: { params: Promise<Param
             label={s.city}
             toursHref={s.klook ?? partnerLinks.toursKlook}
             hotelsHref={s.klook}
+            airport={s.airport}
             asia={["Singapore", "Hong Kong China", "United Arab Emirates"].includes(s.country)}
             note="Sevens weekends fill hotels fast — compare prices as soon as your tickets are sorted."
           />

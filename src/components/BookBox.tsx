@@ -1,8 +1,8 @@
-import { hotelsLink, partnerLinks, toursLink } from "@/lib/booking";
+import { flightsTo, hotelsLink, partnerLinks, toursLink } from "@/lib/booking";
 
-type Props = { place: string; label: string; note?: string; toursHref?: string; hotelsHref?: string; asia?: boolean };
+type Props = { place: string; label: string; note?: string; toursHref?: string; hotelsHref?: string; airport?: string; asia?: boolean };
 
-export default function BookBox({ place, label, note = "Compare prices early: World Cup weeks book out fast.", toursHref, hotelsHref, asia = false }: Props) {
+export default function BookBox({ place, label, note = "Compare prices early: World Cup weeks book out fast.", toursHref, hotelsHref, airport, asia = false }: Props) {
   return (
     <div className="book-box">
       <h3>Plan your {label} trip</h3>
@@ -14,8 +14,8 @@ export default function BookBox({ place, label, note = "Compare prices early: Wo
         <a className="btn btn-ghost" href={toursHref ?? partnerLinks.toursKlook} target="_blank" rel="sponsored noopener">
           Tours &amp; activities
         </a>
-        <a className="btn btn-ghost" href={partnerLinks.flightsKiwi} target="_blank" rel="sponsored noopener">
-          Flights
+        <a className="btn btn-ghost" href={flightsTo(airport)} target="_blank" rel="sponsored noopener">
+          {airport ? `Flights to ${label}` : "Flights"}
         </a>
         <a className="btn btn-ghost" href={partnerLinks.esimAiralo} target="_blank" rel="sponsored noopener">
           eSIM data

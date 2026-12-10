@@ -70,6 +70,17 @@ export function flightsLink() {
   return partnerLinks.flightsKiwi;
 }
 
+// Kiwi.com deep link: a flight search from Johannesburg to the airport named
+// in an "airport" text such as "Sydney Airport (SYD), ...". Falls back to the
+// plain Kiwi.com link when no IATA code is found.
+const kiwiAffil = "affilid=travelpayoutsdeeplink_www.t-raz.co.za_ff3a9cfe222d4ce28e5efaa91-817130&sub1=ff3a9cfe222d4ce28e5efaa91-817130";
+export function flightsTo(airport?: string) {
+  const code = airport?.match(/\(([A-Z]{3})\)/)?.[1];
+  if (!code) return partnerLinks.flightsKiwi;
+  const from = code === "JNB" ? "CPT" : "JNB";
+  return `https://www.kiwi.com/deep?${kiwiAffil}&lang=en&from=${from}&to=${code}`;
+}
+
 export function mapsLink(place: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place)}`;
 }

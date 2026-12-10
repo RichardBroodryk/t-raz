@@ -173,7 +173,7 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
 
       <section style={{ paddingTop: 0 }}>
         <div className="container">
-          <BookBox place={place} label={city.name} toursHref={partnerLinks.toursKlookCity[city.slug]} hotelsHref={partnerLinks.toursKlookCity[city.slug]} />
+          <BookBox place={place} label={city.name} airport={city.airport} toursHref={partnerLinks.toursKlookCity[city.slug]} hotelsHref={partnerLinks.toursKlookCity[city.slug]} />
           {!city.verified && <DraftNotice />}
           <PlaceCredits
             items={[...city.sights.map((x) => x.name), ...city.dayTrips.map((x) => x.name), ...city.eatDrinkAreas.map((x) => x.area)].map((name) => ({ name, photo: placePhoto(city.slug, name) }))}
