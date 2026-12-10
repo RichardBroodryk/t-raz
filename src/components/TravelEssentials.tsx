@@ -9,6 +9,7 @@ export default function TravelEssentials() {
       links: [
         { label: "Airalo eSIM", href: partnerLinks.esimAiralo },
         { label: "Saily eSIM", href: partnerLinks.esimSaily },
+        { label: "Yesim eSIM", href: partnerLinks.esimYesim },
       ],
     },
     {

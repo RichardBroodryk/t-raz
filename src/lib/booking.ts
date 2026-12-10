@@ -35,7 +35,8 @@ export function toursLink(place: string) {
 // Approved Travelpayouts partner links (generated in the T-RAZ dashboard,
 // marker 611836). Each short link carries the affiliate tracking.
 export const partnerLinks = {
-  esimAiralo: "https://airalo.tpx.lu/nADF9GlG",
+  esimAiralo: "https://airalo.tpx.lu/dYmAmVqK",
+  esimYesim: "https://yesim.tpx.lu/nasOmG5c",
   esimSaily: "https://saily.tpx.lu/87sNoMgE",
   toursKlook: "https://klook.tpx.lu/UconrX41",
   flightsKiwi: "https://kiwi.tpx.lu/xX2gVTpj",
