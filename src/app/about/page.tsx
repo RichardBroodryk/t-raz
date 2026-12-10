@@ -43,7 +43,7 @@ export default function AboutPage() {
             affiliate links. If you book through them, T-RAZ may earn a small
             commission at no extra cost to you. This never changes what we
             recommend. The affiliate networks we work with or have applied to
-            include Travelpayouts, GetYourGuide, Impact and Awin.
+            include Travelpayouts, Stay22, GetYourGuide, Impact and Awin.
           </p>
 
           <h2>Privacy</h2>
@@ -52,10 +52,10 @@ export default function AboutPage() {
             personal information such as your name or email.
           </p>
           <p>
-            To earn commission, T-RAZ uses Travelpayouts, an affiliate network.
-            Its script recognises links to booking partners (for example hotels
-            and tours) and may use cookies or similar technology so that a
-            booking can be credited to T-RAZ. When you follow a link to a
+            To earn commission, T-RAZ uses the affiliate networks Travelpayouts
+            and Stay22. Their scripts recognise links to booking partners (for
+            example hotels and tours) and may use cookies or similar technology
+            so that a booking can be credited to T-RAZ. When you follow a link to a
             booking partner, that partner&apos;s own privacy policy applies.
           </p>
 

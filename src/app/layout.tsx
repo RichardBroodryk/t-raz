@@ -76,6 +76,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           strategy="afterInteractive"
           data-cmp-ab="2"
         />
+        {/* Stay22 "Let Me Allez": turns hotel links (Booking.com, Expedia etc.)
+            into Stay22 affiliate links. */}
+        <Script id="stay22-lma" strategy="afterInteractive">
+          {`window.Stay22 = window.Stay22 || {}; window.Stay22.params = { lmaID: "6b1a6bb610219dc3b9ab3be7" };`}
+        </Script>
+        <Script id="stay22-lma-src" src="https://lma.stay22.com/letmeallez.js" strategy="afterInteractive" />
 
         <footer className="site-footer">
           <div className="container footer-grid">
