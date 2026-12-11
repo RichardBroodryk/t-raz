@@ -49,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             name: `${site.name} — ${site.longName}`,
             alternateName: site.name,
             url: `${site.url}/`,
+            sameAs: [site.tiktokUrl],
             description: site.description,
             inLanguage: "en",
           }}
@@ -105,6 +106,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <h4>Good to know</h4>
               <p>
                 <Link href="/about/">About, privacy &amp; affiliate links</Link>
+              </p>
+              <p>
+                Follow us on{" "}
+                <a href={site.tiktokUrl} target="_blank" rel="noopener me">TikTok</a>
               </p>
               <p>© {new Date().getFullYear()} Rugby Anthem Zone</p>
             </div>
