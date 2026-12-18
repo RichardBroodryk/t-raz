@@ -89,10 +89,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div>
               <h4>T-RAZ</h4>
               <p>{site.tagline}</p>
-              <p>
-                A sister site of <a href={site.razUrl}>Rugby Anthem Zone</a>.
-                Cricket fans: <a href={site.tcazUrl}>T-CAZ, Travel Cricket Adventure Zone</a>.
-              </p>
+              <p>Part of the Rugby Anthem Zone family:</p>
+              <ul className="family-links">
+                <li><a href="https://www.rugbyanthemzone.com">Rugby Anthem Zone</a> — the rugby app</li>
+                <li><a href="https://www.raz-coach.co.za">RAZ-Coach</a> — rugby coaching</li>
+                <li><a href="https://www.t-caz.co.za">T-CAZ</a> — cricket travel</li>
+                <li><a href="https://www.caz-coach.co.za">CAZ-Coach</a> — cricket coaching</li>
+              </ul>
             </div>
             <div>
               <h4>Independent guide</h4>
