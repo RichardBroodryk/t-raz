@@ -34,6 +34,12 @@ export function toursLink(place: string) {
 
 // Approved Travelpayouts partner links (generated in the T-RAZ dashboard,
 // marker 611836). Each short link carries the affiliate tracking.
+// Awin partner links (publisher 3183487). clickref shows which page sold.
+export const awinLinks = {
+  championsSixNations:
+    "https://www.awin1.com/cread.php?awinmid=53765&awinaffid=3183487&clickref=traz-sixnations&ued=https%3A%2F%2Fchampions-travel.com%2Frugby%2Fsix-nations-2027",
+};
+
 export const partnerLinks = {
   esimAiralo: "https://airalo.tpx.lu/dYmAmVqK",
   esimYesim: "https://yesim.tpx.lu/nasOmG5c",

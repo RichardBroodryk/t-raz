@@ -7,6 +7,7 @@ import { mapsLink, partnerLinks } from "@/lib/booking";
 import { tests2027 } from "@/data/tests2027";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
+import HospitalityBox from "@/components/HospitalityBox";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { clubsAt, competitionsAt } from "@/lib/venueTags";
@@ -118,6 +119,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
                 </li>
               ))}
             </ul>
+            {menFixtures.some((f) => f.venueSlug === v.slug) && <HospitalityBox where={v.name} />}
           </div>
         </section>
       )}

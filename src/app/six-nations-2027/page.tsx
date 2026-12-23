@@ -10,6 +10,7 @@ import {
 import { getVenue, venues } from "@/data/venues";
 import FixtureList from "@/components/FixtureList";
 import RazBanner from "@/components/RazBanner";
+import HospitalityBox from "@/components/HospitalityBox";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/site";
 
@@ -105,6 +106,7 @@ export default function SixNations2027() {
             </a>
             . Times can change for TV — check before you travel.
           </p>
+          <HospitalityBox />
         </div>
       </section>
 
