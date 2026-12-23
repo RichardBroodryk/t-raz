@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getVenue, venues } from "@/data/venues";
 import { menFixtures, womenFixtures, localTime, matchDay, saTime } from "@/data/sixNations2027";
-import { mapsLink, partnerLinks } from "@/lib/booking";
+import { mapsLink, partnerLinks, venueHotels } from "@/lib/booking";
 import { tests2027 } from "@/data/tests2027";
 import BookBox from "@/components/BookBox";
 import RazBanner from "@/components/RazBanner";
@@ -174,7 +174,7 @@ export default async function VenuePage({ params }: { params: Promise<Params> })
             label={v.city.replace(/ \(.*\)$/, "")}
             note="Big-match weekends fill hotels fast — compare prices as soon as your tickets are sorted."
             toursHref={v.klook ?? partnerLinks.toursKlook}
-            hotelsHref={v.hotels ?? v.klook}
+            hotelsHref={venueHotels(v.slug) ?? v.hotels ?? v.klook}
             asia={v.country === "Japan"}
             airport={v.airport}
           />
